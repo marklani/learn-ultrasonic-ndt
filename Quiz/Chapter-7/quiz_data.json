@@ -1,0 +1,502 @@
+[
+    {
+        "question": "Which type of technical document is adopted by a legal or governing body and possesses mandatory legal compliance status?",
+        "options": [
+            "Standard",
+            "Code",
+            "Specification",
+            "Recommended Practice"
+        ],
+        "answer": "Code"
+    },
+    {
+        "question": "Which organization publishes the Boiler and Pressure Vessel Code (BPVC)?",
+        "options": [
+            "AWS",
+            "ASME",
+            "API",
+            "ISO"
+        ],
+        "answer": "ASME"
+    },
+    {
+        "question": "ASME Boiler and Pressure Vessel Code Section V specifically governs:",
+        "options": [
+            "Nuclear power plant operation",
+            "Nondestructive Examination methods and standards",
+            "Welder performance qualification",
+            "Structural steel building design"
+        ],
+        "answer": "Nondestructive Examination methods and standards"
+    },
+    {
+        "question": "Which Article of ASME Section V details Ultrasonic Examination Methods for Welds?",
+        "options": [
+            "Article 1",
+            "Article 4",
+            "Article 5",
+            "Article 9"
+        ],
+        "answer": "Article 4"
+    },
+    {
+        "question": "ASME Section V Article 5 addresses ultrasonic examination of:",
+        "options": [
+            "Materials and Fabrication",
+            "Pressure vessel welding field joints",
+            "Visual testing of valves",
+            "Radiographic film interpretation"
+        ],
+        "answer": "Materials and Fabrication"
+    },
+    {
+        "question": "Which code organization publishes the Structural Welding Code - Steel (D1.1)?",
+        "options": [
+            "ASME",
+            "AWS",
+            "API",
+            "ASTM"
+        ],
+        "answer": "AWS"
+    },
+    {
+        "question": "API Standard 1104 is widely applied to the inspection of:",
+        "options": [
+            "Cross-country oil and gas welding pipelines",
+            "Structural building steel work",
+            "Aerospace engine components",
+            "Nuclear reactor pressure vessels"
+        ],
+        "answer": "Cross-country oil and gas welding pipelines"
+    },
+    {
+        "question": "What document provides detailed, step-by-step instructions on how an NDT technician must perform a specific test to meet code standards?",
+        "options": [
+            "Written NDT Procedure",
+            "Codes of Federal Regulation",
+            "Material Safety Data Sheet",
+            "Equipment Operating Manual"
+        ],
+        "answer": "Written NDT Procedure"
+    },
+    {
+        "question": "According to ASME Section V, scanning gain must be set at a minimum of how much above primary reference level?",
+        "options": [
+            "+2 dB",
+            "+6 dB",
+            "+14 dB",
+            "+20 dB"
+        ],
+        "answer": "+6 dB"
+    },
+    {
+        "question": "In written NDT procedures, a essential variable is defined as a parameter that, if changed:",
+        "options": [
+            "Requires re-qualification of the written procedure",
+            "Does not affect testing outcome",
+            "Can be modified freely by Level 1 personnel",
+            "Only alters report formatting"
+        ],
+        "answer": "Requires re-qualification of the written procedure"
+    },
+    {
+        "question": "Which international body standardizes NDT personnel certification requirements under ISO 9712?",
+        "options": [
+            "ISO",
+            "ASME",
+            "API",
+            "IEEE"
+        ],
+        "answer": "ISO"
+    },
+    {
+        "question": "AWS D1.1 ultrasonic inspection procedures evaluate weld indications based on a calculated rating formula:",
+        "options": [
+            "Indication Rating d = a - b - c",
+            "d = a + b + c",
+            "d = a * b / c",
+            "d = 20 log(a/b)"
+        ],
+        "answer": "Indication Rating d = a - b - c"
+    },
+    {
+        "question": "In the AWS D1.1 formula d = a - b - c, what does variable 'a' represent?",
+        "options": [
+            "Discontinuity indication gain level in dB",
+            "Zero offset delay",
+            "Attenuation factor",
+            "Reference level gain dB"
+        ],
+        "answer": "Discontinuity indication gain level in dB"
+    },
+    {
+        "question": "In the AWS D1.1 formula d = a - b - c, what does variable 'b' represent?",
+        "options": [
+            "Reference indication level gain in dB",
+            "Discontinuity signal gain",
+            "Attenuation factor",
+            "Probe angle in degrees"
+        ],
+        "answer": "Reference indication level gain in dB"
+    },
+    {
+        "question": "In AWS D1.1, the attenuation factor 'c' is calculated based on sound path distance in inches as:",
+        "options": [
+            "c = (Sound Path - 1) * 2",
+            "c = Sound Path / 2",
+            "c = (Sound Path - 1)",
+            "c = 2 * Sound Path"
+        ],
+        "answer": "c = (Sound Path - 1) * 2"
+    },
+    {
+        "question": "ASTM standards primarily focus on specifying:",
+        "options": [
+            "Test methods, material specifications, and block standards",
+            "Legal construction safety codes",
+            "Petroleum refining operations",
+            "Welder salary scales"
+        ],
+        "answer": "Test methods, material specifications, and block standards"
+    },
+    {
+        "question": "Who is authorized to approve formal written NDT procedures within an organization?",
+        "options": [
+            "Level 1 Technician",
+            "Level 2 Inspector",
+            "Level 3 certified individual",
+            "Third-party welder"
+        ],
+        "answer": "Level 3 certified individual"
+    },
+    {
+        "question": "Under ASME Section V, calibration checks of the UT system must be conducted at least:",
+        "options": [
+            "Every hour and at the end of testing or change of personnel/equipment",
+            "Once per week",
+            "Once per month",
+            "Only when requested by client"
+        ],
+        "answer": "Every hour and at the end of testing or change of personnel/equipment"
+    },
+    {
+        "question": "If a calibration check during inspection shows a gain deviation exceeding 20% (or 2 dB), what must be done?",
+        "options": [
+            "Ignore deviation and continue",
+            "Void all tests performed since last valid calibration and re-examine area",
+            "Simply add 2 dB to final report",
+            "Replace the probe cable"
+        ],
+        "answer": "Void all tests performed since last valid calibration and re-examine area"
+    },
+    {
+        "question": "A document stating requirements that a specific material or component must satisfy is a:",
+        "options": [
+            "Specification",
+            "Code",
+            "Standard",
+            "Logbook"
+        ],
+        "answer": "Specification"
+    },
+    {
+        "question": "What ASME BPVC Section handles In-service Inspection of Nuclear Power Plant Components?",
+        "options": [
+            "Section I",
+            "Section V",
+            "Section VIII",
+            "Section XI"
+        ],
+        "answer": "Section XI"
+    },
+    {
+        "question": "ASME Section VIII covers rules for the construction of:",
+        "options": [
+            "Pressure Vessels",
+            "Power Boilers",
+            "Nuclear Components",
+            "Structural Bridges"
+        ],
+        "answer": "Pressure Vessels"
+    },
+    {
+        "question": "Under AWS D1.1, indications evaluated into Severity Class A are classified as:",
+        "options": [
+            "Minor discontinuities (acceptable)",
+            "Large or severe discontinuities (rejectable regardless of length)",
+            "Medium discontinuities",
+            "Non-relevant geometry"
+        ],
+        "answer": "Large or severe discontinuities (rejectable regardless of length)"
+    },
+    {
+        "question": "A non-essential variable in an NDT procedure is one that:",
+        "options": [
+            "Can be changed without requiring re-qualification of the procedure",
+            "Invalidates all test results if modified",
+            "Must be approved by legal court",
+            "Requires changing probe frequency"
+        ],
+        "answer": "Can be changed without requiring re-qualification of the procedure"
+    },
+    {
+        "question": "Which body oversees European harmonized standards for non-destructive testing?",
+        "options": [
+            "CEN / EN",
+            "ASME",
+            "API",
+            "ANSI"
+        ],
+        "answer": "CEN / EN"
+    },
+    {
+        "question": "According to ASME Section V Article 4, calibration blocks for clad materials must be constructed using:",
+        "options": [
+            "Base material with cladding process matching production part",
+            "Unclad carbon steel only",
+            "Aluminum alloy",
+            "Solid brass"
+        ],
+        "answer": "Base material with cladding process matching production part"
+    },
+    {
+        "question": "In an NDT procedure, the 'Scope' section defines:",
+        "options": [
+            "The range of materials, thicknesses, and joint configurations covered by the procedure",
+            "The cost of testing per hour",
+            "The serial numbers of flaw detectors",
+            "Level 1 test scores"
+        ],
+        "answer": "The range of materials, thicknesses, and joint configurations covered by the procedure"
+    },
+    {
+        "question": "Acceptance criteria in NDT standards specify:",
+        "options": [
+            "The thresholds separating acceptable discontinuities from rejectable defects",
+            "How to clean probes",
+            "The battery voltage minimum",
+            "The salary of Level 2 personnel"
+        ],
+        "answer": "The thresholds separating acceptable discontinuities from rejectable defects"
+    },
+    {
+        "question": "What requirement is mandatory for couplants under ASME Section V when testing nickel-based alloys?",
+        "options": [
+            "Sulfur content must be controlled and analyzed (low sulfur)",
+            "Couplant must contain salt",
+            "Couplant must be alcohol-based",
+            "Couplant must be heated to 80°C"
+        ],
+        "answer": "Sulfur content must be controlled and analyzed (low sulfur)"
+    },
+    {
+        "question": "When testing austenitic stainless steel materials under ASME Section V, couplant halogen content (chlorides) must be restricted to prevent:",
+        "options": [
+            "Stress Corrosion Cracking (SCC)",
+            "Hydrogen embrittlement",
+            "Lamination formation",
+            "Decarburization"
+        ],
+        "answer": "Stress Corrosion Cracking (SCC)"
+    },
+    {
+        "question": "A procedure qualification test record proves that:",
+        "options": [
+            "The procedure is capable of detecting required defects under test conditions",
+            "The inspector is certified for life",
+            "The flaw detector is brand new",
+            "The welding process is free of cost"
+        ],
+        "answer": "The procedure is capable of detecting required defects under test conditions"
+    },
+    {
+        "question": "Under AWS D1.1, testing of welds in statically loaded structures versus dynamically loaded structures differs in:",
+        "options": [
+            "Acceptance criteria severity levels",
+            "Sound velocity settings",
+            "Probe wedge color",
+            "PRF rate"
+        ],
+        "answer": "Acceptance criteria severity levels"
+    },
+    {
+        "question": "Recommended Practice SNT-TC-1A is published by:",
+        "options": [
+            "ASNT (American Society for Nondestructive Testing)",
+            "ASME",
+            "AWS",
+            "ISO"
+        ],
+        "answer": "ASNT (American Society for Nondestructive Testing)"
+    },
+    {
+        "question": "What is the primary function of SNT-TC-1A?",
+        "options": [
+            "Provides guidelines for employer-based qualification and certification of NDT personnel",
+            "Mandates mandatory law for pressure vessels",
+            "Specifies chemical composition of steel",
+            "Standardizes probe connector designs"
+        ],
+        "answer": "Provides guidelines for employer-based qualification and certification of NDT personnel"
+    },
+    {
+        "question": "Under ASME Section V, if a computer-based UT system is used, raw data files must be:",
+        "options": [
+            "Retained and archived as part of inspection records",
+            "Deleted immediately to save disk space",
+            "Converted to paper drawings",
+            "Sent only to transducer manufacturer"
+        ],
+        "answer": "Retained and archived as part of inspection records"
+    },
+    {
+        "question": "Surface temperature limits specified in standard UT procedures typically restrict contact scanning between:",
+        "options": [
+            "0°C and 50°C (unless high-temp wedges/couplants are qualified)",
+            "-50°C and 200°C",
+            "100°C and 500°C",
+            "Constant 20°C strictly"
+        ],
+        "answer": "0°C and 50°C (unless high-temp wedges/couplants are qualified)"
+    },
+    {
+        "question": "What is the minimum overlap required between adjacent scan passes during manual scanning according to most UT standards?",
+        "options": [
+            "10% of transducer element width",
+            "50% of element width",
+            "Zero overlap",
+            "100 mm"
+        ],
+        "answer": "10% of transducer element width"
+    },
+    {
+        "question": "In API 1104, weld acceptance standards for pipeline circumferential butt welds are based on:",
+        "options": [
+            "Defect type, individual length, and cumulative length over a 12-inch weld length",
+            "Overall vessel weight",
+            "Pipe material color",
+            "Flaw height only"
+        ],
+        "answer": "Defect type, individual length, and cumulative length over a 12-inch weld length"
+    },
+    {
+        "question": "Which document outlines technical consensus guidelines but lacks legal force unless referenced by code or contract?",
+        "options": [
+            "Standard / Recommended Practice",
+            "Code",
+            "Statutory law",
+            "Federal regulation"
+        ],
+        "answer": "Standard / Recommended Practice"
+    },
+    {
+        "question": "Under ASME Section V Article 4, angle beam examination requires scanning with two different angle wedges when:",
+        "options": [
+            "Specified by code or when geometric restrictions demand multi-angle coverage",
+            "Testing thin 2 mm sheet",
+            "Inspecting plastic pipes",
+            "Using immersion probes"
+        ],
+        "answer": "Specified by code or when geometric restrictions demand multi-angle coverage"
+    },
+    {
+        "question": "Contractual specifications override standard code rules when:",
+        "options": [
+            "They impose more stringent requirements agreed upon by contract parties",
+            "They eliminate all safety rules",
+            "They allow uncertified inspectors",
+            "They skip calibration"
+        ],
+        "answer": "They impose more stringent requirements agreed upon by contract parties"
+    },
+    {
+        "question": "An NDT Procedure must list equipment details including:",
+        "options": [
+            "Flaw detector model, probe frequency, element size, and wedge angle",
+            "Flaw detector price",
+            "Manufacturer date of coaxial cable",
+            "Inspector home address"
+        ],
+        "answer": "Flaw detector model, probe frequency, element size, and wedge angle"
+    },
+    {
+        "question": "What is the role of ISO 17025 in NDT testing facilities?",
+        "options": [
+            "Specifies general requirements for the competence of testing and calibration laboratories",
+            "Defines steel pipe dimensions",
+            "Governs underwater welding",
+            "Certifies Level 1 technicians"
+        ],
+        "answer": "Specifies general requirements for the competence of testing and calibration laboratories"
+    },
+    {
+        "question": "Under AWS D1.1, the distance factor 'c' in dB calculation accounts for:",
+        "options": [
+            "Attenuation of sound path distance in steel beyond 1 inch",
+            "Probe crystal wear",
+            "Couplant thickness",
+            "Battery discharge"
+        ],
+        "answer": "Attenuation of sound path distance in steel beyond 1 inch"
+    },
+    {
+        "question": "What ASME Section covers Rules for Construction of Power Boilers?",
+        "options": [
+            "Section I",
+            "Section IV",
+            "Section V",
+            "Section VIII"
+        ],
+        "answer": "Section I"
+    },
+    {
+        "question": "In an NDT audit, an inspector must demonstrate procedure compliance by:",
+        "options": [
+            "Performing a practical demonstration strictly following written procedure steps",
+            "Reciting Snell's law",
+            "Showing equipment purchase receipt",
+            "Drawing an A-scan by hand"
+        ],
+        "answer": "Performing a practical demonstration strictly following written procedure steps"
+    },
+    {
+        "question": "When scanning speed is specified in a procedure, exceeding this speed can cause:",
+        "options": [
+            "Missed defect indications due to display refresh or alarm gate response lag",
+            "Overheating of probe",
+            "Increased sound velocity",
+            "Decrease in part thickness"
+        ],
+        "answer": "Missed defect indications due to display refresh or alarm gate response lag"
+    },
+    {
+        "question": "Under ASME Section V, calibration block material must be:",
+        "options": [
+            "Same product form, material specification, or equivalent P-Number grouping as test object",
+            "Commercial soft aluminum",
+            "Austenitic stainless steel for all carbon steel parts",
+            "Plastic"
+        ],
+        "answer": "Same product form, material specification, or equivalent P-Number grouping as test object"
+    },
+    {
+        "question": "What designation is given to a formal modification to a written NDT procedure?",
+        "options": [
+            "Procedure Revision / Amendment",
+            "New Code",
+            "Calibration certificate",
+            "Logbook entry"
+        ],
+        "answer": "Procedure Revision / Amendment"
+    },
+    {
+        "question": "A Level 2 technician is authorized to evaluate weld quality against acceptance standards found in:",
+        "options": [
+            "Applicable codes, standards, and approved procedures",
+            "Personal opinion",
+            "Unapproved online forums",
+            "Equipment instruction manual"
+        ],
+        "answer": "Applicable codes, standards, and approved procedures"
+    }
+]

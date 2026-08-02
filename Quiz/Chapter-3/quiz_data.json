@@ -1,0 +1,502 @@
+[
+    {
+        "question": "Which ultrasonic inspection method uses separate transmitting and receiving probes on opposite sides of a part?",
+        "options": [
+            "Pulse-Echo Method",
+            "Through-Transmission Method",
+            "Resonance Method",
+            "Surface Wave Method"
+        ],
+        "answer": "Through-Transmission Method"
+    },
+    {
+        "question": "A key limitation of the Through-Transmission technique is that it:",
+        "options": [
+            "Cannot detect surface defects",
+            "Provides no depth or distance location data for defects",
+            "Requires fluid immersion",
+            "Has a large main-bang dead zone"
+        ],
+        "answer": "Provides no depth or distance location data for defects"
+    },
+    {
+        "question": "Which inspection method provides single-sided access and precise depth/location information for flaws?",
+        "options": [
+            "Through-Transmission Method",
+            "Pulse-Echo Method",
+            "Air-Coupled Pitch-Catch Method",
+            "Resonance Method"
+        ],
+        "answer": "Pulse-Echo Method"
+    },
+    {
+        "question": "What is the primary function of Backing Material inside a piezoelectric probe?",
+        "options": [
+            "Focus sound beam",
+            "Damp crystal ring-down to produce short pulses",
+            "Match acoustic impedance to test piece",
+            "Protect crystal from wear"
+        ],
+        "answer": "Damp crystal ring-down to produce short pulses"
+    },
+    {
+        "question": "A probe with a heavily damped backing material exhibits:",
+        "options": [
+            "Narrow bandwidth and high power",
+            "Broad bandwidth and high axial resolution",
+            "Long pulse duration and poor resolution",
+            "Zero internal attenuation"
+        ],
+        "answer": "Broad bandwidth and high axial resolution"
+    },
+    {
+        "question": "What is the optimal thickness for an acoustic Matching Layer on a probe face?",
+        "options": [
+            "Half wavelength (lambda/2)",
+            "Quarter wavelength (lambda/4)",
+            "One full wavelength (1 lambda)",
+            "Equal to transducer crystal thickness"
+        ],
+        "answer": "Quarter wavelength (lambda/4)"
+    },
+    {
+        "question": "Dual-element (TR) probes are specifically designed to overcome which problem?",
+        "options": [
+            "High grain scattering in castings",
+            "Near-surface dead zone of single-element probes",
+            "Beam divergence in far field",
+            "Mode conversion in plastic wedges"
+        ],
+        "answer": "Near-surface dead zone of single-element probes"
+    },
+    {
+        "question": "In a Dual-Element probe, crosstalk between transmitter and receiver elements is prevented by:",
+        "options": [
+            "An internal acoustic/electrical barrier",
+            "Increasing pulse voltage",
+            "Using higher frequencies",
+            "Applying thicker matching layers"
+        ],
+        "answer": "An internal acoustic/electrical barrier"
+    },
+    {
+        "question": "Focused probes are used primarily to improve:",
+        "options": [
+            "Near field length",
+            "Lateral resolution and signal-to-noise ratio in focal zone",
+            "Maximum inspection thickness depth",
+            "Dead zone coverage"
+        ],
+        "answer": "Lateral resolution and signal-to-noise ratio in focal zone"
+    },
+    {
+        "question": "Angle beam probes generate shear waves inside steel by directing sound through a wedge made of:",
+        "options": [
+            "Aluminum",
+            "Perspex / Lucite (Plastic)",
+            "Lead",
+            "Quartz"
+        ],
+        "answer": "Perspex / Lucite (Plastic)"
+    },
+    {
+        "question": "The Tandem Technique uses two angle probes facing the same direction to detect:",
+        "options": [
+            "Surface porosity",
+            "Vertically oriented planar flaws perpendicular to surface",
+            "Lamination in thin plates",
+            "Pitting corrosion"
+        ],
+        "answer": "Vertically oriented planar flaws perpendicular to surface"
+    },
+    {
+        "question": "Immersion testing offers which primary advantage over contact testing?",
+        "options": [
+            "Eliminates need for electronic instruments",
+            "Ensures uniform coupling and allows rapid automated scanning",
+            "Uses lower frequency probes only",
+            "Eliminates water attenuation"
+        ],
+        "answer": "Ensures uniform coupling and allows rapid automated scanning"
+    },
+    {
+        "question": "In the Resonance method, resonance occurs in a plate when thickness (d) equals:",
+        "options": [
+            "n * (lambda / 2)",
+            "n * lambda",
+            "lambda / 4",
+            "2 * n * lambda"
+        ],
+        "answer": "n * (lambda / 2)"
+    },
+    {
+        "question": "What happens to the dead zone when probe pulse duration is shortened?",
+        "options": [
+            "Dead zone expands",
+            "Dead zone decreases (improves near-surface resolution)",
+            "Dead zone remains unchanged",
+            "Dead zone shifts to far field"
+        ],
+        "answer": "Dead zone decreases (improves near-surface resolution)"
+    },
+    {
+        "question": "Surface Wave (Rayleigh) testing is ideally suited for detecting:",
+        "options": [
+            "Deep mid-wall lack of fusion",
+            "Surface-breaking cracks",
+            "Centerline piping in forgings",
+            "Internal porosity in castings"
+        ],
+        "answer": "Surface-breaking cracks"
+    },
+    {
+        "question": "In Through-Transmission testing, flaw presence is indicated by:",
+        "options": [
+            "Appearance of new echo between initial pulse and backwall",
+            "Decrease or total loss of transmitted signal amplitude",
+            "Increase in backwall echo height",
+            "Shift of signal to the right"
+        ],
+        "answer": "Decrease or total loss of transmitted signal amplitude"
+    },
+    {
+        "question": "Roof angle in a Dual-Element probe refers to:",
+        "options": [
+            "The wedge angle relative to horizontal",
+            "Inward angling of transmitter and receiver crystals",
+            "Bevel angle on plastic wear shoe",
+            "Divergence angle in far field"
+        ],
+        "answer": "Inward angling of transmitter and receiver crystals"
+    },
+    {
+        "question": "Which probe type is most suitable for detecting thin wall thinning/corrosion on pipes?",
+        "options": [
+            "Single element normal beam probe",
+            "Dual element (TR) normal probe",
+            "70-degree angle beam probe",
+            "Un-damped narrow-band probe"
+        ],
+        "answer": "Dual element (TR) normal probe"
+    },
+    {
+        "question": "A probe with light, low-impedance backing material will produce:",
+        "options": [
+            "Short pulses with broad bandwidth",
+            "Longer pulse duration, higher output energy, narrow bandwidth",
+            "High axial resolution",
+            "Zero echo signal"
+        ],
+        "answer": "Longer pulse duration, higher output energy, narrow bandwidth"
+    },
+    {
+        "question": "Focusing of sound beams in immersion testing can be achieved using:",
+        "options": [
+            "Flat crystal with high gain",
+            "Curved piezoelectric elements or acoustic lenses",
+            "Thicker couplant layers",
+            "Higher gain settings"
+        ],
+        "answer": "Curved piezoelectric elements or acoustic lenses"
+    },
+    {
+        "question": "Contact testing requires a thin layer of couplant primarily to:",
+        "options": [
+            "Cool transducer element",
+            "Displace air and transfer sound energy into test piece",
+            "Increase sound velocity in steel",
+            "Damp crystal vibration"
+        ],
+        "answer": "Displace air and transfer sound energy into test piece"
+    },
+    {
+        "question": "In standard Pulse-Echo testing on a defect-free plate, the display shows:",
+        "options": [
+            "Initial pulse only",
+            "Initial pulse and backwall reflection echo",
+            "Continuous grass noise",
+            "No signals"
+        ],
+        "answer": "Initial pulse and backwall reflection echo"
+    },
+    {
+        "question": "Why is Through-Transmission ineffective for detecting laminations in plates if flaw location depth is needed?",
+        "options": [
+            "Laminations absorb sound",
+            "It measures only overall energy loss, not travel time/depth",
+            "It cannot penetrate steel",
+            "Longitudinal waves cannot detect laminations"
+        ],
+        "answer": "It measures only overall energy loss, not travel time/depth"
+    },
+    {
+        "question": "An angle probe produces a 45° refracted wave in steel. What wave mode propagates in steel?",
+        "options": [
+            "Pure longitudinal wave",
+            "Pure shear wave",
+            "Surface wave",
+            "Lamb wave"
+        ],
+        "answer": "Pure shear wave"
+    },
+    {
+        "question": "High axial resolution in ultrasonic testing requires:",
+        "options": [
+            "Long spatial pulse length",
+            "Short spatial pulse length",
+            "Un-damped transducers",
+            "Low frequency sound"
+        ],
+        "answer": "Short spatial pulse length"
+    },
+    {
+        "question": "In Immersion Testing, the water column distance between transducer and part surface must be set to:",
+        "options": [
+            "Zero",
+            "Prevent 2nd water reflection from interfering with part inspection zone",
+            "Equal the near field length exactly",
+            "Less than 1 mm"
+        ],
+        "answer": "Prevent 2nd water reflection from interfering with part inspection zone"
+    },
+    {
+        "question": "Which probe component protects piezoelectric crystal from abrasive mechanical wear during manual contact scanning?",
+        "options": [
+            "Backing mass",
+            "Wear plate / protective face plate",
+            "Matching layer",
+            "Coaxial connector"
+        ],
+        "answer": "Wear plate / protective face plate"
+    },
+    {
+        "question": "The primary disadvantage of using high frequency probes (e.g., 15 MHz) in contact testing is:",
+        "options": [
+            "Poor resolution",
+            "Increased attenuation and scattering in coarse-grained materials",
+            "Large dead zone",
+            "Inability to form pulse-echo signals"
+        ],
+        "answer": "Increased attenuation and scattering in coarse-grained materials"
+    },
+    {
+        "question": "Tandem Technique setup is typically deployed when testing:",
+        "options": [
+            "Thin sheet metals",
+            "Thick weldments for lack of side-wall fusion",
+            "Surface pitting on pipes",
+            "Plastic composite laminates"
+        ],
+        "answer": "Thick weldments for lack of side-wall fusion"
+    },
+    {
+        "question": "When sound passes from plastic wedge into steel at an angle between 1st and 2nd critical angles, what happens to longitudinal wave in steel?",
+        "options": [
+            "Refracts at 45°",
+            "Refracts at 90° (evanescent/reflected back)",
+            "Refracts at 0°",
+            "Doubles velocity"
+        ],
+        "answer": "Refracts at 90° (evanescent/reflected back)"
+    },
+    {
+        "question": "Broadband probes are characterized by:",
+        "options": [
+            "High Q factor and long ring-down",
+            "Low Q factor and short pulse length",
+            "Single operating frequency",
+            "Zero acoustic matching"
+        ],
+        "answer": "Low Q factor and short pulse length"
+    },
+    {
+        "question": "Which inspection method is best suited for high-speed continuous thickness monitoring of thin moving foil sheets?",
+        "options": [
+            "Resonance Method",
+            "Tandem Technique",
+            "Angle beam shear wave method",
+            "Manual contact pulse-echo"
+        ],
+        "answer": "Resonance Method"
+    },
+    {
+        "question": "What is the main advantage of using a focused probe over an unfocused probe?",
+        "options": [
+            "Greater penetration depth in far field",
+            "Higher sensitivity to small defects within the focal zone",
+            "Shorter near field",
+            "Elimination of couplant requirement"
+        ],
+        "answer": "Higher sensitivity to small defects within the focal zone"
+    },
+    {
+        "question": "The term 'dead zone' in Pulse-Echo UT refers to:",
+        "options": [
+            "Far field region where beam diverges",
+            "Depth region near front surface obscured by main bang / initial pulse ring-down",
+            "Area behind a large flaw shadowed from sound",
+            "Unusable frequency range"
+        ],
+        "answer": "Depth region near front surface obscured by main bang / initial pulse ring-down"
+    },
+    {
+        "question": "Which factor primarily determines the acoustic impedance matching efficiency of a matching layer?",
+        "options": [
+            "Z_layer = sqrt(Z_crystal * Z_specimen)",
+            "Z_layer = Z_crystal + Z_specimen",
+            "Z_layer = Z_crystal / Z_specimen",
+            "Z_layer = Z_water"
+        ],
+        "answer": "Z_layer = sqrt(Z_crystal * Z_specimen)"
+    },
+    {
+        "question": "Surface waves travel along part surfaces and are severely attenuated by:",
+        "options": [
+            "Internal laminations",
+            "Oil or heavy grease contamination on surface",
+            "Backwall distance",
+            "Deep grain boundary scattering"
+        ],
+        "answer": "Oil or heavy grease contamination on surface"
+    },
+    {
+        "question": "In Through-Transmission testing, alignment between transmitter and receiver probes is:",
+        "options": [
+            "Unimportant",
+            "Critical to maintain constant signal amplitude",
+            "Set at 45 degrees",
+            "Adjusted continuously"
+        ],
+        "answer": "Critical to maintain constant signal amplitude"
+    },
+    {
+        "question": "What type of wave is generated in steel when an angle beam probe operates past the 2nd Critical Angle?",
+        "options": [
+            "Longitudinal wave",
+            "Shear wave",
+            "Surface (Rayleigh) wave",
+            "Compressional wave"
+        ],
+        "answer": "Surface (Rayleigh) wave"
+    },
+    {
+        "question": "The focal length of a spherical lens probe in water compared to its focal length in steel will be:",
+        "options": [
+            "Longer in water than in steel",
+            "Shorter in water than in steel",
+            "Identical in both media",
+            "Zero in steel"
+        ],
+        "answer": "Longer in water than in steel"
+    },
+    {
+        "question": "Which configuration uses pitch-catch probes mounted on opposite sides of a plate weld?",
+        "options": [
+            "Through-Transmission / TOFD setups",
+            "Normal contact single probe",
+            "Resonance thickness gauge",
+            "Surface wave probe"
+        ],
+        "answer": "Through-Transmission / TOFD setups"
+    },
+    {
+        "question": "Why are low frequency probes (0.5 - 1 MHz) selected for inspecting coarse castings?",
+        "options": [
+            "To increase lateral resolution",
+            "To reduce acoustic scattering and attenuation",
+            "To shorten near field length",
+            "To decrease probe size"
+        ],
+        "answer": "To reduce acoustic scattering and attenuation"
+    },
+    {
+        "question": "In a Dual Probe setup, the point where transmitter and receiver beam axes intersect is the:",
+        "options": [
+            "Dead zone",
+            "Pseudo-focus / optimum sensitivity depth",
+            "Far field limit",
+            "Critical angle point"
+        ],
+        "answer": "Pseudo-focus / optimum sensitivity depth"
+    },
+    {
+        "question": "A probe described as 4 MHz, 10x10 mm, 70° indicates:",
+        "options": [
+            "4 MHz frequency, 10x10 mm element size, 70° refracted angle in steel",
+            "4 MHz frequency, 10x10 mm wedge size, 70° incident angle in wedge",
+            "4 kHz frequency, 10 cm crystal, 70° temperature limit",
+            "4 MHz frequency, 10 mm focal length, 70° beam divergence"
+        ],
+        "answer": "4 MHz frequency, 10x10 mm element size, 70° refracted angle in steel"
+    },
+    {
+        "question": "What happens if air is trapped between probe and test specimen during contact testing?",
+        "options": [
+            "Sound enters steel with higher velocity",
+            "Nearly 100% of sound energy is reflected at probe face",
+            "Signal amplitude increases by 20 dB",
+            "Shear wave conversion occurs"
+        ],
+        "answer": "Nearly 100% of sound energy is reflected at probe face"
+    },
+    {
+        "question": "Lateral resolution is defined as the ability to distinguish two flaws that are:",
+        "options": [
+            "Separated along the sound path axis",
+            "Side-by-side at the same depth perpendicular to sound path",
+            "Located at front and back surfaces",
+            "Varying in impedance"
+        ],
+        "answer": "Side-by-side at the same depth perpendicular to sound path"
+    },
+    {
+        "question": "Shortening the pulse length improves which parameter?",
+        "options": [
+            "Axial (depth) resolution",
+            "Maximum beam range",
+            "Transducer power output",
+            "Beam divergence angle"
+        ],
+        "answer": "Axial (depth) resolution"
+    },
+    {
+        "question": "Un-damped transducers are primarily chosen for applications requiring:",
+        "options": [
+            "High resolution near surface",
+            "Maximum penetration power in thick/attenuative parts",
+            "Broadband signal output",
+            "Flaw height sizing"
+        ],
+        "answer": "Maximum penetration power in thick/attenuative parts"
+    },
+    {
+        "question": "Immersion testing commonly uses which fluid as a couplant?",
+        "options": [
+            "Engine oil",
+            "Water",
+            "Glycerin",
+            "Alcohol"
+        ],
+        "answer": "Water"
+    },
+    {
+        "question": "What is the function of an acoustic lens on a transducer face?",
+        "options": [
+            "Damp back-reflected signals",
+            "Focus sound beam to increase intensity and resolution at a specific depth",
+            "Absorb shear waves",
+            "Convert electrical signals to RF"
+        ],
+        "answer": "Focus sound beam to increase intensity and resolution at a specific depth"
+    },
+    {
+        "question": "Angle beam wedges are usually labeled with their refracted angle in which material?",
+        "options": [
+            "Aluminum",
+            "Steel",
+            "Plastic",
+            "Water"
+        ],
+        "answer": "Steel"
+    }
+]

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <script>sessionStorage.setItem('count', 25)</script>
+    <div class="container">
+        <h1>Quiz</h1>
+        <div class="back-link">
+            <a href="../">← Back to Main Menu</a>
+        </div>
+        <p>Choose a specific quiz based on the chapters</p>
+        <form action="quiz.html" method="GET" class="selection-form">
+            <div class="selection-box">
+                <label for="question-count">Select Number of Questions:</label>
+                <select id="question-count" onchange="sessionStorage.setItem('count', value)">
+                    <option value="10">10 Questions</option>
+                    <option value="25" selected>25 Questions</option>
+                    <option value="50">50 Questions</option>
+                    <option value="10000">All Questions</option>
+                </select>
+            </div>
+        </form>
+        <div class="navigation-grid">
+            <a href="All/" class="nav-button primary">
+                All chapters quiz
+            </a>
+        </div>
+        <div class="navigation-grid">
+            <a href="Chapter-1/" class="nav-button primary">
+                Chapter 1 - General Knowledge Quiz
+            </a>
+        </div>
+        <div class="navigation-grid">
+            <a href="Chapter-2/" class="nav-button primary">
+                Chapter 2 - Fundamentals Quiz
+            </a>
+        </div>
+        <div class="navigation-grid">
+            <a href="Chapter-3/" class="nav-button primary">
+                Chapter 3 - Basic UT Technique and its Limitation Quiz
+            </a>
+        </div>
+        <div class="navigation-grid">
+            <a href="Chapter-4/" class="nav-button primary">
+                Chapter 4 - UT Equipment and Accessories Quiz
+            </a>
+        </div>
+        <div class="navigation-grid">
+            <a href="Chapter-5/" class="nav-button primary">
+                Chapter 5 - Calibration Quiz
+            </a>
+        </div>
+        <div class="navigation-grid">
+            <a href="Chapter-6/" class="nav-button primary">
+                Chapter 6 - Specific Applications Quiz
+            </a>
+        </div>
+        <div class="navigation-grid">
+            <a href="Chapter-7/" class="nav-button primary">
+                Chapter 7 - Codes and Standards Quiz
+            </a>
+        </div>
+        <div class="navigation-grid">
+            <a href="Chapter-8/" class="nav-button primary">
+                Chapter 8 - Recording and Evaluation Quiz
+            </a>
+        </div>
+        <div class="navigation-grid">
+            <a href="Chapter-9/" class="nav-button primary">
+                Chapter 9 - Special Techniques Quiz
+            </a>
+        </div>
+    </div>
+</body>
+
+</html>

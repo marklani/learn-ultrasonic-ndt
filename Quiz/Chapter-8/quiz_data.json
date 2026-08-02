@@ -1,0 +1,502 @@
+[
+    {
+        "question": "The 6 dB Drop Method (Half-Amplitude Technique) is most accurate for sizing flaws that are:",
+        "options": [
+            "Smaller than beam width",
+            "Larger than sound beam diameter",
+            "Deep internal porosity clusters",
+            "Sub-surface micro-cracks"
+        ],
+        "answer": "Larger than sound beam diameter"
+    },
+    {
+        "question": "In the 6 dB Drop Method, the edges of a flaw are defined when peak signal amplitude drops by:",
+        "options": [
+            "20%",
+            "50% (6 dB)",
+            "90% (20 dB)",
+            "100%"
+        ],
+        "answer": "50% (6 dB)"
+    },
+    {
+        "question": "When sizing flaws smaller than the sound beam diameter, the 6 dB drop method tends to:",
+        "options": [
+            "Accurately measure flaw size",
+            "Overestimate flaw physical size (measures beam width instead)",
+            "Underestimate flaw size to zero",
+            "Measure thickness only"
+        ],
+        "answer": "Overestimate flaw physical size (measures beam width instead)"
+    },
+    {
+        "question": "The 20 dB Drop Method defines flaw boundaries where indication amplitude decreases to what fraction of peak height?",
+        "options": [
+            "1/2",
+            "1/4",
+            "1/10 (10% height)",
+            "1/100"
+        ],
+        "answer": "1/10 (10% height)"
+    },
+    {
+        "question": "Which flaw sizing technique evaluates small sub-beam reflectors by comparing echo height to equivalent flat-bottom hole size?",
+        "options": [
+            "6 dB Drop Method",
+            "DGS / AVG Chart Method",
+            "20 dB Drop Method",
+            "Pitch-Catch method"
+        ],
+        "answer": "DGS / AVG Chart Method"
+    },
+    {
+        "question": "What signal characteristic distinguishes a crack from a spherical gas pore?",
+        "options": [
+            "Crack produces sharp, high amplitude, highly directional echo that drops rapidly when swiveled",
+            "Pore produces multi-peaked wide echo",
+            "Crack signal does not change with angle",
+            "Pore signal saturates screen always"
+        ],
+        "answer": "Crack produces sharp, high amplitude, highly directional echo that drops rapidly when swiveled"
+    },
+    {
+        "question": "A cluster porosity indication on an A-scan typically appears as:",
+        "options": [
+            "A single isolated sharp peak",
+            "Multiple jagged low-amplitude signals fluctuating rapidly with small probe movements",
+            "A steady flat line",
+            "A shift in backwall echo distance"
+        ],
+        "answer": "Multiple jagged low-amplitude signals fluctuating rapidly with small probe movements"
+    },
+    {
+        "question": "Under ASME Section VIII Div 1, which type of flaw indication is strictly REJECTABLE regardless of length?",
+        "options": [
+            "Spherical gas pore < 1 mm",
+            "Cracks, lack of fusion, or incomplete penetration",
+            "Isolated slag inclusion < 2 mm",
+            "Surface scratches"
+        ],
+        "answer": "Cracks, lack of fusion, or incomplete penetration"
+    },
+    {
+        "question": "In AWS D1.1 rating calculations, if Indication Rating 'd' evaluates to Class A, the flaw action required is:",
+        "options": [
+            "Accept without restriction",
+            "Reject regardless of length",
+            "Evaluate with radiographic testing",
+            "Increase scanning speed"
+        ],
+        "answer": "Reject regardless of length"
+    },
+    {
+        "question": "What physical parameter defines the 'X-coordinate' of a flaw in a weld inspection report?",
+        "options": [
+            "Distance along weld length baseline from a reference origin point (0,0)",
+            "Depth from top surface",
+            "Transverse offset distance from weld centerline",
+            "Probe angle"
+        ],
+        "answer": "Distance along weld length baseline from a reference origin point (0,0)"
+    },
+    {
+        "question": "What parameter defines the 'Y-coordinate' of a flaw in weld testing?",
+        "options": [
+            "Distance along weld length",
+            "Transverse distance/offset from weld centerline to probe index",
+            "Depth below plate surface",
+            "Sound path distance"
+        ],
+        "answer": "Transverse distance/offset from weld centerline to probe index"
+    },
+    {
+        "question": "What parameter defines the 'Z-coordinate' of a flaw in weld testing?",
+        "options": [
+            "Distance along weld baseline",
+            "Transverse distance from centerline",
+            "Vertical depth below part surface",
+            "Refracted angle"
+        ],
+        "answer": "Vertical depth below part surface"
+    },
+    {
+        "question": "An echo signal exhibits high directivity if:",
+        "options": [
+            "Its amplitude remains constant at all angles",
+            "Small changes in probe angle cause rapid drop in echo amplitude",
+            "It is non-planar",
+            "It originates from a spherical pore"
+        ],
+        "answer": "Small changes in probe angle cause rapid drop in echo amplitude"
+    },
+    {
+        "question": "Maximum Amplitude (Peak) sizing technique determines flaw boundary by moving probe until:",
+        "options": [
+            "Signal reaches absolute screen zero",
+            "Signal amplitude drops just past its maximum peaked steady plateau",
+            "Gain is increased by 20 dB",
+            "Initial pulse shifts"
+        ],
+        "answer": "Signal amplitude drops just past its maximum peaked steady plateau"
+    },
+    {
+        "question": "Which advanced sizing technique uses signal arrival time from crack tips rather than echo amplitude?",
+        "options": [
+            "6 dB Drop Method",
+            "Time of Flight Diffraction (TOFD)",
+            "20 dB Drop Method",
+            "DGS diagram"
+        ],
+        "answer": "Time of Flight Diffraction (TOFD)"
+    },
+    {
+        "question": "When evaluating an indication against a DAC curve, a signal that exceeds 100% DAC line is:",
+        "options": [
+            "Below recording level",
+            "Exceeding reference amplitude threshold and requires evaluation/recording",
+            "Automatically accepted",
+            "Noise baseline"
+        ],
+        "answer": "Exceeding reference amplitude threshold and requires evaluation/recording"
+    },
+    {
+        "question": "Recording level threshold in pressure vessel codes is typically set at:",
+        "options": [
+            "DAC 50% (-6 dB) or DAC 20%",
+            "DAC +20 dB",
+            "100% FSH strictly",
+            "Zero screen height"
+        ],
+        "answer": "DAC 50% (-6 dB) or DAC 20%"
+    },
+    {
+        "question": "What type of flaw reflection signature shows two distinct tip diffraction signals representing top and bottom edges?",
+        "options": [
+            "Spherical porosity",
+            "Through-wall planar crack",
+            "Broad slag bed",
+            "Lamination"
+        ],
+        "answer": "Through-wall planar crack"
+    },
+    {
+        "question": "If a flaw signal rises above 100% FSH and saturates screen top, how must amplitude be measured accurately?",
+        "options": [
+            "Estimate height visually",
+            "Reduce gain in known dB steps until peak falls below 100% FSH and calculate true dB level",
+            "Use Reject control",
+            "Change display color"
+        ],
+        "answer": "Reduce gain in known dB steps until peak falls below 100% FSH and calculate true dB level"
+    },
+    {
+        "question": "A key piece of information that MUST be recorded in a final UT test report is:",
+        "options": [
+            "Flaw location coordinates, peak amplitude, length, depth, and compliance evaluation",
+            "Flaw detector purchase price",
+            "Probe coaxial cable length",
+            "Ambient room lighting level"
+        ],
+        "answer": "Flaw location coordinates, peak amplitude, length, depth, and compliance evaluation"
+    },
+    {
+        "question": "When two separate linear discontinuities lie in line, codes like ASME specify they shall be evaluated as a single continuous flaw if:",
+        "options": [
+            "The separation distance between them is less than specified limit (e.g. less than length of smaller flaw)",
+            "They are 1 meter apart",
+            "They have same amplitude",
+            "They are at different angles"
+        ],
+        "answer": "The separation distance between them is less than specified limit (e.g. less than length of smaller flaw)"
+    },
+    {
+        "question": "What is the equivalent flaw rating 'd' in AWS D1.1 if indication level a = 30 dB, reference level b = 20 dB, and attenuation factor c = 4 dB?",
+        "options": [
+            "6 dB",
+            "14 dB",
+            "54 dB",
+            "10 dB"
+        ],
+        "answer": "6 dB"
+    },
+    {
+        "question": "Under AWS D1.1 criteria, a LOWER numerical Indication Rating 'd' represents:",
+        "options": [
+            "A more severe discontinuity",
+            "A smaller acceptable discontinuity",
+            "Zero flaw size",
+            "Higher attenuation"
+        ],
+        "answer": "A more severe discontinuity"
+    },
+    {
+        "question": "Planar flaws oriented parallel to ultrasonic beam axis will yield:",
+        "options": [
+            "Extremely high amplitude specular echo",
+            "Very weak or no direct specular reflection echo",
+            "Backwall doubling",
+            "Surface wave conversion"
+        ],
+        "answer": "Very weak or no direct specular reflection echo"
+    },
+    {
+        "question": "What method uses beam divergence boundary limits to correct for beam spread during 20 dB drop sizing?",
+        "options": [
+            "Beam Spread Correction overlay / Plotting scale",
+            "DGS diagram",
+            "Vertical linearity check",
+            "Through-transmission drop"
+        ],
+        "answer": "Beam Spread Correction overlay / Plotting scale"
+    },
+    {
+        "question": "The presence of incomplete joint penetration in a single-V weld typically produces strong signals at:",
+        "options": [
+            "Weld centerline root location from both sides of joint",
+            "Top crown overlay",
+            "Base metal 50 mm away",
+            "Probe wedge face"
+        ],
+        "answer": "Weld centerline root location from both sides of joint"
+    },
+    {
+        "question": "Which document record must be signed by certified NDT personnel conducting the test?",
+        "options": [
+            "Ultrasonic Test Report / Inspection Certificate",
+            "Equipment operating manual",
+            "Calibration block certificate",
+            "Raw steel mill report"
+        ],
+        "answer": "Ultrasonic Test Report / Inspection Certificate"
+    },
+    {
+        "question": "Geometric reflections in weld testing are non-defect signals caused by:",
+        "options": [
+            "Internal slag inclusions",
+            "Weld root reinforcement, cap crown geometry, or backing strip corners",
+            "Cracks in HAZ",
+            "Lack of fusion"
+        ],
+        "answer": "Weld root reinforcement, cap crown geometry, or backing strip corners"
+    },
+    {
+        "question": "How can an inspector distinguish a geometric root echo from a real root crack?",
+        "options": [
+            "By measuring exact sound path/depth, checking opposite scan side, and profiling weld geometry",
+            "By increasing PRF",
+            "By turning off display",
+            "By applying more couplant"
+        ],
+        "answer": "By measuring exact sound path/depth, checking opposite scan side, and profiling weld geometry"
+    },
+    {
+        "question": "In API 1104, accumulation of small acceptable discontinuities over a given length of pipe weld is known as:",
+        "options": [
+            "Aggregate / Cumulative flaw length limit",
+            "Linear porosity",
+            "Cluster crack",
+            "Yield rupture"
+        ],
+        "answer": "Aggregate / Cumulative flaw length limit"
+    },
+    {
+        "question": "What amplitude level relative to DAC curve requires an inspector to record a flaw in ASME Section V inspections?",
+        "options": [
+            "50% DAC (or per specified code threshold e.g. 20% or 50% DAC)",
+            "200% DAC only",
+            "100% FSH only",
+            "10% FSH baseline"
+        ],
+        "answer": "50% DAC (or per specified code threshold e.g. 20% or 50% DAC)"
+    },
+    {
+        "question": "Discontinuities aligned transverse to weld axis are detected by scanning:",
+        "options": [
+            "Parallel to weld axis with beam directed along weld length (0° and 180° orientation)",
+            "Perpendicular to weld axis across skip",
+            "Normal straight beam from top crown",
+            "Immersion C-scan"
+        ],
+        "answer": "Parallel to weld axis with beam directed along weld length (0° and 180° orientation)"
+    },
+    {
+        "question": "An indication that produces a steady high echo along a 200 mm length of rolled plate is classified as:",
+        "options": [
+            "Lamination",
+            "Cluster porosity",
+            "Root concavity",
+            "Tungsten inclusion"
+        ],
+        "answer": "Lamination"
+    },
+    {
+        "question": "When measuring flaw depth using an angle probe on an A-scan, depth (Z) is calculated from sound path (S) and angle (beta) as:",
+        "options": [
+            "Z = S * cos(beta)  (for direct 1/2 skip sound path)",
+            "Z = S * sin(beta)",
+            "Z = S * tan(beta)",
+            "Z = S / 2"
+        ],
+        "answer": "Z = S * cos(beta)  (for direct 1/2 skip sound path)"
+    },
+    {
+        "question": "Surface distance (P) from probe index point to flaw projection on plate surface is calculated as:",
+        "options": [
+            "P = S * sin(beta)",
+            "P = S * cos(beta)",
+            "P = S / tan(beta)",
+            "P = S * 2"
+        ],
+        "answer": "P = S * sin(beta)"
+    },
+    {
+        "question": "A slag line echo differs from a planar crack echo because slag:",
+        "options": [
+            "Has lower reflectivity, broader multi-peaked profile, and less directional sensitivity",
+            "Is zero amplitude",
+            "Has smooth sharp single peak",
+            "Causes mode conversion to surface wave"
+        ],
+        "answer": "Has lower reflectivity, broader multi-peaked profile, and less directional sensitivity"
+    },
+    {
+        "question": "What is the result of using a probe with too wide a sound beam when sizing a small flaw using 6 dB drop?",
+        "options": [
+            "Flaw length is severely overestimated",
+            "Flaw length is underestimated",
+            "Flaw depth calculation becomes negative",
+            "No effect on sizing"
+        ],
+        "answer": "Flaw length is severely overestimated"
+    },
+    {
+        "question": "What type of report includes C-scan color maps showing percentage wall loss across plate areas?",
+        "options": [
+            "Corrosion Mapping Inspection Report",
+            "Manual A-scan weld log",
+            "Calibration certificate",
+            "AWS D1.1 rating chart"
+        ],
+        "answer": "Corrosion Mapping Inspection Report"
+    },
+    {
+        "question": "In evaluation procedures, non-relevant indications are caused by:",
+        "options": [
+            "Part geometry changes, keyways, press fits, or surface contour reflections",
+            "Internal cracks",
+            "Lack of fusion",
+            "Slag entrapment"
+        ],
+        "answer": "Part geometry changes, keyways, press fits, or surface contour reflections"
+    },
+    {
+        "question": "To confirm whether an indication is non-relevant geometry or a real defect, an technician should:",
+        "options": [
+            "Cross-check mechanical drawings, physical measurements, and scan from alternative positions",
+            "Ignore the indication",
+            "Increase reject control to 100%",
+            "Report as crack immediately"
+        ],
+        "answer": "Cross-check mechanical drawings, physical measurements, and scan from alternative positions"
+    },
+    {
+        "question": "Equivalent Flat Bottom Hole size (EFH) evaluation is invalid if:",
+        "options": [
+            "Flaw size is larger than transducer beam diameter",
+            "Flaw is in far field",
+            "Material is steel",
+            "Probe is damped"
+        ],
+        "answer": "Flaw size is larger than transducer beam diameter"
+    },
+    {
+        "question": "Under AWS D1.1, what attenuation factor 'c' applies if sound path length in steel is 3.5 inches?",
+        "options": [
+            "5 dB ( (3.5 - 1)*2 = 5 )",
+            "7 dB",
+            "3.5 dB",
+            "2 dB"
+        ],
+        "answer": "5 dB ( (3.5 - 1)*2 = 5 )"
+    },
+    {
+        "question": "In a formal UT report, 'transfer correction value' records:",
+        "options": [
+            "The gain offset added to account for surface roughness/attenuation differences",
+            "The time required to scan part",
+            "The price per meter",
+            "The probe angle error"
+        ],
+        "answer": "The gain offset added to account for surface roughness/attenuation differences"
+    },
+    {
+        "question": "A defect that extends continuously from root to surface in a weld is classified as a:",
+        "options": [
+            "Through-wall flaw",
+            "Lamination",
+            "Pinhole pore",
+            "Inclusion line"
+        ],
+        "answer": "Through-wall flaw"
+    },
+    {
+        "question": "What is the primary benefit of digital archiving of raw UT data files?",
+        "options": [
+            "Allows independent post-test auditing and trend evaluation over time",
+            "Reduces need for certified inspectors",
+            "Eliminates surface cleaning",
+            "Increases pulser power"
+        ],
+        "answer": "Allows independent post-test auditing and trend evaluation over time"
+    },
+    {
+        "question": "Which flaw orientation is most difficult to detect with a single angle probe scanning from one side?",
+        "options": [
+            "Vertical planar flaw perpendicular to entry surface",
+            "Flaw oriented at 90° to beam path",
+            "Spherical gas pore",
+            "Lamination"
+        ],
+        "answer": "Vertical planar flaw perpendicular to entry surface"
+    },
+    {
+        "question": "Evaluation thresholds in codes are designed to:",
+        "options": [
+            "Filter out insignificant acoustic noise and focus on structurally dangerous defects",
+            "Reject 100% of tested components",
+            "Reduce inspector pay",
+            "Shorten calibration time"
+        ],
+        "answer": "Filter out insignificant acoustic noise and focus on structurally dangerous defects"
+    },
+    {
+        "question": "If a flaw length measures 15 mm using 6 dB drop and code allows maximum 10 mm, the flaw is:",
+        "options": [
+            "Rejectable",
+            "Acceptable",
+            "Non-relevant",
+            "Inconclusive"
+        ],
+        "answer": "Rejectable"
+    },
+    {
+        "question": "What parameter must be verified before evaluating echo amplitude against a DAC curve?",
+        "options": [
+            "Primary reference gain and transfer correction settings match calibration state",
+            "Screen brightness",
+            "Probe cable color",
+            "Component serial number font"
+        ],
+        "answer": "Primary reference gain and transfer correction settings match calibration state"
+    },
+    {
+        "question": "In TOFD data presentation, a flaw height is measured by calculating time difference between:",
+        "options": [
+            "Top tip diffracted signal and bottom tip diffracted signal",
+            "Lateral wave and initial pulse",
+            "Backwall echo and lateral wave",
+            "Transmitter pulse and receiver delay"
+        ],
+        "answer": "Top tip diffracted signal and bottom tip diffracted signal"
+    }
+]

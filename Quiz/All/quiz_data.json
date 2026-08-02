@@ -1,0 +1,4502 @@
+[
+    {
+        "question": "Which of the following NDT methods is primarily limited to detecting surface-breaking defects in non-porous materials?",
+        "options": [
+            "Ultrasonic Testing (UT)",
+            "Radiographic Testing (RT)",
+            "Liquid Penetrant Testing (PT)",
+            "Eddy Current Testing (ET)"
+        ],
+        "answer": "Liquid Penetrant Testing (PT)"
+    },
+    {
+        "question": "What is the approximate maximum surface-depth penetration for Eddy Current Testing (ET) in conductive materials?",
+        "options": [
+            "1 mm",
+            "8 mm",
+            "25 mm",
+            "50 mm"
+        ],
+        "answer": "8 mm"
+    },
+    {
+        "question": "Which radioisotope is commonly used as a gamma-ray source in Radiographic Testing?",
+        "options": [
+            "Cobalt-60 (Co-60)",
+            "Carbon-14 (C-14)",
+            "Uranium-235 (U-235)",
+            "Cesium-137 (Cs-137)"
+        ],
+        "answer": "Cobalt-60 (Co-60)"
+    },
+    {
+        "question": "Which crystal structure is characteristic of ferrite (alpha-iron) at room temperature?",
+        "options": [
+            "Face-Centered Cubic (FCC)",
+            "Body-Centered Cubic (BCC)",
+            "Hexagonal Close-Packed (HCP)",
+            "Orthorhombic"
+        ],
+        "answer": "Body-Centered Cubic (BCC)"
+    },
+    {
+        "question": "Austenite (gamma-iron) possesses which type of crystal lattice structure?",
+        "options": [
+            "Body-Centered Cubic (BCC)",
+            "Hexagonal Close-Packed (HCP)",
+            "Face-Centered Cubic (FCC)",
+            "Tetragonal"
+        ],
+        "answer": "Face-Centered Cubic (FCC)"
+    },
+    {
+        "question": "At what temperature does the eutectoid transformation occur in the Iron-Carbon phase diagram to form pearlite?",
+        "options": [
+            "500°C",
+            "723°C",
+            "910°C",
+            "1400°C"
+        ],
+        "answer": "723°C"
+    },
+    {
+        "question": "What is the hardest phase formed when austenite is rapidly quenched?",
+        "options": [
+            "Ferrite",
+            "Pearlite",
+            "Bainite",
+            "Martensite"
+        ],
+        "answer": "Martensite"
+    },
+    {
+        "question": "Which casting discontinuity is caused by the failure of two converging streams of molten metal to fuse together completely?",
+        "options": [
+            "Hot tear",
+            "Cold shut",
+            "Blowhole",
+            "Pipe"
+        ],
+        "answer": "Cold shut"
+    },
+    {
+        "question": "What is a ragged, branching thermal contraction crack formed during the solidifying stage of a casting called?",
+        "options": [
+            "Hot tear",
+            "Cold shut",
+            "Lamination",
+            "Seam"
+        ],
+        "answer": "Hot tear"
+    },
+    {
+        "question": "Which weld position designation represents an inclined fixed pipe at 45 degrees?",
+        "options": [
+            "1G",
+            "2G",
+            "5G",
+            "6G"
+        ],
+        "answer": "6G"
+    },
+    {
+        "question": "Which defect is characteristic of flat-rolled products caused by elongated gas voids or pipe inclusions?",
+        "options": [
+            "Lamination",
+            "Cold shut",
+            "Hot tear",
+            "Burst"
+        ],
+        "answer": "Lamination"
+    },
+    {
+        "question": "An NDT Level 2 certified individual is authorized to perform which of the following tasks?",
+        "options": [
+            "Select NDT techniques and translate codes into practical instructions",
+            "Assume total technical responsibility for an inspection facility",
+            "Only setup equipment and record results under direct supervision",
+            "Design new piezoelectric transducers"
+        ],
+        "answer": "Select NDT techniques and translate codes into practical instructions"
+    },
+    {
+        "question": "Hooke's Law applies to a material's behavior within which region?",
+        "options": [
+            "Plastic limit",
+            "Proportional / Elastic limit",
+            "Ultimate tensile strength",
+            "Fracture point"
+        ],
+        "answer": "Proportional / Elastic limit"
+    },
+    {
+        "question": "Notch toughness measures a material's resistance to:",
+        "options": [
+            "Slow creep deformation",
+            "Rupture under sudden impact loads near a stress raiser",
+            "Surface penetration and scratching",
+            "Cyclic fatigue loading"
+        ],
+        "answer": "Rupture under sudden impact loads near a stress raiser"
+    },
+    {
+        "question": "Which processing method involves blending powders, compacting them, and heating them below the melting point?",
+        "options": [
+            "Investment casting",
+            "Powder Metallurgy",
+            "Centrifugal casting",
+            "Die forging"
+        ],
+        "answer": "Powder Metallurgy"
+    },
+    {
+        "question": "Which in-service degradation mechanism is caused by repeated cyclic loading at stress concentration points?",
+        "options": [
+            "Creep",
+            "Fatigue cracking",
+            "Hydrogen embrittlement",
+            "Sponginess"
+        ],
+        "answer": "Fatigue cracking"
+    },
+    {
+        "question": "What is Cementite in the Iron-Carbon system?",
+        "options": [
+            "A soft solution of carbon in BCC iron",
+            "An intermetallic compound with formula Fe3C",
+            "A lamellar mixture of ferrite and austenite",
+            "A high-temperature FCC phase"
+        ],
+        "answer": "An intermetallic compound with formula Fe3C"
+    },
+    {
+        "question": "Which of the following is a main advantage of Ultrasonic Testing (UT) over Visual Testing (VT)?",
+        "options": [
+            "Does not require electrical power",
+            "Capable of deep internal volumetric flaw detection",
+            "Inspections are limited to surface cracks",
+            "Requires no liquid couplant"
+        ],
+        "answer": "Capable of deep internal volumetric flaw detection"
+    },
+    {
+        "question": "A material's capacity to undergo permanent plastic deformation under compressive stress is termed:",
+        "options": [
+            "Ductility",
+            "Malleability",
+            "Brittleness",
+            "Elasticity"
+        ],
+        "answer": "Malleability"
+    },
+    {
+        "question": "Which plate welding position is designated as 3G?",
+        "options": [
+            "Flat",
+            "Horizontal",
+            "Vertical",
+            "Overhead"
+        ],
+        "answer": "Vertical"
+    },
+    {
+        "question": "Which of the following is classified as an in-service defect rather than a manufacturing defect?",
+        "options": [
+            "Incomplete penetration",
+            "Stress Corrosion Cracking (SCC)",
+            "Shrinkage void",
+            "Lamination"
+        ],
+        "answer": "Stress Corrosion Cracking (SCC)"
+    },
+    {
+        "question": "Pearlite is a composite structure consisting of alternating layers of:",
+        "options": [
+            "Ferrite and Martensite",
+            "Austenite and Bainite",
+            "Ferrite and Cementite",
+            "Cementite and Martensite"
+        ],
+        "answer": "Ferrite and Cementite"
+    },
+    {
+        "question": "What is the primary role of an NDT Level 1 individual?",
+        "options": [
+            "Interpret codes and approve inspection procedures",
+            "Set up equipment, perform tests, and record results per written instructions",
+            "Select testing techniques for complex geometries",
+            "Evaluate test results independently against standards"
+        ],
+        "answer": "Set up equipment, perform tests, and record results per written instructions"
+    },
+    {
+        "question": "Which NDT method relies on magnetic flux leakage to attract fine ferromagnetic particles?",
+        "options": [
+            "Magnetic Particle Testing (MT)",
+            "Liquid Penetrant Testing (PT)",
+            "Eddy Current Testing (ET)",
+            "Radiographic Testing (RT)"
+        ],
+        "answer": "Magnetic Particle Testing (MT)"
+    },
+    {
+        "question": "What happens to the Modulus of Elasticity of a metal as temperature increases?",
+        "options": [
+            "Increases",
+            "Decreases",
+            "Remains unchanged",
+            "Fluctuates randomly"
+        ],
+        "answer": "Decreases"
+    },
+    {
+        "question": "Which of the following metals exhibits a Hexagonal Close-Packed (HCP) structure?",
+        "options": [
+            "Gold",
+            "Magnesium",
+            "Gamma-iron",
+            "Aluminum"
+        ],
+        "answer": "Magnesium"
+    },
+    {
+        "question": "High-frequency sound waves typically used in standard industrial Ultrasonic Testing range between:",
+        "options": [
+            "10 to 100 Hz",
+            "1 to 10 kHz",
+            "0.5 to 20 MHz",
+            "100 to 500 MHz"
+        ],
+        "answer": "0.5 to 20 MHz"
+    },
+    {
+        "question": "A defect formed during forging when overlapping metal is pressed into the surface without fusing is a:",
+        "options": [
+            "Lap",
+            "Pipe",
+            "Hot tear",
+            "Cold shut"
+        ],
+        "answer": "Lap"
+    },
+    {
+        "question": "Which of the following is an advantage of Liquid Penetrant Testing?",
+        "options": [
+            "Can inspect sub-surface volumetric flaws",
+            "Applicable to non-magnetic and non-metallic non-porous materials",
+            "Requires no surface cleaning",
+            "Measures material thickness accurately"
+        ],
+        "answer": "Applicable to non-magnetic and non-metallic non-porous materials"
+    },
+    {
+        "question": "What is the maximum carbon solubility in ferrite (alpha-iron)?",
+        "options": [
+            "0.025%",
+            "2.0%",
+            "4.3%",
+            "6.67%"
+        ],
+        "answer": "0.025%"
+    },
+    {
+        "question": "Which material property is measured using Rockwell, Brinell, or Vickers tests?",
+        "options": [
+            "Notch toughness",
+            "Ductility",
+            "Hardness",
+            "Elastic modulus"
+        ],
+        "answer": "Hardness"
+    },
+    {
+        "question": "In the context of NDT, what does quality assurance primarily ensure?",
+        "options": [
+            "100% rejection of all raw materials",
+            "Conformance to specifications and structural reliability",
+            "Minimum inspection cost regardless of safety",
+            "Elimination of all destructive testing methods"
+        ],
+        "answer": "Conformance to specifications and structural reliability"
+    },
+    {
+        "question": "Which pipe welding position represents a fixed horizontal pipe (5G)?",
+        "options": [
+            "Pipe is rotated while welding at top",
+            "Pipe is fixed vertically",
+            "Pipe axis is horizontal and fixed; weld is vertical",
+            "Pipe axis is inclined at 45°"
+        ],
+        "answer": "Pipe axis is horizontal and fixed; weld is vertical"
+    },
+    {
+        "question": "What type of casting uses a high-speed rotating mold to feed liquid metal against mold walls?",
+        "options": [
+            "Sand casting",
+            "Centrifugal casting",
+            "Investment casting",
+            "Die casting"
+        ],
+        "answer": "Centrifugal casting"
+    },
+    {
+        "question": "Brittle materials are characterized by:",
+        "options": [
+            "High percentage elongation before failure",
+            "Fracture with little or no plastic deformation",
+            "High impact resistance",
+            "High malleability"
+        ],
+        "answer": "Fracture with little or no plastic deformation"
+    },
+    {
+        "question": "An NDT Level 3 certified individual is responsible for:",
+        "options": [
+            "Only setting up test equipment",
+            "Directing NDT operations, approving procedures, and interpreting codes",
+            "Performing basic calibrations only",
+            "Manufacturing test blocks"
+        ],
+        "answer": "Directing NDT operations, approving procedures, and interpreting codes"
+    },
+    {
+        "question": "The primary cause of Hydrogen Embrittlement in high-strength steels is:",
+        "options": [
+            "Cyclic mechanical fatigue",
+            "Absorption of atomic hydrogen into the crystal lattice",
+            "High-temperature oxidation",
+            "Rapid quenching in oil"
+        ],
+        "answer": "Absorption of atomic hydrogen into the crystal lattice"
+    },
+    {
+        "question": "Which of the following joint types is a Butt joint?",
+        "options": [
+            "Two plates aligned edge-to-edge in the same plane",
+            "Two overlapping plates",
+            "Two plates at right angles forming a T",
+            "Two plates forming a corner"
+        ],
+        "answer": "Two plates aligned edge-to-edge in the same plane"
+    },
+    {
+        "question": "Which NDT method uses differential absorption of penetrating radiation to form an image on film or detector?",
+        "options": [
+            "Ultrasonic Testing",
+            "Radiographic Testing",
+            "Eddy Current Testing",
+            "Visual Testing"
+        ],
+        "answer": "Radiographic Testing"
+    },
+    {
+        "question": "Shrinkage cavity located in the central upper portion of an ingot during cooling is called:",
+        "options": [
+            "Pipe",
+            "Seam",
+            "Lamination",
+            "Flash crack"
+        ],
+        "answer": "Pipe"
+    },
+    {
+        "question": "What is the effect of refining grain size on the notch toughness of a metal?",
+        "options": [
+            "Decreases toughness",
+            "Increases toughness",
+            "Has no impact on toughness",
+            "Causes immediate embrittlement"
+        ],
+        "answer": "Increases toughness"
+    },
+    {
+        "question": "In Radiographic Testing, Cobalt-60 is preferred over Iridium-192 for inspecting:",
+        "options": [
+            "Thin aluminum sheets",
+            "Thicker steel sections",
+            "Plastic composites",
+            "Small diameter thin tubes"
+        ],
+        "answer": "Thicker steel sections"
+    },
+    {
+        "question": "What phase structure exists in iron between 910°C and 1400°C?",
+        "options": [
+            "Alpha-ferrite",
+            "Gamma-austenite",
+            "Delta-ferrite",
+            "Cementite"
+        ],
+        "answer": "Gamma-austenite"
+    },
+    {
+        "question": "Which NDT method requires visual access to the inspection area using tools like borescopes and magnifiers?",
+        "options": [
+            "Visual Testing (VT)",
+            "Ultrasonic Testing (UT)",
+            "Magnetic Particle Testing (MT)",
+            "Eddy Current Testing (ET)"
+        ],
+        "answer": "Visual Testing (VT)"
+    },
+    {
+        "question": "A mechanical test that calculates percentage elongation measures which property?",
+        "options": [
+            "Hardness",
+            "Ductility",
+            "Compressive strength",
+            "Fatigue limit"
+        ],
+        "answer": "Ductility"
+    },
+    {
+        "question": "Center bursts are internal ruptures formed during which manufacturing operation?",
+        "options": [
+            "Extrusion or drawing",
+            "Sand casting",
+            "Arc welding",
+            "Investment casting"
+        ],
+        "answer": "Extrusion or drawing"
+    },
+    {
+        "question": "What type of defect is a chaplet in a casting associated with?",
+        "options": [
+            "Failure of internal core supports to melt completely into matrix",
+            "Gas entrapment due to wet sand",
+            "Excessive thermal contraction at corner joints",
+            "Rapid surface oxidation"
+        ],
+        "answer": "Failure of internal core supports to melt completely into matrix"
+    },
+    {
+        "question": "The ultimate tensile strength (UTS) of a material is calculated by:",
+        "options": [
+            "Maximum Load / Original Cross-Sectional Area",
+            "Yield Load / Final Cross-Sectional Area",
+            "Maximum Load / Final Area",
+            "Elongated Length / Original Length"
+        ],
+        "answer": "Maximum Load / Original Cross-Sectional Area"
+    },
+    {
+        "question": "Which metal lattice structure work-hardens most rapidly during cold working?",
+        "options": [
+            "BCC",
+            "FCC",
+            "HCP",
+            "Simple Cubic"
+        ],
+        "answer": "HCP"
+    },
+    {
+        "question": "Creep rupture occurs under which combination of operating conditions?",
+        "options": [
+            "Cyclic high-frequency load at low temperature",
+            "Static stress at elevated temperatures over long duration",
+            "Impact load at sub-zero temperatures",
+            "Rapid pressure fluctuations at ambient temperature"
+        ],
+        "answer": "Static stress at elevated temperatures over long duration"
+    },
+    {
+        "question": "Ultrasonic waves are defined as mechanical vibrations with frequencies greater than:",
+        "options": [
+            "20 Hz",
+            "2,000 Hz",
+            "20,000 Hz (20 kHz)",
+            "2,000,000 Hz (2 MHz)"
+        ],
+        "answer": "20,000 Hz (20 kHz)"
+    },
+    {
+        "question": "Which equation correctly expresses the relationship between sound velocity (c), frequency (f), and wavelength (lambda)?",
+        "options": [
+            "lambda = c * f",
+            "lambda = c / f",
+            "c = f / lambda",
+            "f = c * lambda"
+        ],
+        "answer": "lambda = c / f"
+    },
+    {
+        "question": "What is the formula for acoustic impedance (Z)?",
+        "options": [
+            "Z = density * velocity",
+            "Z = velocity / density",
+            "Z = pressure / frequency",
+            "Z = density * wavelength"
+        ],
+        "answer": "Z = density * velocity"
+    },
+    {
+        "question": "In longitudinal waves, the motion of medium particles relative to wave propagation is:",
+        "options": [
+            "Perpendicular",
+            "Parallel",
+            "Elliptical",
+            "Complex wave symmetry"
+        ],
+        "answer": "Parallel"
+    },
+    {
+        "question": "Transverse (shear) waves can propagate through:",
+        "options": [
+            "Solids, liquids, and gases",
+            "Solids and liquids only",
+            "Solids only",
+            "Gases and liquids only"
+        ],
+        "answer": "Solids only"
+    },
+    {
+        "question": "In a given solid material, how does shear wave velocity (c_S) compare to longitudinal wave velocity (c_L)?",
+        "options": [
+            "c_S is twice c_L",
+            "c_S is approximately equal to c_L",
+            "c_S is approximately 0.5 times c_L",
+            "c_S is 0.1 times c_L"
+        ],
+        "answer": "c_S is approximately 0.5 times c_L"
+    },
+    {
+        "question": "Surface (Rayleigh) waves propagate with particle motion that is:",
+        "options": [
+            "Purely longitudinal",
+            "Elliptical near the surface",
+            "Purely transverse perpendicular to surface",
+            "Complex plate symmetrical"
+        ],
+        "answer": "Elliptical near the surface"
+    },
+    {
+        "question": "What is the approximate penetration depth of Rayleigh surface waves into a material?",
+        "options": [
+            "1 wavelength (1 lambda)",
+            "5 wavelengths",
+            "Half the part thickness",
+            "8 mm"
+        ],
+        "answer": "1 wavelength (1 lambda)"
+    },
+    {
+        "question": "What happens when sound encounters a boundary between two media with identical acoustic impedances (Z1 = Z2)?",
+        "options": [
+            "100% of sound energy reflects",
+            "Sound is fully transmitted with 0 reflection",
+            "Sound mode converts to shear wave",
+            "Sound frequency doubles"
+        ],
+        "answer": "Sound is fully transmitted with 0 reflection"
+    },
+    {
+        "question": "The acoustic pressure reflection coefficient (R) at normal incidence is given by:",
+        "options": [
+            "R = (Z2 - Z1) / (Z2 + Z1)",
+            "R = (Z2 + Z1) / (Z2 - Z1)",
+            "R = 2 * Z2 / (Z2 + Z1)",
+            "R = Z1 / Z2"
+        ],
+        "answer": "R = (Z2 - Z1) / (Z2 + Z1)"
+    },
+    {
+        "question": "What occurs at a boundary between steel and air for an incident sound beam?",
+        "options": [
+            "Total transmission into air",
+            "Near 100% reflection back into steel",
+            "Total absorption of energy",
+            "Mode conversion to radio waves"
+        ],
+        "answer": "Near 100% reflection back into steel"
+    },
+    {
+        "question": "Snell's Law for oblique incidence relates angles and velocities as:",
+        "options": [
+            "sin(alpha1)/c1 = sin(alpha2)/c2",
+            "sin(alpha1)*c1 = sin(alpha2)*c2",
+            "cos(alpha1)/c1 = cos(alpha2)/c2",
+            "alpha1 / c1 = alpha2 / c2"
+        ],
+        "answer": "sin(alpha1)/c1 = sin(alpha2)/c2"
+    },
+    {
+        "question": "The 1st Critical Angle is defined as the incident angle at which:",
+        "options": [
+            "Refracted shear wave angle reaches 90°",
+            "Refracted longitudinal wave angle reaches 90°",
+            "Reflected longitudinal wave angle reaches 0°",
+            "Surface wave speed becomes zero"
+        ],
+        "answer": "Refracted longitudinal wave angle reaches 90°"
+    },
+    {
+        "question": "To produce a pure shear wave inspection beam in steel, the incident angle must be:",
+        "options": [
+            "Below 1st critical angle",
+            "Between 1st critical angle and 2nd critical angle",
+            "Above 2nd critical angle",
+            "Exactly 0 degrees"
+        ],
+        "answer": "Between 1st critical angle and 2nd critical angle"
+    },
+    {
+        "question": "What happens if the incident angle exceeds the 2nd Critical Angle?",
+        "options": [
+            "Pure longitudinal wave is formed",
+            "Pure shear wave is formed",
+            "Rayleigh surface wave is generated",
+            "No sound enters the medium"
+        ],
+        "answer": "Rayleigh surface wave is generated"
+    },
+    {
+        "question": "The phenomenon where a piezoelectric material generates electric charge when mechanically stressed is the:",
+        "options": [
+            "Converse Piezoelectric Effect",
+            "Direct Piezoelectric Effect",
+            "Magnetostrictive Effect",
+            "Seebeck Effect"
+        ],
+        "answer": "Direct Piezoelectric Effect"
+    },
+    {
+        "question": "Which transducer material is widely considered the most efficient for standard general-purpose UT probes?",
+        "options": [
+            "Quartz",
+            "Lead Zirconate Titanate (PZT)",
+            "Lithium Sulfate",
+            "Barium Titanate"
+        ],
+        "answer": "Lead Zirconate Titanate (PZT)"
+    },
+    {
+        "question": "Which piezoelectric material is known as an exceptional receiving crystal?",
+        "options": [
+            "Quartz",
+            "Lead Zirconate Titanate (PZT)",
+            "Lithium Sulfate",
+            "Barium Titanate"
+        ],
+        "answer": "Lithium Sulfate"
+    },
+    {
+        "question": "The length of the Near Field (Fresnel Zone, N) for a flat circular transducer is given by:",
+        "options": [
+            "N = D^2 / (4 * lambda)",
+            "N = D * lambda / 4",
+            "N = 4 * D^2 / lambda",
+            "N = D^2 * f * c"
+        ],
+        "answer": "N = D^2 / (4 * lambda)"
+    },
+    {
+        "question": "Within the Near Field (Fresnel Zone) of a transducer, acoustic pressure along the central axis:",
+        "options": [
+            "Decays smoothly and predictably",
+            "Fluctuates rapidly between maxima and minima",
+            "Is constantly zero",
+            "Increases linearly with distance"
+        ],
+        "answer": "Fluctuates rapidly between maxima and minima"
+    },
+    {
+        "question": "Beam divergence half-angle (gamma) in the Far Field is calculated using which relationship?",
+        "options": [
+            "sin(gamma) = k * lambda / D",
+            "cos(gamma) = k * D / lambda",
+            "tan(gamma) = k * D * f",
+            "sin(gamma) = D / (4 * lambda)"
+        ],
+        "answer": "sin(gamma) = k * lambda / D"
+    },
+    {
+        "question": "Acoustic attenuation in a material is the combined effect of:",
+        "options": [
+            "Reflection and refraction",
+            "Absorption and scattering",
+            "Divergence and resonance",
+            "Diffraction and mode conversion"
+        ],
+        "answer": "Absorption and scattering"
+    },
+    {
+        "question": "Scattering of sound in metallic alloys increases sharply when:",
+        "options": [
+            "Grain size approaches the sound wavelength",
+            "Frequency is reduced to zero",
+            "Part thickness increases",
+            "Acoustic impedance matches air"
+        ],
+        "answer": "Grain size approaches the sound wavelength"
+    },
+    {
+        "question": "The speed of sound propagation in a material depends on:",
+        "options": [
+            "Frequency and amplitude of the transducer",
+            "Density and elastic moduli of the material",
+            "Surface roughness and couplant viscosity",
+            "Transducer diameter"
+        ],
+        "answer": "Density and elastic moduli of the material"
+    },
+    {
+        "question": "If sound frequency increases while velocity remains constant, what happens to wavelength?",
+        "options": [
+            "Increases",
+            "Decreases",
+            "Remains unchanged",
+            "Doubles"
+        ],
+        "answer": "Decreases"
+    },
+    {
+        "question": "In Lamb waves (plate waves), propagation modes are classified into:",
+        "options": [
+            "Longitudinal and Shear",
+            "Symmetrical and Asymmetrical",
+            "Rayleigh and Fresnel",
+            "Direct and Indirect"
+        ],
+        "answer": "Symmetrical and Asymmetrical"
+    },
+    {
+        "question": "What is the unit of Acoustic Impedance (Z)?",
+        "options": [
+            "Decibels (dB)",
+            "Rayl [kg/(m^2*s)]",
+            "Hertz (Hz)",
+            "Joules (J)"
+        ],
+        "answer": "Rayl [kg/(m^2*s)]"
+    },
+    {
+        "question": "The transmission sound pressure coefficient (T) at normal incidence is:",
+        "options": [
+            "T = 2 * Z2 / (Z2 + Z1)",
+            "T = (Z2 - Z1) / (Z2 + Z1)",
+            "T = Z1 / (Z1 + Z2)",
+            "T = Z2 / Z1"
+        ],
+        "answer": "T = 2 * Z2 / (Z2 + Z1)"
+    },
+    {
+        "question": "Mode conversion occurs when an incident wave hits an interface at:",
+        "options": [
+            "Normal incidence (0°)",
+            "An oblique angle",
+            "The focal point",
+            "Near field length"
+        ],
+        "answer": "An oblique angle"
+    },
+    {
+        "question": "What velocity value is used to calculate Near Field length for an angle beam wedge?",
+        "options": [
+            "Velocity of steel",
+            "Velocity of the wedge material (perspex)",
+            "Velocity of water",
+            "Velocity of air"
+        ],
+        "answer": "Velocity of the wedge material (perspex)"
+    },
+    {
+        "question": "Converse Piezoelectric Effect is utilized when a transducer is:",
+        "options": [
+            "Receiving echo signals",
+            "Transmitting ultrasonic pulses",
+            "Measuring material attenuation",
+            "Damping crystal vibrations"
+        ],
+        "answer": "Transmitting ultrasonic pulses"
+    },
+    {
+        "question": "If a 24 mm diameter, 2 MHz transducer is used in steel (c_L = 5900 m/s), what is the approximate wavelength?",
+        "options": [
+            "1.5 mm",
+            "2.95 mm",
+            "5.9 mm",
+            "11.8 mm"
+        ],
+        "answer": "2.95 mm"
+    },
+    {
+        "question": "For a circular transducer, the beam divergence constant (k) to the edge of the beam (zero pressure) is:",
+        "options": [
+            "0.51",
+            "1.08",
+            "1.22",
+            "0.707"
+        ],
+        "answer": "1.22"
+    },
+    {
+        "question": "Sound intensity (I) is proportional to:",
+        "options": [
+            "Acoustic pressure squared (p^2)",
+            "Frequency squared",
+            "Wavelength",
+            "Near field distance"
+        ],
+        "answer": "Acoustic pressure squared (p^2)"
+    },
+    {
+        "question": "The region beyond the Near Field is known as the:",
+        "options": [
+            "Fresnel Zone",
+            "Fraunhofer Zone",
+            "Dead Zone",
+            "Focal Zone"
+        ],
+        "answer": "Fraunhofer Zone"
+    },
+    {
+        "question": "Rayleigh wave velocity is approximately equal to:",
+        "options": [
+            "0.5 * c_S",
+            "0.9 * c_S",
+            "1.5 * c_S",
+            "2.0 * c_L"
+        ],
+        "answer": "0.9 * c_S"
+    },
+    {
+        "question": "Absorption converts ultrasonic acoustic energy primarily into:",
+        "options": [
+            "Electrical current",
+            "Light",
+            "Heat",
+            "Magnetic flux"
+        ],
+        "answer": "Heat"
+    },
+    {
+        "question": "Plate / Lamb waves propagate effectively when plate thickness is approximately:",
+        "options": [
+            "Equal to or on the order of the wavelength",
+            "100 times the wavelength",
+            "Equal to the transducer diameter",
+            "Greater than the near field length"
+        ],
+        "answer": "Equal to or on the order of the wavelength"
+    },
+    {
+        "question": "What is the pressure reflection coefficient R if Z1 = Z2?",
+        "options": [
+            "1.0",
+            "-1.0",
+            "0",
+            "0.5"
+        ],
+        "answer": "0"
+    },
+    {
+        "question": "Natural quartz crystals possess which primary advantage over synthetic piezoceramics?",
+        "options": [
+            "Highest piezoelectric voltage constant",
+            "Exceptional mechanical and chemical durability",
+            "Extremely low cost",
+            "High acoustic impedance matching"
+        ],
+        "answer": "Exceptional mechanical and chemical durability"
+    },
+    {
+        "question": "If transducer diameter D is doubled, the Near Field length N will:",
+        "options": [
+            "Double",
+            "Quadruple",
+            "Halve",
+            "Decrease by 4"
+        ],
+        "answer": "Quadruple"
+    },
+    {
+        "question": "What happens to beam divergence in the far field if transducer frequency is increased?",
+        "options": [
+            "Beam divergence increases",
+            "Beam divergence decreases (narrower beam)",
+            "Beam divergence remains identical",
+            "Beam converges to zero"
+        ],
+        "answer": "Beam divergence decreases (narrower beam)"
+    },
+    {
+        "question": "The 2nd Critical Angle is defined as the incident angle where the refracted wave angle reaches 90° for:",
+        "options": [
+            "Longitudinal wave",
+            "Shear wave",
+            "Rayleigh wave",
+            "Lamb wave"
+        ],
+        "answer": "Shear wave"
+    },
+    {
+        "question": "Which mode of sound vibration cannot exist inside water?",
+        "options": [
+            "Longitudinal wave",
+            "Compressional wave",
+            "Shear wave",
+            "Acoustic pressure wave"
+        ],
+        "answer": "Shear wave"
+    },
+    {
+        "question": "The total energy balance equation at a boundary interface for sound intensity coefficients is:",
+        "options": [
+            "R_I + T_I = 1",
+            "R_I - T_I = 1",
+            "R_I * T_I = 1",
+            "R_I + T_I = 0"
+        ],
+        "answer": "R_I + T_I = 1"
+    },
+    {
+        "question": "Composite piezoceramics offer which key structural advantage?",
+        "options": [
+            "High acoustic impedance",
+            "Broad bandwidth and lower acoustic impedance match to liquids/polymers",
+            "Extremely high Curie temperature",
+            "Zero attenuation"
+        ],
+        "answer": "Broad bandwidth and lower acoustic impedance match to liquids/polymers"
+    },
+    {
+        "question": "In Snell's Law, if sound travels from a low-velocity medium to a high-velocity medium, the refracted angle will be:",
+        "options": [
+            "Smaller than incident angle",
+            "Larger than incident angle",
+            "Equal to incident angle",
+            "Always 90°"
+        ],
+        "answer": "Larger than incident angle"
+    },
+    {
+        "question": "The decibel loss due to attenuation is directly proportional to:",
+        "options": [
+            "Distance traveled in medium",
+            "Transducer crystal diameter",
+            "Voltage applied to pulser",
+            "Sweep timing generator angle"
+        ],
+        "answer": "Distance traveled in medium"
+    },
+    {
+        "question": "Which of the following describes particle motion in a Transverse wave?",
+        "options": [
+            "Parallel to wave propagation",
+            "Perpendicular to wave propagation",
+            "Elliptical motion",
+            "Spiral motion"
+        ],
+        "answer": "Perpendicular to wave propagation"
+    },
+    {
+        "question": "If sound pressure ratio between two echoes is 10:1, what is the amplitude difference in decibels?",
+        "options": [
+            "6 dB",
+            "12 dB",
+            "20 dB",
+            "40 dB"
+        ],
+        "answer": "20 dB"
+    },
+    {
+        "question": "Which ultrasonic inspection method uses separate transmitting and receiving probes on opposite sides of a part?",
+        "options": [
+            "Pulse-Echo Method",
+            "Through-Transmission Method",
+            "Resonance Method",
+            "Surface Wave Method"
+        ],
+        "answer": "Through-Transmission Method"
+    },
+    {
+        "question": "A key limitation of the Through-Transmission technique is that it:",
+        "options": [
+            "Cannot detect surface defects",
+            "Provides no depth or distance location data for defects",
+            "Requires fluid immersion",
+            "Has a large main-bang dead zone"
+        ],
+        "answer": "Provides no depth or distance location data for defects"
+    },
+    {
+        "question": "Which inspection method provides single-sided access and precise depth/location information for flaws?",
+        "options": [
+            "Through-Transmission Method",
+            "Pulse-Echo Method",
+            "Air-Coupled Pitch-Catch Method",
+            "Resonance Method"
+        ],
+        "answer": "Pulse-Echo Method"
+    },
+    {
+        "question": "What is the primary function of Backing Material inside a piezoelectric probe?",
+        "options": [
+            "Focus sound beam",
+            "Damp crystal ring-down to produce short pulses",
+            "Match acoustic impedance to test piece",
+            "Protect crystal from wear"
+        ],
+        "answer": "Damp crystal ring-down to produce short pulses"
+    },
+    {
+        "question": "A probe with a heavily damped backing material exhibits:",
+        "options": [
+            "Narrow bandwidth and high power",
+            "Broad bandwidth and high axial resolution",
+            "Long pulse duration and poor resolution",
+            "Zero internal attenuation"
+        ],
+        "answer": "Broad bandwidth and high axial resolution"
+    },
+    {
+        "question": "What is the optimal thickness for an acoustic Matching Layer on a probe face?",
+        "options": [
+            "Half wavelength (lambda/2)",
+            "Quarter wavelength (lambda/4)",
+            "One full wavelength (1 lambda)",
+            "Equal to transducer crystal thickness"
+        ],
+        "answer": "Quarter wavelength (lambda/4)"
+    },
+    {
+        "question": "Dual-element (TR) probes are specifically designed to overcome which problem?",
+        "options": [
+            "High grain scattering in castings",
+            "Near-surface dead zone of single-element probes",
+            "Beam divergence in far field",
+            "Mode conversion in plastic wedges"
+        ],
+        "answer": "Near-surface dead zone of single-element probes"
+    },
+    {
+        "question": "In a Dual-Element probe, crosstalk between transmitter and receiver elements is prevented by:",
+        "options": [
+            "An internal acoustic/electrical barrier",
+            "Increasing pulse voltage",
+            "Using higher frequencies",
+            "Applying thicker matching layers"
+        ],
+        "answer": "An internal acoustic/electrical barrier"
+    },
+    {
+        "question": "Focused probes are used primarily to improve:",
+        "options": [
+            "Near field length",
+            "Lateral resolution and signal-to-noise ratio in focal zone",
+            "Maximum inspection thickness depth",
+            "Dead zone coverage"
+        ],
+        "answer": "Lateral resolution and signal-to-noise ratio in focal zone"
+    },
+    {
+        "question": "Angle beam probes generate shear waves inside steel by directing sound through a wedge made of:",
+        "options": [
+            "Aluminum",
+            "Perspex / Lucite (Plastic)",
+            "Lead",
+            "Quartz"
+        ],
+        "answer": "Perspex / Lucite (Plastic)"
+    },
+    {
+        "question": "The Tandem Technique uses two angle probes facing the same direction to detect:",
+        "options": [
+            "Surface porosity",
+            "Vertically oriented planar flaws perpendicular to surface",
+            "Lamination in thin plates",
+            "Pitting corrosion"
+        ],
+        "answer": "Vertically oriented planar flaws perpendicular to surface"
+    },
+    {
+        "question": "Immersion testing offers which primary advantage over contact testing?",
+        "options": [
+            "Eliminates need for electronic instruments",
+            "Ensures uniform coupling and allows rapid automated scanning",
+            "Uses lower frequency probes only",
+            "Eliminates water attenuation"
+        ],
+        "answer": "Ensures uniform coupling and allows rapid automated scanning"
+    },
+    {
+        "question": "In the Resonance method, resonance occurs in a plate when thickness (d) equals:",
+        "options": [
+            "n * (lambda / 2)",
+            "n * lambda",
+            "lambda / 4",
+            "2 * n * lambda"
+        ],
+        "answer": "n * (lambda / 2)"
+    },
+    {
+        "question": "What happens to the dead zone when probe pulse duration is shortened?",
+        "options": [
+            "Dead zone expands",
+            "Dead zone decreases (improves near-surface resolution)",
+            "Dead zone remains unchanged",
+            "Dead zone shifts to far field"
+        ],
+        "answer": "Dead zone decreases (improves near-surface resolution)"
+    },
+    {
+        "question": "Surface Wave (Rayleigh) testing is ideally suited for detecting:",
+        "options": [
+            "Deep mid-wall lack of fusion",
+            "Surface-breaking cracks",
+            "Centerline piping in forgings",
+            "Internal porosity in castings"
+        ],
+        "answer": "Surface-breaking cracks"
+    },
+    {
+        "question": "In Through-Transmission testing, flaw presence is indicated by:",
+        "options": [
+            "Appearance of new echo between initial pulse and backwall",
+            "Decrease or total loss of transmitted signal amplitude",
+            "Increase in backwall echo height",
+            "Shift of signal to the right"
+        ],
+        "answer": "Decrease or total loss of transmitted signal amplitude"
+    },
+    {
+        "question": "Roof angle in a Dual-Element probe refers to:",
+        "options": [
+            "The wedge angle relative to horizontal",
+            "Inward angling of transmitter and receiver crystals",
+            "Bevel angle on plastic wear shoe",
+            "Divergence angle in far field"
+        ],
+        "answer": "Inward angling of transmitter and receiver crystals"
+    },
+    {
+        "question": "Which probe type is most suitable for detecting thin wall thinning/corrosion on pipes?",
+        "options": [
+            "Single element normal beam probe",
+            "Dual element (TR) normal probe",
+            "70-degree angle beam probe",
+            "Un-damped narrow-band probe"
+        ],
+        "answer": "Dual element (TR) normal probe"
+    },
+    {
+        "question": "A probe with light, low-impedance backing material will produce:",
+        "options": [
+            "Short pulses with broad bandwidth",
+            "Longer pulse duration, higher output energy, narrow bandwidth",
+            "High axial resolution",
+            "Zero echo signal"
+        ],
+        "answer": "Longer pulse duration, higher output energy, narrow bandwidth"
+    },
+    {
+        "question": "Focusing of sound beams in immersion testing can be achieved using:",
+        "options": [
+            "Flat crystal with high gain",
+            "Curved piezoelectric elements or acoustic lenses",
+            "Thicker couplant layers",
+            "Higher gain settings"
+        ],
+        "answer": "Curved piezoelectric elements or acoustic lenses"
+    },
+    {
+        "question": "Contact testing requires a thin layer of couplant primarily to:",
+        "options": [
+            "Cool transducer element",
+            "Displace air and transfer sound energy into test piece",
+            "Increase sound velocity in steel",
+            "Damp crystal vibration"
+        ],
+        "answer": "Displace air and transfer sound energy into test piece"
+    },
+    {
+        "question": "In standard Pulse-Echo testing on a defect-free plate, the display shows:",
+        "options": [
+            "Initial pulse only",
+            "Initial pulse and backwall reflection echo",
+            "Continuous grass noise",
+            "No signals"
+        ],
+        "answer": "Initial pulse and backwall reflection echo"
+    },
+    {
+        "question": "Why is Through-Transmission ineffective for detecting laminations in plates if flaw location depth is needed?",
+        "options": [
+            "Laminations absorb sound",
+            "It measures only overall energy loss, not travel time/depth",
+            "It cannot penetrate steel",
+            "Longitudinal waves cannot detect laminations"
+        ],
+        "answer": "It measures only overall energy loss, not travel time/depth"
+    },
+    {
+        "question": "An angle probe produces a 45° refracted wave in steel. What wave mode propagates in steel?",
+        "options": [
+            "Pure longitudinal wave",
+            "Pure shear wave",
+            "Surface wave",
+            "Lamb wave"
+        ],
+        "answer": "Pure shear wave"
+    },
+    {
+        "question": "High axial resolution in ultrasonic testing requires:",
+        "options": [
+            "Long spatial pulse length",
+            "Short spatial pulse length",
+            "Un-damped transducers",
+            "Low frequency sound"
+        ],
+        "answer": "Short spatial pulse length"
+    },
+    {
+        "question": "In Immersion Testing, the water column distance between transducer and part surface must be set to:",
+        "options": [
+            "Zero",
+            "Prevent 2nd water reflection from interfering with part inspection zone",
+            "Equal the near field length exactly",
+            "Less than 1 mm"
+        ],
+        "answer": "Prevent 2nd water reflection from interfering with part inspection zone"
+    },
+    {
+        "question": "Which probe component protects piezoelectric crystal from abrasive mechanical wear during manual contact scanning?",
+        "options": [
+            "Backing mass",
+            "Wear plate / protective face plate",
+            "Matching layer",
+            "Coaxial connector"
+        ],
+        "answer": "Wear plate / protective face plate"
+    },
+    {
+        "question": "The primary disadvantage of using high frequency probes (e.g., 15 MHz) in contact testing is:",
+        "options": [
+            "Poor resolution",
+            "Increased attenuation and scattering in coarse-grained materials",
+            "Large dead zone",
+            "Inability to form pulse-echo signals"
+        ],
+        "answer": "Increased attenuation and scattering in coarse-grained materials"
+    },
+    {
+        "question": "Tandem Technique setup is typically deployed when testing:",
+        "options": [
+            "Thin sheet metals",
+            "Thick weldments for lack of side-wall fusion",
+            "Surface pitting on pipes",
+            "Plastic composite laminates"
+        ],
+        "answer": "Thick weldments for lack of side-wall fusion"
+    },
+    {
+        "question": "When sound passes from plastic wedge into steel at an angle between 1st and 2nd critical angles, what happens to longitudinal wave in steel?",
+        "options": [
+            "Refracts at 45°",
+            "Refracts at 90° (evanescent/reflected back)",
+            "Refracts at 0°",
+            "Doubles velocity"
+        ],
+        "answer": "Refracts at 90° (evanescent/reflected back)"
+    },
+    {
+        "question": "Broadband probes are characterized by:",
+        "options": [
+            "High Q factor and long ring-down",
+            "Low Q factor and short pulse length",
+            "Single operating frequency",
+            "Zero acoustic matching"
+        ],
+        "answer": "Low Q factor and short pulse length"
+    },
+    {
+        "question": "Which inspection method is best suited for high-speed continuous thickness monitoring of thin moving foil sheets?",
+        "options": [
+            "Resonance Method",
+            "Tandem Technique",
+            "Angle beam shear wave method",
+            "Manual contact pulse-echo"
+        ],
+        "answer": "Resonance Method"
+    },
+    {
+        "question": "What is the main advantage of using a focused probe over an unfocused probe?",
+        "options": [
+            "Greater penetration depth in far field",
+            "Higher sensitivity to small defects within the focal zone",
+            "Shorter near field",
+            "Elimination of couplant requirement"
+        ],
+        "answer": "Higher sensitivity to small defects within the focal zone"
+    },
+    {
+        "question": "The term 'dead zone' in Pulse-Echo UT refers to:",
+        "options": [
+            "Far field region where beam diverges",
+            "Depth region near front surface obscured by main bang / initial pulse ring-down",
+            "Area behind a large flaw shadowed from sound",
+            "Unusable frequency range"
+        ],
+        "answer": "Depth region near front surface obscured by main bang / initial pulse ring-down"
+    },
+    {
+        "question": "Which factor primarily determines the acoustic impedance matching efficiency of a matching layer?",
+        "options": [
+            "Z_layer = sqrt(Z_crystal * Z_specimen)",
+            "Z_layer = Z_crystal + Z_specimen",
+            "Z_layer = Z_crystal / Z_specimen",
+            "Z_layer = Z_water"
+        ],
+        "answer": "Z_layer = sqrt(Z_crystal * Z_specimen)"
+    },
+    {
+        "question": "Surface waves travel along part surfaces and are severely attenuated by:",
+        "options": [
+            "Internal laminations",
+            "Oil or heavy grease contamination on surface",
+            "Backwall distance",
+            "Deep grain boundary scattering"
+        ],
+        "answer": "Oil or heavy grease contamination on surface"
+    },
+    {
+        "question": "In Through-Transmission testing, alignment between transmitter and receiver probes is:",
+        "options": [
+            "Unimportant",
+            "Critical to maintain constant signal amplitude",
+            "Set at 45 degrees",
+            "Adjusted continuously"
+        ],
+        "answer": "Critical to maintain constant signal amplitude"
+    },
+    {
+        "question": "What type of wave is generated in steel when an angle beam probe operates past the 2nd Critical Angle?",
+        "options": [
+            "Longitudinal wave",
+            "Shear wave",
+            "Surface (Rayleigh) wave",
+            "Compressional wave"
+        ],
+        "answer": "Surface (Rayleigh) wave"
+    },
+    {
+        "question": "The focal length of a spherical lens probe in water compared to its focal length in steel will be:",
+        "options": [
+            "Longer in water than in steel",
+            "Shorter in water than in steel",
+            "Identical in both media",
+            "Zero in steel"
+        ],
+        "answer": "Longer in water than in steel"
+    },
+    {
+        "question": "Which configuration uses pitch-catch probes mounted on opposite sides of a plate weld?",
+        "options": [
+            "Through-Transmission / TOFD setups",
+            "Normal contact single probe",
+            "Resonance thickness gauge",
+            "Surface wave probe"
+        ],
+        "answer": "Through-Transmission / TOFD setups"
+    },
+    {
+        "question": "Why are low frequency probes (0.5 - 1 MHz) selected for inspecting coarse castings?",
+        "options": [
+            "To increase lateral resolution",
+            "To reduce acoustic scattering and attenuation",
+            "To shorten near field length",
+            "To decrease probe size"
+        ],
+        "answer": "To reduce acoustic scattering and attenuation"
+    },
+    {
+        "question": "In a Dual Probe setup, the point where transmitter and receiver beam axes intersect is the:",
+        "options": [
+            "Dead zone",
+            "Pseudo-focus / optimum sensitivity depth",
+            "Far field limit",
+            "Critical angle point"
+        ],
+        "answer": "Pseudo-focus / optimum sensitivity depth"
+    },
+    {
+        "question": "A probe described as 4 MHz, 10x10 mm, 70° indicates:",
+        "options": [
+            "4 MHz frequency, 10x10 mm element size, 70° refracted angle in steel",
+            "4 MHz frequency, 10x10 mm wedge size, 70° incident angle in wedge",
+            "4 kHz frequency, 10 cm crystal, 70° temperature limit",
+            "4 MHz frequency, 10 mm focal length, 70° beam divergence"
+        ],
+        "answer": "4 MHz frequency, 10x10 mm element size, 70° refracted angle in steel"
+    },
+    {
+        "question": "What happens if air is trapped between probe and test specimen during contact testing?",
+        "options": [
+            "Sound enters steel with higher velocity",
+            "Nearly 100% of sound energy is reflected at probe face",
+            "Signal amplitude increases by 20 dB",
+            "Shear wave conversion occurs"
+        ],
+        "answer": "Nearly 100% of sound energy is reflected at probe face"
+    },
+    {
+        "question": "Lateral resolution is defined as the ability to distinguish two flaws that are:",
+        "options": [
+            "Separated along the sound path axis",
+            "Side-by-side at the same depth perpendicular to sound path",
+            "Located at front and back surfaces",
+            "Varying in impedance"
+        ],
+        "answer": "Side-by-side at the same depth perpendicular to sound path"
+    },
+    {
+        "question": "Shortening the pulse length improves which parameter?",
+        "options": [
+            "Axial (depth) resolution",
+            "Maximum beam range",
+            "Transducer power output",
+            "Beam divergence angle"
+        ],
+        "answer": "Axial (depth) resolution"
+    },
+    {
+        "question": "Un-damped transducers are primarily chosen for applications requiring:",
+        "options": [
+            "High resolution near surface",
+            "Maximum penetration power in thick/attenuative parts",
+            "Broadband signal output",
+            "Flaw height sizing"
+        ],
+        "answer": "Maximum penetration power in thick/attenuative parts"
+    },
+    {
+        "question": "Immersion testing commonly uses which fluid as a couplant?",
+        "options": [
+            "Engine oil",
+            "Water",
+            "Glycerin",
+            "Alcohol"
+        ],
+        "answer": "Water"
+    },
+    {
+        "question": "What is the function of an acoustic lens on a transducer face?",
+        "options": [
+            "Damp back-reflected signals",
+            "Focus sound beam to increase intensity and resolution at a specific depth",
+            "Absorb shear waves",
+            "Convert electrical signals to RF"
+        ],
+        "answer": "Focus sound beam to increase intensity and resolution at a specific depth"
+    },
+    {
+        "question": "Angle beam wedges are usually labeled with their refracted angle in which material?",
+        "options": [
+            "Aluminum",
+            "Steel",
+            "Plastic",
+            "Water"
+        ],
+        "answer": "Steel"
+    },
+    {
+        "question": "Which sub-unit of an ultrasonic flaw detector triggers electrical pulses to drive the transducer periodically?",
+        "options": [
+            "Pulser / Transmitter",
+            "Receiver / Amplifier",
+            "Synchronizer / Clock",
+            "Sweep Generator"
+        ],
+        "answer": "Pulser / Transmitter"
+    },
+    {
+        "question": "The function of the Synchronizer (Timer) in an UT flaw detector is to:",
+        "options": [
+            "Amplify weak echo signals",
+            "Coordinate timing pulses between pulser and sweep generator",
+            "Convert RF signals to video",
+            "Control gain in dB"
+        ],
+        "answer": "Coordinate timing pulses between pulser and sweep generator"
+    },
+    {
+        "question": "What circuit generates the linear ramp voltage responsible for moving the CRT beam horizontally across the screen?",
+        "options": [
+            "Amplifier circuit",
+            "Sweep Generator (Time Base Generator)",
+            "Attenuator network",
+            "Rectifier circuit"
+        ],
+        "answer": "Sweep Generator (Time Base Generator)"
+    },
+    {
+        "question": "An A-Scan display presents test data as:",
+        "options": [
+            "Cross-sectional profile view of part",
+            "1D plot of time-of-flight on horizontal axis vs. echo amplitude on vertical axis",
+            "2D top-down plan view",
+            "3D volumetric rendered image"
+        ],
+        "answer": "1D plot of time-of-flight on horizontal axis vs. echo amplitude on vertical axis"
+    },
+    {
+        "question": "A B-Scan display shows:",
+        "options": [
+            "Echo amplitude vs. time",
+            "Cross-sectional profile showing defect depth vs. probe position along scan line",
+            "Top-down plan view of scanned area",
+            "Frequency spectrum of echo"
+        ],
+        "answer": "Cross-sectional profile showing defect depth vs. probe position along scan line"
+    },
+    {
+        "question": "A C-Scan presentation provides:",
+        "options": [
+            "A 2D top-view / plan map of flaw locations gated at specific depth thresholds",
+            "Signal amplitude vs horizontal scale",
+            "Cross-sectional depth profile along single line",
+            "Polar plot of beam directivity"
+        ],
+        "answer": "A 2D top-view / plan map of flaw locations gated at specific depth thresholds"
+    },
+    {
+        "question": "An echo height increases from 20% FSH to 80% FSH. What is the gain change in decibels?",
+        "options": [
+            "6 dB",
+            "12 dB",
+            "20 dB",
+            "40 dB"
+        ],
+        "answer": "12 dB"
+    },
+    {
+        "question": "If signal amplitude is reduced by 20 dB, the peak height decreases by a factor of:",
+        "options": [
+            "2",
+            "4",
+            "10",
+            "100"
+        ],
+        "answer": "10"
+    },
+    {
+        "question": "Vertical Linearity of a flaw detector refers to the proportional relationship between:",
+        "options": [
+            "Distance on screen and actual sound path",
+            "Input echo acoustic pressure and displayed vertical signal height",
+            "Gain control step size and frequency",
+            "Pulse voltage and pulse repetition rate"
+        ],
+        "answer": "Input echo acoustic pressure and displayed vertical signal height"
+    },
+    {
+        "question": "Horizontal Linearity refers to proportionality between:",
+        "options": [
+            "Displayed vertical signal height and input voltage",
+            "Sound travel time/distance and horizontal baseline echo displacement",
+            "Amplifier bandwidth and gain",
+            "Pulse duration and probe dampening"
+        ],
+        "answer": "Sound travel time/distance and horizontal baseline echo displacement"
+    },
+    {
+        "question": "Vertical linearity of an UT instrument is typically evaluated over what screen height range?",
+        "options": [
+            "0% to 50% FSH",
+            "20% to 80% (or 90%) FSH",
+            "50% to 100% FSH",
+            "10% to 30% FSH"
+        ],
+        "answer": "20% to 80% (or 90%) FSH"
+    },
+    {
+        "question": "Resolving power (resolution) of an UT flaw detector is its ability to:",
+        "options": [
+            "Detect extremely small single isolated porosity",
+            "Separate and display individual echoes from two closely spaced reflectors",
+            "Maintain constant gain across temperature changes",
+            "Generate high voltage pulses"
+        ],
+        "answer": "Separate and display individual echoes from two closely spaced reflectors"
+    },
+    {
+        "question": "In an A-scan display, the vertical axis represents:",
+        "options": [
+            "Sound velocity",
+            "Distance / Time",
+            "Signal Amplitude (%)",
+            "Probe position"
+        ],
+        "answer": "Signal Amplitude (%)"
+    },
+    {
+        "question": "In an A-scan display, the horizontal axis represents:",
+        "options": [
+            "Signal Amplitude",
+            "Sound travel time / distance",
+            "Frequency in MHz",
+            "Gain in dB"
+        ],
+        "answer": "Sound travel time / distance"
+    },
+    {
+        "question": "What display mode shows high-frequency alternating radio-frequency wave oscillations without rectification?",
+        "options": [
+            "Video mode",
+            "RF (Radio Frequency) display mode",
+            "Full-wave rectified mode",
+            "Reject mode"
+        ],
+        "answer": "RF (Radio Frequency) display mode"
+    },
+    {
+        "question": "Rectification in flaw detectors converts AC/RF echo signals into single-polarity signals. What are standard rectification modes?",
+        "options": [
+            "Linear and Logarithmic",
+            "Positive Half-Wave, Negative Half-Wave, and Full-Wave",
+            "Analog and Digital",
+            "Fresnel and Fraunhofer"
+        ],
+        "answer": "Positive Half-Wave, Negative Half-Wave, and Full-Wave"
+    },
+    {
+        "question": "The Reject (or Suppression) control in a flaw detector is used to:",
+        "options": [
+            "Increase amplifier gain",
+            "Eliminate low-amplitude grass baseline noise",
+            "Calibrate horizontal range",
+            "Shift initial pulse position"
+        ],
+        "answer": "Eliminate low-amplitude grass baseline noise"
+    },
+    {
+        "question": "A major danger of using excessive Reject / Suppression control during inspection is that it may:",
+        "options": [
+            "Distort time base calibration",
+            "Mask or suppress real small flaw signals along with noise and non-linearize amplifier response",
+            "Burn out piezoelectric element",
+            "Overheat instrument display"
+        ],
+        "answer": "Mask or suppress real small flaw signals along with noise and non-linearize amplifier response"
+    },
+    {
+        "question": "What instrument feature allows the user to monitor a specific time/depth window on the A-scan baseline for signal thresholds?",
+        "options": [
+            "Gain attenuator",
+            "Electronic Gate (Flaw Gate)",
+            "Delay line",
+            "Damping switch"
+        ],
+        "answer": "Electronic Gate (Flaw Gate)"
+    },
+    {
+        "question": "The Pulse Repetition Frequency (PRF) is defined as the:",
+        "options": [
+            "Frequency of piezoelectric crystal vibration",
+            "Number of electrical excitation pulses generated per second",
+            "Amplifier frequency bandwidth",
+            "Sweep speed of horizontal line"
+        ],
+        "answer": "Number of electrical excitation pulses generated per second"
+    },
+    {
+        "question": "If PRF is set too high during testing of long test parts, what phenomenon can occur?",
+        "options": [
+            "Excessive crystal heating",
+            "Phantom / Wrap-around echoes from previous pulses appearing in next sweep",
+            "Loss of vertical linearity",
+            "Reduction in sound velocity"
+        ],
+        "answer": "Phantom / Wrap-around echoes from previous pulses appearing in next sweep"
+    },
+    {
+        "question": "An attenuator gain change from 40 dB to 46 dB increases signal amplitude by a ratio of:",
+        "options": [
+            "1.5:1",
+            "2:1",
+            "4:1",
+            "10:1"
+        ],
+        "answer": "2:1"
+    },
+    {
+        "question": "What is the primary function of the Receiver Amplifier in an UT flaw detector?",
+        "options": [
+            "Convert DC voltage to AC",
+            "Amplify microvolt piezoelectric echo signals to displayable voltage levels",
+            "Filter out high sound velocities",
+            "Control scan head motion"
+        ],
+        "answer": "Amplify microvolt piezoelectric echo signals to displayable voltage levels"
+    },
+    {
+        "question": "Digital ultrasonic flaw detectors store A-scans using an A/D converter. The parameter determining digitalization precision of signal amplitude is:",
+        "options": [
+            "Sampling rate and bit depth (resolution)",
+            "PRF rate",
+            "Screen backlight intensity",
+            "Coaxial cable length"
+        ],
+        "answer": "Sampling rate and bit depth (resolution)"
+    },
+    {
+        "question": "Damping control on a pulser unit adjusts:",
+        "options": [
+            "Gain amplification factor",
+            "Electrical resistance across piezoelectric element to control pulse ring-down",
+            "Sweep generator speed",
+            "Gate alarm volume"
+        ],
+        "answer": "Electrical resistance across piezoelectric element to control pulse ring-down"
+    },
+    {
+        "question": "Which display format requires automated scanning and position encoding in two dimensions (X and Y)?",
+        "options": [
+            "A-scan",
+            "B-scan",
+            "C-scan",
+            "RF-scan"
+        ],
+        "answer": "C-scan"
+    },
+    {
+        "question": "Pulse Shift / Zero Offset control on an instrument screen adjusts:",
+        "options": [
+            "Overall amplifier gain",
+            "Horizontal position of initial pulse to compensate for wedge/protective face transit time",
+            "Display screen brightness",
+            "Trigger voltage threshold"
+        ],
+        "answer": "Horizontal position of initial pulse to compensate for wedge/protective face transit time"
+    },
+    {
+        "question": "If signal A is 80% FSH and signal B is 8% FSH, what is the gain difference between them?",
+        "options": [
+            "6 dB",
+            "12 dB",
+            "20 dB",
+            "40 dB"
+        ],
+        "answer": "20 dB"
+    },
+    {
+        "question": "The dynamic range of an amplifier defines its ability to handle:",
+        "options": [
+            "Maximum and minimum signal amplitudes without distortion or saturation",
+            "Highest and lowest sound velocities",
+            "Variable probe frequencies simultaneously",
+            "Extreme temperature variations"
+        ],
+        "answer": "Maximum and minimum signal amplitudes without distortion or saturation"
+    },
+    {
+        "question": "A B-scan presentation displays flaw information along which axes?",
+        "options": [
+            "Depth (time-of-flight) vs. linear probe scanning position",
+            "X-coordinate vs. Y-coordinate position",
+            "Amplitude vs. time",
+            "Frequency vs. gain"
+        ],
+        "answer": "Depth (time-of-flight) vs. linear probe scanning position"
+    },
+    {
+        "question": "A gain change of +6 dB corresponds to multiplying amplitude by:",
+        "options": [
+            "1.41",
+            "2.0",
+            "4.0",
+            "10.0"
+        ],
+        "answer": "2.0"
+    },
+    {
+        "question": "A gain change of -40 dB corresponds to reducing amplitude by a factor of:",
+        "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+        ],
+        "answer": "100"
+    },
+    {
+        "question": "Which component of an ultrasonic instrument controls the width and voltage amplitude of excitation pulse delivered to probe?",
+        "options": [
+            "Pulser",
+            "Receiver",
+            "Synchronizer",
+            "Display screen"
+        ],
+        "answer": "Pulser"
+    },
+    {
+        "question": "What type of data recording produces a full cross-sectional tomographic image of a weld along the scan path?",
+        "options": [
+            "A-scan",
+            "B-scan",
+            "Strip chart amplitude recording",
+            "Manual logbook entry"
+        ],
+        "answer": "B-scan"
+    },
+    {
+        "question": "The time base delay control allows the operator to:",
+        "options": [
+            "Expand a specific depth section of interest across the full screen width",
+            "Increase pulser voltage",
+            "Suppress background electronic noise",
+            "Filter high frequencies"
+        ],
+        "answer": "Expand a specific depth section of interest across the full screen width"
+    },
+    {
+        "question": "What is the result of setting amplifier bandwidth too narrow for a broadband probe?",
+        "options": [
+            "Pulse length increases, reducing axial resolution",
+            "Signal amplitude doubles",
+            "Near field length quadruples",
+            "Beam angle increases"
+        ],
+        "answer": "Pulse length increases, reducing axial resolution"
+    },
+    {
+        "question": "In digital UT instruments, Nyquist theorem dictates that sampling frequency must be at least:",
+        "options": [
+            "Equal to highest signal frequency",
+            "Twice the highest signal frequency component",
+            "Ten times signal frequency",
+            "Equal to PRF"
+        ],
+        "answer": "Twice the highest signal frequency component"
+    },
+    {
+        "question": "What type of gate triggers an alarm when a signal rises ABOVE a pre-set threshold?",
+        "options": [
+            "Positive threshold gate",
+            "Negative (drop-out) gate",
+            "Interface gate",
+            "Tracking delay gate"
+        ],
+        "answer": "Positive threshold gate"
+    },
+    {
+        "question": "Drop-out gating is most commonly utilized in which test setup?",
+        "options": [
+            "Pulse-Echo flaw evaluation",
+            "Through-Transmission automated testing",
+            "Manual thickness measurement",
+            "Angle beam range calibration"
+        ],
+        "answer": "Through-Transmission automated testing"
+    },
+    {
+        "question": "What calibration ensures that screen height reading directly reflects signal amplitude ratio?",
+        "options": [
+            "Vertical Linearity check",
+            "Horizontal Linearity check",
+            "Velocity calibration",
+            "Angle verification"
+        ],
+        "answer": "Vertical Linearity check"
+    },
+    {
+        "question": "What cable type is standard for connecting ultrasonic transducers to flaw detectors?",
+        "options": [
+            "Twisted pair cable",
+            "Coaxial cable (e.g., RG-58, BNC/Lemo)",
+            "Ribbon cable",
+            "Fiber optic cable"
+        ],
+        "answer": "Coaxial cable (e.g., RG-58, BNC/Lemo)"
+    },
+    {
+        "question": "A gain control calibrated in 0.5 dB steps allows precise measurement of:",
+        "options": [
+            "Sound path distance",
+            "Relative echo amplitude ratio",
+            "Wedge delay time",
+            "Refracted angle"
+        ],
+        "answer": "Relative echo amplitude ratio"
+    },
+    {
+        "question": "Which display format is standard for industrial manual ultrasonic flaw inspection units?",
+        "options": [
+            "A-scan",
+            "B-scan",
+            "C-scan",
+            "D-scan"
+        ],
+        "answer": "A-scan"
+    },
+    {
+        "question": "What parameter is adjusted by the 'Range' or 'Scale' control on a flaw detector?",
+        "options": [
+            "Instrument amplifier gain",
+            "Full-scale sound path depth displayed on horizontal axis",
+            "Pulser firing voltage",
+            "Gate threshold height"
+        ],
+        "answer": "Full-scale sound path depth displayed on horizontal axis"
+    },
+    {
+        "question": "To increase axial depth resolution, how should pulser energy and damping be adjusted?",
+        "options": [
+            "Low energy, high damping",
+            "High energy, low damping",
+            "Low energy, low damping",
+            "High energy, zero damping"
+        ],
+        "answer": "Low energy, high damping"
+    },
+    {
+        "question": "What does an encoder provide when attached to an ultrasonic scanning probe?",
+        "options": [
+            "Amplification of echo signals",
+            "Precise probe spatial position coordinates mapped to signals",
+            "Automatic gain correction",
+            "Wedge angle tracking"
+        ],
+        "answer": "Precise probe spatial position coordinates mapped to signals"
+    },
+    {
+        "question": "Which display parameter shows signal phase polarity (positive/negative half-cycle wave swings)?",
+        "options": [
+            "Full-wave rectified A-scan",
+            "Unrectified RF A-scan",
+            "B-scan depth map",
+            "C-scan amplitude plot"
+        ],
+        "answer": "Unrectified RF A-scan"
+    },
+    {
+        "question": "A screen signal measures 100% FSH. If gain is reduced by 6 dB, the signal height becomes:",
+        "options": [
+            "25% FSH",
+            "50% FSH",
+            "70.7% FSH",
+            "80% FSH"
+        ],
+        "answer": "50% FSH"
+    },
+    {
+        "question": "A signal measures 10% FSH. To increase its height to 80% FSH, the required gain increase is:",
+        "options": [
+            "6 dB",
+            "12 dB",
+            "18 dB",
+            "24 dB"
+        ],
+        "answer": "18 dB"
+    },
+    {
+        "question": "What equipment feature automatically compensates for signal attenuation over depth/time?",
+        "options": [
+            "Reject control",
+            "Time Corrected Gain (TCG) / Distance Amplitude Correction (DAC)",
+            "Pulse repetition rate",
+            "Zero offset shift"
+        ],
+        "answer": "Time Corrected Gain (TCG) / Distance Amplitude Correction (DAC)"
+    },
+    {
+        "question": "What is the primary purpose of calibrating an ultrasonic testing system?",
+        "options": [
+            "To repair damaged probe transducers",
+            "To establish predictable time-base range, sensitivity, and evaluate flaws accurately",
+            "To increase pulser output voltage",
+            "To eliminate the need for couplant"
+        ],
+        "answer": "To establish predictable time-base range, sensitivity, and evaluate flaws accurately"
+    },
+    {
+        "question": "The IIW Block No. 1 (V1 Block) features a curved sector radius of:",
+        "options": [
+            "25 mm",
+            "50 mm",
+            "100 mm",
+            "200 mm"
+        ],
+        "answer": "100 mm"
+    },
+    {
+        "question": "What probe characteristic is verified by positioning an angle beam probe on the IIW V1 block's 100 mm radius quadrant and peaking signal?",
+        "options": [
+            "Amplifier gain linearity",
+            "Probe Index Point (Beam exit point)",
+            "Dead zone depth",
+            "Refracted angle in plastic"
+        ],
+        "answer": "Probe Index Point (Beam exit point)"
+    },
+    {
+        "question": "The miniature V2 calibration block features concentric radii of:",
+        "options": [
+            "10 mm and 50 mm",
+            "25 mm and 50 mm",
+            "50 mm and 100 mm",
+            "75 mm and 150 mm"
+        ],
+        "answer": "25 mm and 50 mm"
+    },
+    {
+        "question": "Which reference block contains side-drilled holes (SDH) at specific depth sections matching production thicknesses?",
+        "options": [
+            "IIW V1 Block",
+            "V2 Block",
+            "ASME Reference Block",
+            "ASTM Area-Amplitude block"
+        ],
+        "answer": "ASME Reference Block"
+    },
+    {
+        "question": "ASTM Area-Amplitude reference block sets contain blocks with:",
+        "options": [
+            "Constant FBH diameter at varying depths",
+            "Varying FBH diameters at a constant metal path depth",
+            "Side-drilled holes at 45 degree angles",
+            "Concentric radii steps"
+        ],
+        "answer": "Varying FBH diameters at a constant metal path depth"
+    },
+    {
+        "question": "ASTM Distance-Amplitude reference block sets contain blocks with:",
+        "options": [
+            "Same FBH diameter at varying metal path distances",
+            "Different FBH diameters at same depth",
+            "Step thickness wedges only",
+            "Plastic inserts"
+        ],
+        "answer": "Same FBH diameter at varying metal path distances"
+    },
+    {
+        "question": "How is the actual refracted angle of an angle probe verified on an IIW V1 block?",
+        "options": [
+            "By scanning the 1.5 mm SDH or 50 mm hole scale mark and reading degree scale at peak echo",
+            "By measuring crystal diameter",
+            "By measuring wedge thickness",
+            "By placing probe on 100 mm radius"
+        ],
+        "answer": "By scanning the 1.5 mm SDH or 50 mm hole scale mark and reading degree scale at peak echo"
+    },
+    {
+        "question": "Distance Amplitude Correction (DAC) compensates for signal drop-off caused by:",
+        "options": [
+            "Pulser frequency shifts",
+            "Beam divergence and material attenuation over distance",
+            "Horizontal screen non-linearity",
+            "Couplant temperature change"
+        ],
+        "answer": "Beam divergence and material attenuation over distance"
+    },
+    {
+        "question": "A DAC curve is constructed on screen by drawing a line connecting peak echo points from:",
+        "options": [
+            "A series of identical reference reflectors (e.g., SDHs) at varying depths",
+            "Varying diameter holes at the same depth",
+            "Backwall echoes of stepped plate",
+            "Multiple surface cracks"
+        ],
+        "answer": "A series of identical reference reflectors (e.g., SDHs) at varying depths"
+    },
+    {
+        "question": "What does DGS (or AVG in German) stand for in ultrasonic testing?",
+        "options": [
+            "Distance-Gain-Size (Distance-Amplitude-Size)",
+            "Direct-Gated-Signal",
+            "Dual-Grid-System",
+            "Digital-Gain-Standard"
+        ],
+        "answer": "Distance-Gain-Size (Distance-Amplitude-Size)"
+    },
+    {
+        "question": "The DGS/AVG diagram compares flaw echo amplitude to equivalent reflector sizes based on:",
+        "options": [
+            "Side-drilled hole (SDH) diameters",
+            "Flat-Bottom Hole (FBH) disk reflectors mathematically",
+            "Surface crack notch depth",
+            "Plate thickness ratios"
+        ],
+        "answer": "Flat-Bottom Hole (FBH) disk reflectors mathematically"
+    },
+    {
+        "question": "To perform range calibration for a normal beam probe using a 25 mm step block to 100 mm range, screen echoes should appear at:",
+        "options": [
+            "25, 50, 75, and 100 mm",
+            "10, 20, 30, and 40 mm",
+            "50 and 100 mm only",
+            "100 mm only"
+        ],
+        "answer": "25, 50, 75, and 100 mm"
+    },
+    {
+        "question": "Transfer correction factor compensates for differences in surface roughness, curvature, and attenuation between:",
+        "options": [
+            "Calibration reference block and actual test object",
+            "Pulser and receiver circuits",
+            "IIW V1 block and V2 block",
+            "Plastic wedge and crystal"
+        ],
+        "answer": "Calibration reference block and actual test object"
+    },
+    {
+        "question": "How is transfer correction typically measured in field testing?",
+        "options": [
+            "By comparing backwall or pitch-catch echo amplitudes between calibration block and test component",
+            "By measuring probe weight",
+            "By altering probe angle",
+            "By increasing PRF"
+        ],
+        "answer": "By comparing backwall or pitch-catch echo amplitudes between calibration block and test component"
+    },
+    {
+        "question": "Verification of Horizontal Linearity requires checking that multiple backwall reflections on a parallel block are:",
+        "options": [
+            "Equidistant along horizontal baseline within tolerance",
+            "Increasing in amplitude by 6 dB each step",
+            "Decreasing in height by 50%",
+            "Filtered completely"
+        ],
+        "answer": "Equidistant along horizontal baseline within tolerance"
+    },
+    {
+        "question": "Screen Height Linearity is verified by showing that a 2:1 amplitude change produces an exact change of:",
+        "options": [
+            "3 dB",
+            "6 dB",
+            "12 dB",
+            "20 dB"
+        ],
+        "answer": "6 dB"
+    },
+    {
+        "question": "When calibrating time base range with an angle beam probe on an IIW V1 block (100 mm radius and 25 mm notch cut), signals appear at sound paths of:",
+        "options": [
+            "100 mm and 225 mm (100 + 125)",
+            "50 mm and 100 mm",
+            "25 mm and 50 mm",
+            "100 mm and 200 mm"
+        ],
+        "answer": "100 mm and 225 mm (100 + 125)"
+    },
+    {
+        "question": "What reference reflector geometry is used in ASME calibration blocks for weld inspection?",
+        "options": [
+            "Flat-bottom holes (FBH)",
+            "Side-drilled holes (SDH)",
+            "V-notches",
+            "Concentric step grooves"
+        ],
+        "answer": "Side-drilled holes (SDH)"
+    },
+    {
+        "question": "Why is a Side-Drilled Hole (SDH) considered an excellent calibration reflector for angle beam inspection at varying depths?",
+        "options": [
+            "It reflects sound equally regardless of incident beam approach angle",
+            "It acts as a flat specular mirror",
+            "It eliminates beam divergence",
+            "It produces zero mode conversion"
+        ],
+        "answer": "It reflects sound equally regardless of incident beam approach angle"
+    },
+    {
+        "question": "The diameter of FBHs in ASTM reference blocks is traditionally designated in increments of:",
+        "options": [
+            "1/16 inch",
+            "1/32 inch",
+            "1/64 inch",
+            "1 millimeter"
+        ],
+        "answer": "1/64 inch"
+    },
+    {
+        "question": "A No. 5 ASTM block has a Flat-Bottom Hole diameter of:",
+        "options": [
+            "5/16 inch",
+            "5/32 inch",
+            "5/64 inch",
+            "5 mm"
+        ],
+        "answer": "5/64 inch"
+    },
+    {
+        "question": "What physical parameter must be matched between calibration block and test piece for accurate velocity calibration?",
+        "options": [
+            "Acoustic velocity / material composition",
+            "Surface paint color",
+            "Length and width",
+            "Manufacturer name"
+        ],
+        "answer": "Acoustic velocity / material composition"
+    },
+    {
+        "question": "Couplant selection influences calibration stability. Couplant viscosity should be higher when inspecting:",
+        "options": [
+            "Smooth polished surfaces",
+            "Rough or vertical/overhead surfaces",
+            "Submerged parts in water",
+            "Thin foil sheets"
+        ],
+        "answer": "Rough or vertical/overhead surfaces"
+    },
+    {
+        "question": "What happens to the DAC curve on screen if scanning gain is increased by +6 dB?",
+        "options": [
+            "DAC curve shifts upward uniformly across all depths (or TCG curve scales)",
+            "DAC curve flattens into horizontal line",
+            "DAC curve drops to zero baseline",
+            "DAC curve disappears"
+        ],
+        "answer": "DAC curve shifts upward uniformly across all depths (or TCG curve scales)"
+    },
+    {
+        "question": "In a TCG (Time Corrected Gain) system, how are echoes from identical reflectors at different depths displayed?",
+        "options": [
+            "At decreasing heights over distance",
+            "At equal screen heights across all depths",
+            "At exponentially increasing heights",
+            "As RF waves"
+        ],
+        "answer": "At equal screen heights across all depths"
+    },
+    {
+        "question": "The plastic insert in an IIW V1 block is used primarily to:",
+        "options": [
+            "Check shear wave velocity",
+            "Check probe angle and dead zone / internal probe noise",
+            "Calibrate normal beam range",
+            "Measure crystal thickness"
+        ],
+        "answer": "Check probe angle and dead zone / internal probe noise"
+    },
+    {
+        "question": "What is the key advantage of the DGS diagram method over multi-hole DAC calibration blocks?",
+        "options": [
+            "Requires no liquid couplant",
+            "Reduces need for multiple calibration blocks with different hole sizes/depths",
+            "Works without ultrasonic equipment",
+            "Eliminates attenuation in steel"
+        ],
+        "answer": "Reduces need for multiple calibration blocks with different hole sizes/depths"
+    },
+    {
+        "question": "When calibrating delay (zero offset) on an angle probe, what time delay component is being canceled out?",
+        "options": [
+            "Sound travel time within plastic wedge",
+            "Sound path inside steel test part",
+            "Amplifier electronic warm-up time",
+            "PRF interval"
+        ],
+        "answer": "Sound travel time within plastic wedge"
+    },
+    {
+        "question": "Amplifier Linearity verification checks whether:",
+        "options": [
+            "Gain control dB changes accurately reflect signal amplitude output changes",
+            "Sweep line is horizontal",
+            "Frequency remains constant",
+            "Probe index point stays fixed"
+        ],
+        "answer": "Gain control dB changes accurately reflect signal amplitude output changes"
+    },
+    {
+        "question": "If a reference hole gives 80% FSH at 40 dB gain, what screen height will it give if gain is reduced to 34 dB?",
+        "options": [
+            "20% FSH",
+            "40% FSH",
+            "60% FSH",
+            "10% FSH"
+        ],
+        "answer": "40% FSH"
+    },
+    {
+        "question": "Side-drilled hole reflections in an ASME block are affected by depth due to:",
+        "options": [
+            "Beam divergence and beam attenuation (1/sqrt(r) to 1/r^1.5 relationship)",
+            "Linear surface friction",
+            "Probe weight",
+            "Frequency shifting"
+        ],
+        "answer": "Beam divergence and material attenuation (1/sqrt(r) to 1/r^1.5 relationship)"
+    },
+    {
+        "question": "Which parameter must be re-calibrated if the probe wedge face suffers significant mechanical wear?",
+        "options": [
+            "Probe index point, delay offset, and refracted angle",
+            "Pulser PRF",
+            "Frequency setting only",
+            "Vertical linearity"
+        ],
+        "answer": "Probe index point, delay offset, and refracted angle"
+    },
+    {
+        "question": "In IIW V1 block, the 1.5 mm diameter SDH is positioned at a depth of:",
+        "options": [
+            "15 mm",
+            "25 mm",
+            "15 mm from surface (50 mm block center)",
+            "100 mm"
+        ],
+        "answer": "15 mm from surface (50 mm block center)"
+    },
+    {
+        "question": "Area-Amplitude blocks verify which ultrasonic system characteristic?",
+        "options": [
+            "Amplifier vertical amplitude linearity relative to reflector cross-section area",
+            "Horizontal sweep speed",
+            "Angle wedge delay",
+            "Rayleigh wave velocity"
+        ],
+        "answer": "Amplifier vertical amplitude linearity relative to reflector cross-section area"
+    },
+    {
+        "question": "What is the equivalent flat bottom hole (EFH) size in DGS analysis?",
+        "options": [
+            "The diameter of a theoretical disk reflector at same depth giving identical echo height",
+            "The width of a surface crack",
+            "The diameter of the transducer crystal",
+            "The side-drilled hole length"
+        ],
+        "answer": "The diameter of a theoretical disk reflector at same depth giving identical echo height"
+    },
+    {
+        "question": "Calibration for inspection sensitivity determines:",
+        "options": [
+            "Minimum detectable flaw reflector size at a given gain setting",
+            "Maximum scanning speed of probe",
+            "Battery life of instrument",
+            "Display screen refresh rate"
+        ],
+        "answer": "Minimum detectable flaw reflector size at a given gain setting"
+    },
+    {
+        "question": "To perform sound path range calibration on a V2 block using an angle probe, the probe is aimed at:",
+        "options": [
+            "25 mm and 50 mm concentric radii faces",
+            "The 1.5 mm hole",
+            "The flat step",
+            "The plastic insert"
+        ],
+        "answer": "25 mm and 50 mm concentric radii faces"
+    },
+    {
+        "question": "Why must calibration be performed at the same temperature environment as actual field inspection?",
+        "options": [
+            "Temperature changes alter sound velocity in wedge and test material",
+            "Display screen dims at cold temperatures",
+            "Batteries fail at high temperatures",
+            "Couplant changes color"
+        ],
+        "answer": "Temperature changes alter sound velocity in wedge and test material"
+    },
+    {
+        "question": "When constructing a 3-point DAC curve on an ASME block, reflections are taken from SDHs at:",
+        "options": [
+            "1/4 T, 1/2 T, and 3/4 T depths",
+            "0 T, 1 T, and 2 T depths",
+            "Surface notch only",
+            "Backwall at 5T"
+        ],
+        "answer": "1/4 T, 1/2 T, and 3/4 T depths"
+    },
+    {
+        "question": "If a probe's index mark shifts by 2 mm due to wear, flaw location calculations will contain:",
+        "options": [
+            "A systematic positional measurement error",
+            "No error",
+            "A 20 dB gain drop",
+            "A change in frequency"
+        ],
+        "answer": "A systematic positional measurement error"
+    },
+    {
+        "question": "What reflector type is used to check dead zone on an IIW V1 block?",
+        "options": [
+            "Milled steps near the surface / plastic disk insert",
+            "100 mm radius curve",
+            "Bottom backwall at 200 mm",
+            "50 mm hole"
+        ],
+        "answer": "Milled steps near the surface / plastic disk insert"
+    },
+    {
+        "question": "A Distance-Amplitude Correction curve accounts for reflector depth, while an Evaluation Level (e.g. DAC -6 dB) sets the:",
+        "options": [
+            "Threshold for recording/evaluating discontinuities",
+            "Sweep delay interval",
+            "Probe frequency limit",
+            "Pulser damping value"
+        ],
+        "answer": "Threshold for recording/evaluating discontinuities"
+    },
+    {
+        "question": "Which block is most convenient for field verification of angle beam index and angle due to light weight?",
+        "options": [
+            "IIW V1 Block",
+            "V2 Block (Miniature)",
+            "ASME Heavy Section Block",
+            "ASTM 8-block set"
+        ],
+        "answer": "V2 Block (Miniature)"
+    },
+    {
+        "question": "The reference gain setting established during calibration is called:",
+        "options": [
+            "Primary Reference Gain (Primary Sensitivity)",
+            "Scanning Gain",
+            "Reject Gain",
+            "Damping Gain"
+        ],
+        "answer": "Primary Reference Gain (Primary Sensitivity)"
+    },
+    {
+        "question": "Scanning Gain is typically set to Primary Reference Gain plus an additional:",
+        "options": [
+            "0 dB",
+            "+6 dB to +14 dB",
+            "+30 dB",
+            "+60 dB"
+        ],
+        "answer": "+6 dB to +14 dB"
+    },
+    {
+        "question": "Why is side-drilled hole reflection amplitude less orientation-sensitive than flat-bottom hole reflection?",
+        "options": [
+            "SDH presents a cylindrical curved surface that reflects sound back along incoming ray paths",
+            "SDH is larger in area",
+            "SDH acts as a point source",
+            "SDH absorbs sound energy"
+        ],
+        "answer": "SDH presents a cylindrical curved surface that reflects sound back along incoming ray paths"
+    },
+    {
+        "question": "What is the purpose of checking system resolution using calibration blocks?",
+        "options": [
+            "Ensure close-spaced reflectors at near/far ranges can be distinguished",
+            "Verify battery life",
+            "Measure couplant density",
+            "Determine wedge sound velocity"
+        ],
+        "answer": "Ensure close-spaced reflectors at near/far ranges can be distinguished"
+    },
+    {
+        "question": "In DGS charts, sound path distance is non-dimensionalized by dividing by:",
+        "options": [
+            "Near field length (N)",
+            "Transducer crystal diameter",
+            "Wavelength",
+            "Wedge delay"
+        ],
+        "answer": "Near field length (N)"
+    },
+    {
+        "question": "When inspecting curved pipe surfaces, calibration blocks should ideally have:",
+        "options": [
+            "Flat surfaces only",
+            "Matching surface curvature to ensure equivalent couplant contact area",
+            "Double the thickness of pipe",
+            "Zero attenuation"
+        ],
+        "answer": "Matching surface curvature to ensure equivalent couplant contact area"
+    },
+    {
+        "question": "What primary microstructural condition makes ultrasonic inspection of coarse castings difficult?",
+        "options": [
+            "High magnetic permeability",
+            "Coarse grain size and dendritic structures causing severe sound scattering and attenuation",
+            "Smooth surface finish",
+            "High thermal conductivity"
+        ],
+        "answer": "Coarse grain size and dendritic structures causing severe sound scattering and attenuation"
+    },
+    {
+        "question": "To minimize grain scattering when inspecting heavy steel castings, one should select:",
+        "options": [
+            "High frequency angle probes (10-15 MHz)",
+            "Lower frequency longitudinal wave probes (0.5 - 2.25 MHz)",
+            "Surface wave probes",
+            "Focused shear wave probes"
+        ],
+        "answer": "Lower frequency longitudinal wave probes (0.5 - 2.25 MHz)"
+    },
+    {
+        "question": "Before carrying out an angle beam examination of a plate weld, the adjacent base material scan zone MUST be evaluated using:",
+        "options": [
+            "A normal beam probe to detect laminations that would block/divert the angle beam",
+            "A 70° angle probe at double gain",
+            "Surface Rayleigh wave probe",
+            "TOFD setup"
+        ],
+        "answer": "A normal beam probe to detect laminations that would block/divert the angle beam"
+    },
+    {
+        "question": "In angle beam weld testing, Skip Distance (S) on a flat plate of thickness 't' with refracted angle 'beta' is calculated as:",
+        "options": [
+            "S = 2 * t * tan(beta)",
+            "S = t * cos(beta)",
+            "S = 2 * t * sin(beta)",
+            "S = t / tan(beta)"
+        ],
+        "answer": "S = 2 * t * tan(beta)"
+    },
+    {
+        "question": "The sound path length to the bottom reflection point (half-skip) in plate thickness 't' with angle 'beta' is:",
+        "options": [
+            "W = t / cos(beta)",
+            "W = t * sin(beta)",
+            "W = 2 * t * tan(beta)",
+            "W = t / sin(beta)"
+        ],
+        "answer": "W = t / cos(beta)"
+    },
+    {
+        "question": "What is the primary manufacturing discontinuity found in rolled steel plates?",
+        "options": [
+            "Centerline bursts",
+            "Laminations parallel to plate surface",
+            "Hot tears",
+            "Cold shuts"
+        ],
+        "answer": "Laminations parallel to plate surface"
+    },
+    {
+        "question": "Forging processes generally improve ultrasonic testability of materials because they:",
+        "options": [
+            "Break down and refine coarse cast grain structures",
+            "Increase part thickness",
+            "Create smooth oxide coatings",
+            "Eliminate acoustic impedance"
+        ],
+        "answer": "Break down and refine coarse cast grain structures"
+    },
+    {
+        "question": "Internal forging ruptures caused by excessive working temperatures or stress are called:",
+        "options": [
+            "Forging bursts",
+            "Laminations",
+            "Chaplets",
+            "Incomplete penetration"
+        ],
+        "answer": "Forging bursts"
+    },
+    {
+        "question": "Hairline internal cracks in forgings caused by trapped hydrogen gas during cooling are known as:",
+        "options": [
+            "Flakes / Hydrogen hairline cracks",
+            "Laps",
+            "Seams",
+            "Cold shuts"
+        ],
+        "answer": "Flakes / Hydrogen hairline cracks"
+    },
+    {
+        "question": "Which probe motion is used during weld inspection to detect flaws oriented slightly off-axis from beam line?",
+        "options": [
+            "Traversing movement",
+            "Swiveling / Oscillating movement (+/- 15 degrees)",
+            "Longitudinal positioning",
+            "Fixed stationary position"
+        ],
+        "answer": "Swiveling / Oscillating movement (+/- 15 degrees)"
+    },
+    {
+        "question": "When inspecting fiber-reinforced composite laminates (CFRP/GFRP), the primary target defects are:",
+        "options": [
+            "Laminations",
+            "Delaminations and disbonds between layers",
+            "Cold shuts",
+            "Hydrogen flakes"
+        ],
+        "answer": "Delaminations and disbonds between layers"
+    },
+    {
+        "question": "Why is concrete testing performed using extremely low ultrasonic frequencies (20 kHz to 500 kHz)?",
+        "options": [
+            "Concrete has high velocity",
+            "Heterogeneous structure with aggregate particles causes severe high-frequency scattering",
+            "To prevent concrete cracking",
+            "Low frequency increases near field length"
+        ],
+        "answer": "Heterogeneous structure with aggregate particles causes severe high-frequency scattering"
+    },
+    {
+        "question": "On a 20 mm thick steel plate using a 60° angle probe, what is the full skip distance (S)? (tan 60° = 1.732)",
+        "options": [
+            "34.6 mm",
+            "69.3 mm",
+            "40.0 mm",
+            "120.0 mm"
+        ],
+        "answer": "69.3 mm"
+    },
+    {
+        "question": "In weld inspection, scanning from half-skip distance allows coverage of:",
+        "options": [
+            "Lower portion of weld / root region directly",
+            "Top crown area directly",
+            "Base metal 200 mm away",
+            "Probe wedge face"
+        ],
+        "answer": "Lower portion of weld / root region directly"
+    },
+    {
+        "question": "Scanning at full-skip distance inspects the upper region of the weld joint using sound that has:",
+        "options": [
+            "Reflected off the bottom surface of the plate",
+            "Traveled straight through without reflection",
+            "Converted into a Rayleigh surface wave",
+            "Passed through the root notch"
+        ],
+        "answer": "Reflected off the bottom surface of the plate"
+    },
+    {
+        "question": "What weld discontinuity appears at the root caused by failure of weld metal to fuse root faces completely?",
+        "options": [
+            "Incomplete root penetration / Lack of penetration",
+            "Slag inclusion",
+            "Transverse crown crack",
+            "Porosity cluster"
+        ],
+        "answer": "Incomplete root penetration / Lack of penetration"
+    },
+    {
+        "question": "What type of defect is planar, vertical, and located along the fusion line between weld metal and base metal?",
+        "options": [
+            "Lack of side-wall fusion",
+            "Spherical gas pore",
+            "Elongated slag line",
+            "Root concavity"
+        ],
+        "answer": "Lack of side-wall fusion"
+    },
+    {
+        "question": "When inspecting cylindrical forgings (shafts) from the outer circumference, which probe setup detects longitudinal internal defects?",
+        "options": [
+            "Normal beam radial scan or angle beam circumferential scan",
+            "Through-transmission pitch-catch",
+            "Surface Rayleigh wave probe",
+            "Flat plate step wedge probe"
+        ],
+        "answer": "Normal beam radial scan or angle beam circumferential scan"
+    },
+    {
+        "question": "In rolled bar stock, seams are surface defects originating from:",
+        "options": [
+            "Elongated surface blowholes or cracks during rolling",
+            "Hydrogen embrittlement",
+            "Shrinkage pipe at center",
+            "Excessive quenching"
+        ],
+        "answer": "Elongated surface blowholes or cracks during rolling"
+    },
+    {
+        "question": "Dual-element (TR) probes are preferred for casting thickness measurement because:",
+        "options": [
+            "They penetrate 10 meters easily",
+            "They eliminate near-surface delay and handle rough front surfaces effectively",
+            "They generate shear waves",
+            "They do not require couplant"
+        ],
+        "answer": "They eliminate near-surface delay and handle rough front surfaces effectively"
+    },
+    {
+        "question": "An intrinsic difficulty when ultrasonically inspecting austenitic stainless steel welds is:",
+        "options": [
+            "High magnetic permeability",
+            "Coarse anisotropic columnar grain structures causing beam deflection, splitting, and high noise",
+            "Low sound velocity compared to air",
+            "Lack of surface smoothness"
+        ],
+        "answer": "Coarse anisotropic columnar grain structures causing beam deflection, splitting, and high noise"
+    },
+    {
+        "question": "To inspect austenitic stainless steel welds effectively, which probe type is often specified?",
+        "options": [
+            "High frequency shear wave probes",
+            "Transmit-Receive Longitudinal (TRL) angle beam probes",
+            "Standard 70° shear wave probes",
+            "Un-damped 10 MHz normal probes"
+        ],
+        "answer": "Transmit-Receive Longitudinal (TRL) angle beam probes"
+    },
+    {
+        "question": "The purpose of raster scanning during manual weld inspection is to:",
+        "options": [
+            "Cover 100% of the target weld volume and heat-affected zone (HAZ)",
+            "Calibrate instrument time base",
+            "Measure surface roughness",
+            "Determine probe frequency"
+        ],
+        "answer": "Cover 100% of the target weld volume and heat-affected zone (HAZ)"
+    },
+    {
+        "question": "What type of weld discontinuity produces a broad, multi-peaked, irregular echo signal that remains relatively stable during probe swiveling?",
+        "options": [
+            "Gas pore",
+            "Slag inclusion",
+            "Crack tip",
+            "Lamination"
+        ],
+        "answer": "Slag inclusion"
+    },
+    {
+        "question": "Which weld defect produces a sharp, high-amplitude, highly directional reflection signal?",
+        "options": [
+            "Planar defect (e.g., Crack or Lack of Fusion)",
+            "Cluster porosity",
+            "Entrapped tungsten inclusion",
+            "Root concavity"
+        ],
+        "answer": "Planar defect (e.g., Crack or Lack of Fusion)"
+    },
+    {
+        "question": "In composite inspection, Air-Coupled Ultrasonics is selected primarily to:",
+        "options": [
+            "Avoid liquid moisture contamination or damage to sensitive composite materials",
+            "Achieve 100 MHz frequencies",
+            "Inspect 1-meter thick steel sections",
+            "Eliminate electronic gates"
+        ],
+        "answer": "Avoid liquid moisture contamination or damage to sensitive composite materials"
+    },
+    {
+        "question": "Which casting flaw appears as a highly porous sponge-like area caused by restricted liquid metal feed during freezing?",
+        "options": [
+            "Micro-shrinkage / Sponginess",
+            "Cold shut",
+            "Lamination",
+            "Lap"
+        ],
+        "answer": "Micro-shrinkage / Sponginess"
+    },
+    {
+        "question": "When inspecting thin plate welds (t < 6 mm), why are high frequency (4-5 MHz) probes with 70° angles used?",
+        "options": [
+            "To shorten skip distance and improve spatial separation of root/cap echoes",
+            "To increase near field length beyond 1 meter",
+            "To reduce longitudinal wave velocity",
+            "To bypass shear wave mode conversion"
+        ],
+        "answer": "To shorten skip distance and improve spatial separation of root/cap echoes"
+    },
+    {
+        "question": "A lamination in a base metal plate located directly in the path of a weld angle beam will cause:",
+        "options": [
+            "The angle beam to reflect away prematurely, creating an uninspected shadow zone in the weld",
+            "An increase in weld root echo height",
+            "Improved signal resolution",
+            "Mode conversion to radio waves"
+        ],
+        "answer": "The angle beam to reflect away prematurely, creating an uninspected shadow zone in the weld"
+    },
+    {
+        "question": "What parameter is calculated by multiplying part thickness 't' by 2 * tan(beta)?",
+        "options": [
+            "Full Skip Distance",
+            "Half Skip Distance",
+            "Sound Path Length",
+            "Probe Index Offset"
+        ],
+        "answer": "Full Skip Distance"
+    },
+    {
+        "question": "When testing a pipe weld from the outside circumference, beam convergence/divergence effects are caused by:",
+        "options": [
+            "Curvature of the pipe wall geometry",
+            "High wall thickness",
+            "Low frequency settings",
+            "Couplant color"
+        ],
+        "answer": "Curvature of the pipe wall geometry"
+    },
+    {
+        "question": "Root concavity in a pipe weld appears as a signal at what sound path distance?",
+        "options": [
+            "Half-skip sound path corresponding to weld root location",
+            "Full-skip top crown path",
+            "Initial pulse zero mark",
+            "Double full skip distance"
+        ],
+        "answer": "Half-skip sound path corresponding to weld root location"
+    },
+    {
+        "question": "What is a major defect found in seamless pipes originating from piercing mandrels during manufacture?",
+        "options": [
+            "Internal wall eccentricity and score marks / laps",
+            "Hot tears",
+            "Cold shuts",
+            "Chaplets"
+        ],
+        "answer": "Internal wall eccentricity and score marks / laps"
+    },
+    {
+        "question": "In forged shafts, transverse cracks are best detected by scanning:",
+        "options": [
+            "Axially along shaft end faces or using angle probes longitudinally along surface",
+            "Circumferentially around diameter",
+            "With immersion C-scan only",
+            "Using 20 kHz low frequency probes"
+        ],
+        "answer": "Axially along shaft end faces or using angle probes longitudinally along surface"
+    },
+    {
+        "question": "Immersion C-scan of composite aerospace components typically monitors:",
+        "options": [
+            "Gated echo attenuation or reflection amplitude to map delaminations",
+            "Surface optical reflection",
+            "Magnetic field distortion",
+            "Electrical resistance"
+        ],
+        "answer": "Gated echo attenuation or reflection amplitude to map delaminations"
+    },
+    {
+        "question": "In nozzles and branch connections, weld inspection is complex because:",
+        "options": [
+            "The intersection profile geometry varies continuously along the scan path",
+            "Nozzles are made of cast iron",
+            "Ultrasonic waves cannot propagate in nozzles",
+            "Sound velocity doubles at intersections"
+        ],
+        "answer": "The intersection profile geometry varies continuously along the scan path"
+    },
+    {
+        "question": "What type of wave mode is typically used for inspecting thin sheet plates using pitch-catch Lamb wave methods?",
+        "options": [
+            "Plate / Lamb waves",
+            "Pure longitudinal waves",
+            "Bulk shear waves only",
+            "Surface Rayleigh waves only"
+        ],
+        "answer": "Plate / Lamb waves"
+    },
+    {
+        "question": "When testing a weld using a 45° angle probe on 25 mm plate, what is the half-skip sound path to the bottom surface?",
+        "options": [
+            "35.3 mm (25 / cos 45°)",
+            "50.0 mm",
+            "25.0 mm",
+            "70.7 mm"
+        ],
+        "answer": "35.3 mm (25 / cos 45°)"
+    },
+    {
+        "question": "Excessive weld reinforcement (crown high cap) can cause:",
+        "options": [
+            "Spurious geometric reflections at the full-skip position",
+            "Loss of pulser voltage",
+            "Increased shear wave velocity",
+            "Damping of probe crystal"
+        ],
+        "answer": "Spurious geometric reflections at the full-skip position"
+    },
+    {
+        "question": "A smooth, isolated spherical reflector in a weld produces an echo that:",
+        "options": [
+            "Is smooth, single-peaked, and drops rapidly when probe is rotated away",
+            "Has multiple jagged peaks",
+            "Extends across full screen length",
+            "Is non-directional"
+        ],
+        "answer": "Is smooth, single-peaked, and drops rapidly when probe is rotated away"
+    },
+    {
+        "question": "Tungsten inclusions in GTAW welds produce ultrasound signals that are:",
+        "options": [
+            "Weak or small specular echoes due to spherical shape and acoustic property differences",
+            "Extremely high amplitude multi-peak echoes",
+            "Identical to laminations",
+            "Absorbed completely"
+        ],
+        "answer": "Weak or small specular echoes due to spherical shape and acoustic property differences"
+    },
+    {
+        "question": "What scanning pattern combines transverse movement, swiveling, and longitudinal movement along a weld?",
+        "options": [
+            "Raster Scanning",
+            "Static spot checking",
+            "Linear A-scan sweep",
+            "Resonance sweep"
+        ],
+        "answer": "Raster Scanning"
+    },
+    {
+        "question": "Forging flashes that are trimmed off can leave surface defects called:",
+        "options": [
+            "Flash line cracks / trimming cracks",
+            "Cold shuts",
+            "Blowholes",
+            "Chaplets"
+        ],
+        "answer": "Flash line cracks / trimming cracks"
+    },
+    {
+        "question": "What ultrasonic technique is often combined with PAUT for comprehensive volumetric pipeline weld inspection?",
+        "options": [
+            "Time of Flight Diffraction (TOFD)",
+            "Resonance testing",
+            "Eddy current array",
+            "Visual borescopes"
+        ],
+        "answer": "Time of Flight Diffraction (TOFD)"
+    },
+    {
+        "question": "When scanning a double-V butt weld, lack of interpass fusion appears:",
+        "options": [
+            "At intermediate depth locations corresponding to weld layer passes",
+            "Only at top crown surface",
+            "At 10 times plate thickness",
+            "Outside heat affected zone"
+        ],
+        "answer": "At intermediate depth locations corresponding to weld layer passes"
+    },
+    {
+        "question": "The Heat Affected Zone (HAZ) of a weld extends into:",
+        "options": [
+            "Base metal adjacent to fusion line altered by welding heat",
+            "Center of weld crown",
+            "Root gap only",
+            "Internal probe wedge"
+        ],
+        "answer": "Base metal adjacent to fusion line altered by welding heat"
+    },
+    {
+        "question": "For inspecting thick-walled pressure vessel welds (> 50 mm), why are multi-angle scans (45°, 60°, 70°) performed?",
+        "options": [
+            "To ensure orientation coverage for weld bevel angles and varying flaw orientations",
+            "To check screen horizontal linearity",
+            "To adjust instrument battery voltage",
+            "To alter sound velocity"
+        ],
+        "answer": "To ensure orientation coverage for weld bevel angles and varying flaw orientations"
+    },
+    {
+        "question": "In adhesive bond testing, a disbond between metal skin and honeycomb core causes:",
+        "options": [
+            "Total reflection of sound energy at skin-air boundary (high amplitude echo)",
+            "Total absorption of sound into core",
+            "Increase in shear wave speed",
+            "Zero reflection"
+        ],
+        "answer": "Total reflection of sound energy at skin-air boundary (high amplitude echo)"
+    },
+    {
+        "question": "In rolled steel plates, laminations are most oriented:",
+        "options": [
+            "Parallel to plate rolling surfaces",
+            "Perpendicular to plate surfaces",
+            "At 45 degrees to rolling direction",
+            "Randomly distributed in 3D"
+        ],
+        "answer": "Parallel to plate rolling surfaces"
+    },
+    {
+        "question": "Before inspecting a forging, surface preparation is necessary to:",
+        "options": [
+            "Remove loose scale, rust, and dirt to ensure good acoustic coupling",
+            "Increase material magnetic properties",
+            "Cool the forging to 0°C",
+            "Increase grain size"
+        ],
+        "answer": "Remove loose scale, rust, and dirt to ensure good acoustic coupling"
+    },
+    {
+        "question": "Which type of technical document is adopted by a legal or governing body and possesses mandatory legal compliance status?",
+        "options": [
+            "Standard",
+            "Code",
+            "Specification",
+            "Recommended Practice"
+        ],
+        "answer": "Code"
+    },
+    {
+        "question": "Which organization publishes the Boiler and Pressure Vessel Code (BPVC)?",
+        "options": [
+            "AWS",
+            "ASME",
+            "API",
+            "ISO"
+        ],
+        "answer": "ASME"
+    },
+    {
+        "question": "ASME Boiler and Pressure Vessel Code Section V specifically governs:",
+        "options": [
+            "Nuclear power plant operation",
+            "Nondestructive Examination methods and standards",
+            "Welder performance qualification",
+            "Structural steel building design"
+        ],
+        "answer": "Nondestructive Examination methods and standards"
+    },
+    {
+        "question": "Which Article of ASME Section V details Ultrasonic Examination Methods for Welds?",
+        "options": [
+            "Article 1",
+            "Article 4",
+            "Article 5",
+            "Article 9"
+        ],
+        "answer": "Article 4"
+    },
+    {
+        "question": "ASME Section V Article 5 addresses ultrasonic examination of:",
+        "options": [
+            "Materials and Fabrication",
+            "Pressure vessel welding field joints",
+            "Visual testing of valves",
+            "Radiographic film interpretation"
+        ],
+        "answer": "Materials and Fabrication"
+    },
+    {
+        "question": "Which code organization publishes the Structural Welding Code - Steel (D1.1)?",
+        "options": [
+            "ASME",
+            "AWS",
+            "API",
+            "ASTM"
+        ],
+        "answer": "AWS"
+    },
+    {
+        "question": "API Standard 1104 is widely applied to the inspection of:",
+        "options": [
+            "Cross-country oil and gas welding pipelines",
+            "Structural building steel work",
+            "Aerospace engine components",
+            "Nuclear reactor pressure vessels"
+        ],
+        "answer": "Cross-country oil and gas welding pipelines"
+    },
+    {
+        "question": "What document provides detailed, step-by-step instructions on how an NDT technician must perform a specific test to meet code standards?",
+        "options": [
+            "Written NDT Procedure",
+            "Codes of Federal Regulation",
+            "Material Safety Data Sheet",
+            "Equipment Operating Manual"
+        ],
+        "answer": "Written NDT Procedure"
+    },
+    {
+        "question": "According to ASME Section V, scanning gain must be set at a minimum of how much above primary reference level?",
+        "options": [
+            "+2 dB",
+            "+6 dB",
+            "+14 dB",
+            "+20 dB"
+        ],
+        "answer": "+6 dB"
+    },
+    {
+        "question": "In written NDT procedures, a essential variable is defined as a parameter that, if changed:",
+        "options": [
+            "Requires re-qualification of the written procedure",
+            "Does not affect testing outcome",
+            "Can be modified freely by Level 1 personnel",
+            "Only alters report formatting"
+        ],
+        "answer": "Requires re-qualification of the written procedure"
+    },
+    {
+        "question": "Which international body standardizes NDT personnel certification requirements under ISO 9712?",
+        "options": [
+            "ISO",
+            "ASME",
+            "API",
+            "IEEE"
+        ],
+        "answer": "ISO"
+    },
+    {
+        "question": "AWS D1.1 ultrasonic inspection procedures evaluate weld indications based on a calculated rating formula:",
+        "options": [
+            "Indication Rating d = a - b - c",
+            "d = a + b + c",
+            "d = a * b / c",
+            "d = 20 log(a/b)"
+        ],
+        "answer": "Indication Rating d = a - b - c"
+    },
+    {
+        "question": "In the AWS D1.1 formula d = a - b - c, what does variable 'a' represent?",
+        "options": [
+            "Discontinuity indication gain level in dB",
+            "Zero offset delay",
+            "Attenuation factor",
+            "Reference level gain dB"
+        ],
+        "answer": "Discontinuity indication gain level in dB"
+    },
+    {
+        "question": "In the AWS D1.1 formula d = a - b - c, what does variable 'b' represent?",
+        "options": [
+            "Reference indication level gain in dB",
+            "Discontinuity signal gain",
+            "Attenuation factor",
+            "Probe angle in degrees"
+        ],
+        "answer": "Reference indication level gain in dB"
+    },
+    {
+        "question": "In AWS D1.1, the attenuation factor 'c' is calculated based on sound path distance in inches as:",
+        "options": [
+            "c = (Sound Path - 1) * 2",
+            "c = Sound Path / 2",
+            "c = (Sound Path - 1)",
+            "c = 2 * Sound Path"
+        ],
+        "answer": "c = (Sound Path - 1) * 2"
+    },
+    {
+        "question": "ASTM standards primarily focus on specifying:",
+        "options": [
+            "Test methods, material specifications, and block standards",
+            "Legal construction safety codes",
+            "Petroleum refining operations",
+            "Welder salary scales"
+        ],
+        "answer": "Test methods, material specifications, and block standards"
+    },
+    {
+        "question": "Who is authorized to approve formal written NDT procedures within an organization?",
+        "options": [
+            "Level 1 Technician",
+            "Level 2 Inspector",
+            "Level 3 certified individual",
+            "Third-party welder"
+        ],
+        "answer": "Level 3 certified individual"
+    },
+    {
+        "question": "Under ASME Section V, calibration checks of the UT system must be conducted at least:",
+        "options": [
+            "Every hour and at the end of testing or change of personnel/equipment",
+            "Once per week",
+            "Once per month",
+            "Only when requested by client"
+        ],
+        "answer": "Every hour and at the end of testing or change of personnel/equipment"
+    },
+    {
+        "question": "If a calibration check during inspection shows a gain deviation exceeding 20% (or 2 dB), what must be done?",
+        "options": [
+            "Ignore deviation and continue",
+            "Void all tests performed since last valid calibration and re-examine area",
+            "Simply add 2 dB to final report",
+            "Replace the probe cable"
+        ],
+        "answer": "Void all tests performed since last valid calibration and re-examine area"
+    },
+    {
+        "question": "A document stating requirements that a specific material or component must satisfy is a:",
+        "options": [
+            "Specification",
+            "Code",
+            "Standard",
+            "Logbook"
+        ],
+        "answer": "Specification"
+    },
+    {
+        "question": "What ASME BPVC Section handles In-service Inspection of Nuclear Power Plant Components?",
+        "options": [
+            "Section I",
+            "Section V",
+            "Section VIII",
+            "Section XI"
+        ],
+        "answer": "Section XI"
+    },
+    {
+        "question": "ASME Section VIII covers rules for the construction of:",
+        "options": [
+            "Pressure Vessels",
+            "Power Boilers",
+            "Nuclear Components",
+            "Structural Bridges"
+        ],
+        "answer": "Pressure Vessels"
+    },
+    {
+        "question": "Under AWS D1.1, indications evaluated into Severity Class A are classified as:",
+        "options": [
+            "Minor discontinuities (acceptable)",
+            "Large or severe discontinuities (rejectable regardless of length)",
+            "Medium discontinuities",
+            "Non-relevant geometry"
+        ],
+        "answer": "Large or severe discontinuities (rejectable regardless of length)"
+    },
+    {
+        "question": "A non-essential variable in an NDT procedure is one that:",
+        "options": [
+            "Can be changed without requiring re-qualification of the procedure",
+            "Invalidates all test results if modified",
+            "Must be approved by legal court",
+            "Requires changing probe frequency"
+        ],
+        "answer": "Can be changed without requiring re-qualification of the procedure"
+    },
+    {
+        "question": "Which body oversees European harmonized standards for non-destructive testing?",
+        "options": [
+            "CEN / EN",
+            "ASME",
+            "API",
+            "ANSI"
+        ],
+        "answer": "CEN / EN"
+    },
+    {
+        "question": "According to ASME Section V Article 4, calibration blocks for clad materials must be constructed using:",
+        "options": [
+            "Base material with cladding process matching production part",
+            "Unclad carbon steel only",
+            "Aluminum alloy",
+            "Solid brass"
+        ],
+        "answer": "Base material with cladding process matching production part"
+    },
+    {
+        "question": "In an NDT procedure, the 'Scope' section defines:",
+        "options": [
+            "The range of materials, thicknesses, and joint configurations covered by the procedure",
+            "The cost of testing per hour",
+            "The serial numbers of flaw detectors",
+            "Level 1 test scores"
+        ],
+        "answer": "The range of materials, thicknesses, and joint configurations covered by the procedure"
+    },
+    {
+        "question": "Acceptance criteria in NDT standards specify:",
+        "options": [
+            "The thresholds separating acceptable discontinuities from rejectable defects",
+            "How to clean probes",
+            "The battery voltage minimum",
+            "The salary of Level 2 personnel"
+        ],
+        "answer": "The thresholds separating acceptable discontinuities from rejectable defects"
+    },
+    {
+        "question": "What requirement is mandatory for couplants under ASME Section V when testing nickel-based alloys?",
+        "options": [
+            "Sulfur content must be controlled and analyzed (low sulfur)",
+            "Couplant must contain salt",
+            "Couplant must be alcohol-based",
+            "Couplant must be heated to 80°C"
+        ],
+        "answer": "Sulfur content must be controlled and analyzed (low sulfur)"
+    },
+    {
+        "question": "When testing austenitic stainless steel materials under ASME Section V, couplant halogen content (chlorides) must be restricted to prevent:",
+        "options": [
+            "Stress Corrosion Cracking (SCC)",
+            "Hydrogen embrittlement",
+            "Lamination formation",
+            "Decarburization"
+        ],
+        "answer": "Stress Corrosion Cracking (SCC)"
+    },
+    {
+        "question": "A procedure qualification test record proves that:",
+        "options": [
+            "The procedure is capable of detecting required defects under test conditions",
+            "The inspector is certified for life",
+            "The flaw detector is brand new",
+            "The welding process is free of cost"
+        ],
+        "answer": "The procedure is capable of detecting required defects under test conditions"
+    },
+    {
+        "question": "Under AWS D1.1, testing of welds in statically loaded structures versus dynamically loaded structures differs in:",
+        "options": [
+            "Acceptance criteria severity levels",
+            "Sound velocity settings",
+            "Probe wedge color",
+            "PRF rate"
+        ],
+        "answer": "Acceptance criteria severity levels"
+    },
+    {
+        "question": "Recommended Practice SNT-TC-1A is published by:",
+        "options": [
+            "ASNT (American Society for Nondestructive Testing)",
+            "ASME",
+            "AWS",
+            "ISO"
+        ],
+        "answer": "ASNT (American Society for Nondestructive Testing)"
+    },
+    {
+        "question": "What is the primary function of SNT-TC-1A?",
+        "options": [
+            "Provides guidelines for employer-based qualification and certification of NDT personnel",
+            "Mandates mandatory law for pressure vessels",
+            "Specifies chemical composition of steel",
+            "Standardizes probe connector designs"
+        ],
+        "answer": "Provides guidelines for employer-based qualification and certification of NDT personnel"
+    },
+    {
+        "question": "Under ASME Section V, if a computer-based UT system is used, raw data files must be:",
+        "options": [
+            "Retained and archived as part of inspection records",
+            "Deleted immediately to save disk space",
+            "Converted to paper drawings",
+            "Sent only to transducer manufacturer"
+        ],
+        "answer": "Retained and archived as part of inspection records"
+    },
+    {
+        "question": "Surface temperature limits specified in standard UT procedures typically restrict contact scanning between:",
+        "options": [
+            "0°C and 50°C (unless high-temp wedges/couplants are qualified)",
+            "-50°C and 200°C",
+            "100°C and 500°C",
+            "Constant 20°C strictly"
+        ],
+        "answer": "0°C and 50°C (unless high-temp wedges/couplants are qualified)"
+    },
+    {
+        "question": "What is the minimum overlap required between adjacent scan passes during manual scanning according to most UT standards?",
+        "options": [
+            "10% of transducer element width",
+            "50% of element width",
+            "Zero overlap",
+            "100 mm"
+        ],
+        "answer": "10% of transducer element width"
+    },
+    {
+        "question": "In API 1104, weld acceptance standards for pipeline circumferential butt welds are based on:",
+        "options": [
+            "Defect type, individual length, and cumulative length over a 12-inch weld length",
+            "Overall vessel weight",
+            "Pipe material color",
+            "Flaw height only"
+        ],
+        "answer": "Defect type, individual length, and cumulative length over a 12-inch weld length"
+    },
+    {
+        "question": "Which document outlines technical consensus guidelines but lacks legal force unless referenced by code or contract?",
+        "options": [
+            "Standard / Recommended Practice",
+            "Code",
+            "Statutory law",
+            "Federal regulation"
+        ],
+        "answer": "Standard / Recommended Practice"
+    },
+    {
+        "question": "Under ASME Section V Article 4, angle beam examination requires scanning with two different angle wedges when:",
+        "options": [
+            "Specified by code or when geometric restrictions demand multi-angle coverage",
+            "Testing thin 2 mm sheet",
+            "Inspecting plastic pipes",
+            "Using immersion probes"
+        ],
+        "answer": "Specified by code or when geometric restrictions demand multi-angle coverage"
+    },
+    {
+        "question": "Contractual specifications override standard code rules when:",
+        "options": [
+            "They impose more stringent requirements agreed upon by contract parties",
+            "They eliminate all safety rules",
+            "They allow uncertified inspectors",
+            "They skip calibration"
+        ],
+        "answer": "They impose more stringent requirements agreed upon by contract parties"
+    },
+    {
+        "question": "An NDT Procedure must list equipment details including:",
+        "options": [
+            "Flaw detector model, probe frequency, element size, and wedge angle",
+            "Flaw detector price",
+            "Manufacturer date of coaxial cable",
+            "Inspector home address"
+        ],
+        "answer": "Flaw detector model, probe frequency, element size, and wedge angle"
+    },
+    {
+        "question": "What is the role of ISO 17025 in NDT testing facilities?",
+        "options": [
+            "Specifies general requirements for the competence of testing and calibration laboratories",
+            "Defines steel pipe dimensions",
+            "Governs underwater welding",
+            "Certifies Level 1 technicians"
+        ],
+        "answer": "Specifies general requirements for the competence of testing and calibration laboratories"
+    },
+    {
+        "question": "Under AWS D1.1, the distance factor 'c' in dB calculation accounts for:",
+        "options": [
+            "Attenuation of sound path distance in steel beyond 1 inch",
+            "Probe crystal wear",
+            "Couplant thickness",
+            "Battery discharge"
+        ],
+        "answer": "Attenuation of sound path distance in steel beyond 1 inch"
+    },
+    {
+        "question": "What ASME Section covers Rules for Construction of Power Boilers?",
+        "options": [
+            "Section I",
+            "Section IV",
+            "Section V",
+            "Section VIII"
+        ],
+        "answer": "Section I"
+    },
+    {
+        "question": "In an NDT audit, an inspector must demonstrate procedure compliance by:",
+        "options": [
+            "Performing a practical demonstration strictly following written procedure steps",
+            "Reciting Snell's law",
+            "Showing equipment purchase receipt",
+            "Drawing an A-scan by hand"
+        ],
+        "answer": "Performing a practical demonstration strictly following written procedure steps"
+    },
+    {
+        "question": "When scanning speed is specified in a procedure, exceeding this speed can cause:",
+        "options": [
+            "Missed defect indications due to display refresh or alarm gate response lag",
+            "Overheating of probe",
+            "Increased sound velocity",
+            "Decrease in part thickness"
+        ],
+        "answer": "Missed defect indications due to display refresh or alarm gate response lag"
+    },
+    {
+        "question": "Under ASME Section V, calibration block material must be:",
+        "options": [
+            "Same product form, material specification, or equivalent P-Number grouping as test object",
+            "Commercial soft aluminum",
+            "Austenitic stainless steel for all carbon steel parts",
+            "Plastic"
+        ],
+        "answer": "Same product form, material specification, or equivalent P-Number grouping as test object"
+    },
+    {
+        "question": "What designation is given to a formal modification to a written NDT procedure?",
+        "options": [
+            "Procedure Revision / Amendment",
+            "New Code",
+            "Calibration certificate",
+            "Logbook entry"
+        ],
+        "answer": "Procedure Revision / Amendment"
+    },
+    {
+        "question": "A Level 2 technician is authorized to evaluate weld quality against acceptance standards found in:",
+        "options": [
+            "Applicable codes, standards, and approved procedures",
+            "Personal opinion",
+            "Unapproved online forums",
+            "Equipment instruction manual"
+        ],
+        "answer": "Applicable codes, standards, and approved procedures"
+    },
+    {
+        "question": "The 6 dB Drop Method (Half-Amplitude Technique) is most accurate for sizing flaws that are:",
+        "options": [
+            "Smaller than beam width",
+            "Larger than sound beam diameter",
+            "Deep internal porosity clusters",
+            "Sub-surface micro-cracks"
+        ],
+        "answer": "Larger than sound beam diameter"
+    },
+    {
+        "question": "In the 6 dB Drop Method, the edges of a flaw are defined when peak signal amplitude drops by:",
+        "options": [
+            "20%",
+            "50% (6 dB)",
+            "90% (20 dB)",
+            "100%"
+        ],
+        "answer": "50% (6 dB)"
+    },
+    {
+        "question": "When sizing flaws smaller than the sound beam diameter, the 6 dB drop method tends to:",
+        "options": [
+            "Accurately measure flaw size",
+            "Overestimate flaw physical size (measures beam width instead)",
+            "Underestimate flaw size to zero",
+            "Measure thickness only"
+        ],
+        "answer": "Overestimate flaw physical size (measures beam width instead)"
+    },
+    {
+        "question": "The 20 dB Drop Method defines flaw boundaries where indication amplitude decreases to what fraction of peak height?",
+        "options": [
+            "1/2",
+            "1/4",
+            "1/10 (10% height)",
+            "1/100"
+        ],
+        "answer": "1/10 (10% height)"
+    },
+    {
+        "question": "Which flaw sizing technique evaluates small sub-beam reflectors by comparing echo height to equivalent flat-bottom hole size?",
+        "options": [
+            "6 dB Drop Method",
+            "DGS / AVG Chart Method",
+            "20 dB Drop Method",
+            "Pitch-Catch method"
+        ],
+        "answer": "DGS / AVG Chart Method"
+    },
+    {
+        "question": "What signal characteristic distinguishes a crack from a spherical gas pore?",
+        "options": [
+            "Crack produces sharp, high amplitude, highly directional echo that drops rapidly when swiveled",
+            "Pore produces multi-peaked wide echo",
+            "Crack signal does not change with angle",
+            "Pore signal saturates screen always"
+        ],
+        "answer": "Crack produces sharp, high amplitude, highly directional echo that drops rapidly when swiveled"
+    },
+    {
+        "question": "A cluster porosity indication on an A-scan typically appears as:",
+        "options": [
+            "A single isolated sharp peak",
+            "Multiple jagged low-amplitude signals fluctuating rapidly with small probe movements",
+            "A steady flat line",
+            "A shift in backwall echo distance"
+        ],
+        "answer": "Multiple jagged low-amplitude signals fluctuating rapidly with small probe movements"
+    },
+    {
+        "question": "Under ASME Section VIII Div 1, which type of flaw indication is strictly REJECTABLE regardless of length?",
+        "options": [
+            "Spherical gas pore < 1 mm",
+            "Cracks, lack of fusion, or incomplete penetration",
+            "Isolated slag inclusion < 2 mm",
+            "Surface scratches"
+        ],
+        "answer": "Cracks, lack of fusion, or incomplete penetration"
+    },
+    {
+        "question": "In AWS D1.1 rating calculations, if Indication Rating 'd' evaluates to Class A, the flaw action required is:",
+        "options": [
+            "Accept without restriction",
+            "Reject regardless of length",
+            "Evaluate with radiographic testing",
+            "Increase scanning speed"
+        ],
+        "answer": "Reject regardless of length"
+    },
+    {
+        "question": "What physical parameter defines the 'X-coordinate' of a flaw in a weld inspection report?",
+        "options": [
+            "Distance along weld length baseline from a reference origin point (0,0)",
+            "Depth from top surface",
+            "Transverse offset distance from weld centerline",
+            "Probe angle"
+        ],
+        "answer": "Distance along weld length baseline from a reference origin point (0,0)"
+    },
+    {
+        "question": "What parameter defines the 'Y-coordinate' of a flaw in weld testing?",
+        "options": [
+            "Distance along weld length",
+            "Transverse distance/offset from weld centerline to probe index",
+            "Depth below plate surface",
+            "Sound path distance"
+        ],
+        "answer": "Transverse distance/offset from weld centerline to probe index"
+    },
+    {
+        "question": "What parameter defines the 'Z-coordinate' of a flaw in weld testing?",
+        "options": [
+            "Distance along weld baseline",
+            "Transverse distance from centerline",
+            "Vertical depth below part surface",
+            "Refracted angle"
+        ],
+        "answer": "Vertical depth below part surface"
+    },
+    {
+        "question": "An echo signal exhibits high directivity if:",
+        "options": [
+            "Its amplitude remains constant at all angles",
+            "Small changes in probe angle cause rapid drop in echo amplitude",
+            "It is non-planar",
+            "It originates from a spherical pore"
+        ],
+        "answer": "Small changes in probe angle cause rapid drop in echo amplitude"
+    },
+    {
+        "question": "Maximum Amplitude (Peak) sizing technique determines flaw boundary by moving probe until:",
+        "options": [
+            "Signal reaches absolute screen zero",
+            "Signal amplitude drops just past its maximum peaked steady plateau",
+            "Gain is increased by 20 dB",
+            "Initial pulse shifts"
+        ],
+        "answer": "Signal amplitude drops just past its maximum peaked steady plateau"
+    },
+    {
+        "question": "Which advanced sizing technique uses signal arrival time from crack tips rather than echo amplitude?",
+        "options": [
+            "6 dB Drop Method",
+            "Time of Flight Diffraction (TOFD)",
+            "20 dB Drop Method",
+            "DGS diagram"
+        ],
+        "answer": "Time of Flight Diffraction (TOFD)"
+    },
+    {
+        "question": "When evaluating an indication against a DAC curve, a signal that exceeds 100% DAC line is:",
+        "options": [
+            "Below recording level",
+            "Exceeding reference amplitude threshold and requires evaluation/recording",
+            "Automatically accepted",
+            "Noise baseline"
+        ],
+        "answer": "Exceeding reference amplitude threshold and requires evaluation/recording"
+    },
+    {
+        "question": "Recording level threshold in pressure vessel codes is typically set at:",
+        "options": [
+            "DAC 50% (-6 dB) or DAC 20%",
+            "DAC +20 dB",
+            "100% FSH strictly",
+            "Zero screen height"
+        ],
+        "answer": "DAC 50% (-6 dB) or DAC 20%"
+    },
+    {
+        "question": "What type of flaw reflection signature shows two distinct tip diffraction signals representing top and bottom edges?",
+        "options": [
+            "Spherical porosity",
+            "Through-wall planar crack",
+            "Broad slag bed",
+            "Lamination"
+        ],
+        "answer": "Through-wall planar crack"
+    },
+    {
+        "question": "If a flaw signal rises above 100% FSH and saturates screen top, how must amplitude be measured accurately?",
+        "options": [
+            "Estimate height visually",
+            "Reduce gain in known dB steps until peak falls below 100% FSH and calculate true dB level",
+            "Use Reject control",
+            "Change display color"
+        ],
+        "answer": "Reduce gain in known dB steps until peak falls below 100% FSH and calculate true dB level"
+    },
+    {
+        "question": "A key piece of information that MUST be recorded in a final UT test report is:",
+        "options": [
+            "Flaw location coordinates, peak amplitude, length, depth, and compliance evaluation",
+            "Flaw detector purchase price",
+            "Probe coaxial cable length",
+            "Ambient room lighting level"
+        ],
+        "answer": "Flaw location coordinates, peak amplitude, length, depth, and compliance evaluation"
+    },
+    {
+        "question": "When two separate linear discontinuities lie in line, codes like ASME specify they shall be evaluated as a single continuous flaw if:",
+        "options": [
+            "The separation distance between them is less than specified limit (e.g. less than length of smaller flaw)",
+            "They are 1 meter apart",
+            "They have same amplitude",
+            "They are at different angles"
+        ],
+        "answer": "The separation distance between them is less than specified limit (e.g. less than length of smaller flaw)"
+    },
+    {
+        "question": "What is the equivalent flaw rating 'd' in AWS D1.1 if indication level a = 30 dB, reference level b = 20 dB, and attenuation factor c = 4 dB?",
+        "options": [
+            "6 dB",
+            "14 dB",
+            "54 dB",
+            "10 dB"
+        ],
+        "answer": "6 dB"
+    },
+    {
+        "question": "Under AWS D1.1 criteria, a LOWER numerical Indication Rating 'd' represents:",
+        "options": [
+            "A more severe discontinuity",
+            "A smaller acceptable discontinuity",
+            "Zero flaw size",
+            "Higher attenuation"
+        ],
+        "answer": "A more severe discontinuity"
+    },
+    {
+        "question": "Planar flaws oriented parallel to ultrasonic beam axis will yield:",
+        "options": [
+            "Extremely high amplitude specular echo",
+            "Very weak or no direct specular reflection echo",
+            "Backwall doubling",
+            "Surface wave conversion"
+        ],
+        "answer": "Very weak or no direct specular reflection echo"
+    },
+    {
+        "question": "What method uses beam divergence boundary limits to correct for beam spread during 20 dB drop sizing?",
+        "options": [
+            "Beam Spread Correction overlay / Plotting scale",
+            "DGS diagram",
+            "Vertical linearity check",
+            "Through-transmission drop"
+        ],
+        "answer": "Beam Spread Correction overlay / Plotting scale"
+    },
+    {
+        "question": "The presence of incomplete joint penetration in a single-V weld typically produces strong signals at:",
+        "options": [
+            "Weld centerline root location from both sides of joint",
+            "Top crown overlay",
+            "Base metal 50 mm away",
+            "Probe wedge face"
+        ],
+        "answer": "Weld centerline root location from both sides of joint"
+    },
+    {
+        "question": "Which document record must be signed by certified NDT personnel conducting the test?",
+        "options": [
+            "Ultrasonic Test Report / Inspection Certificate",
+            "Equipment operating manual",
+            "Calibration block certificate",
+            "Raw steel mill report"
+        ],
+        "answer": "Ultrasonic Test Report / Inspection Certificate"
+    },
+    {
+        "question": "Geometric reflections in weld testing are non-defect signals caused by:",
+        "options": [
+            "Internal slag inclusions",
+            "Weld root reinforcement, cap crown geometry, or backing strip corners",
+            "Cracks in HAZ",
+            "Lack of fusion"
+        ],
+        "answer": "Weld root reinforcement, cap crown geometry, or backing strip corners"
+    },
+    {
+        "question": "How can an inspector distinguish a geometric root echo from a real root crack?",
+        "options": [
+            "By measuring exact sound path/depth, checking opposite scan side, and profiling weld geometry",
+            "By increasing PRF",
+            "By turning off display",
+            "By applying more couplant"
+        ],
+        "answer": "By measuring exact sound path/depth, checking opposite scan side, and profiling weld geometry"
+    },
+    {
+        "question": "In API 1104, accumulation of small acceptable discontinuities over a given length of pipe weld is known as:",
+        "options": [
+            "Aggregate / Cumulative flaw length limit",
+            "Linear porosity",
+            "Cluster crack",
+            "Yield rupture"
+        ],
+        "answer": "Aggregate / Cumulative flaw length limit"
+    },
+    {
+        "question": "What amplitude level relative to DAC curve requires an inspector to record a flaw in ASME Section V inspections?",
+        "options": [
+            "50% DAC (or per specified code threshold e.g. 20% or 50% DAC)",
+            "200% DAC only",
+            "100% FSH only",
+            "10% FSH baseline"
+        ],
+        "answer": "50% DAC (or per specified code threshold e.g. 20% or 50% DAC)"
+    },
+    {
+        "question": "Discontinuities aligned transverse to weld axis are detected by scanning:",
+        "options": [
+            "Parallel to weld axis with beam directed along weld length (0° and 180° orientation)",
+            "Perpendicular to weld axis across skip",
+            "Normal straight beam from top crown",
+            "Immersion C-scan"
+        ],
+        "answer": "Parallel to weld axis with beam directed along weld length (0° and 180° orientation)"
+    },
+    {
+        "question": "An indication that produces a steady high echo along a 200 mm length of rolled plate is classified as:",
+        "options": [
+            "Lamination",
+            "Cluster porosity",
+            "Root concavity",
+            "Tungsten inclusion"
+        ],
+        "answer": "Lamination"
+    },
+    {
+        "question": "When measuring flaw depth using an angle probe on an A-scan, depth (Z) is calculated from sound path (S) and angle (beta) as:",
+        "options": [
+            "Z = S * cos(beta)  (for direct 1/2 skip sound path)",
+            "Z = S * sin(beta)",
+            "Z = S * tan(beta)",
+            "Z = S / 2"
+        ],
+        "answer": "Z = S * cos(beta)  (for direct 1/2 skip sound path)"
+    },
+    {
+        "question": "Surface distance (P) from probe index point to flaw projection on plate surface is calculated as:",
+        "options": [
+            "P = S * sin(beta)",
+            "P = S * cos(beta)",
+            "P = S / tan(beta)",
+            "P = S * 2"
+        ],
+        "answer": "P = S * sin(beta)"
+    },
+    {
+        "question": "A slag line echo differs from a planar crack echo because slag:",
+        "options": [
+            "Has lower reflectivity, broader multi-peaked profile, and less directional sensitivity",
+            "Is zero amplitude",
+            "Has smooth sharp single peak",
+            "Causes mode conversion to surface wave"
+        ],
+        "answer": "Has lower reflectivity, broader multi-peaked profile, and less directional sensitivity"
+    },
+    {
+        "question": "What is the result of using a probe with too wide a sound beam when sizing a small flaw using 6 dB drop?",
+        "options": [
+            "Flaw length is severely overestimated",
+            "Flaw length is underestimated",
+            "Flaw depth calculation becomes negative",
+            "No effect on sizing"
+        ],
+        "answer": "Flaw length is severely overestimated"
+    },
+    {
+        "question": "What type of report includes C-scan color maps showing percentage wall loss across plate areas?",
+        "options": [
+            "Corrosion Mapping Inspection Report",
+            "Manual A-scan weld log",
+            "Calibration certificate",
+            "AWS D1.1 rating chart"
+        ],
+        "answer": "Corrosion Mapping Inspection Report"
+    },
+    {
+        "question": "In evaluation procedures, non-relevant indications are caused by:",
+        "options": [
+            "Part geometry changes, keyways, press fits, or surface contour reflections",
+            "Internal cracks",
+            "Lack of fusion",
+            "Slag entrapment"
+        ],
+        "answer": "Part geometry changes, keyways, press fits, or surface contour reflections"
+    },
+    {
+        "question": "To confirm whether an indication is non-relevant geometry or a real defect, an technician should:",
+        "options": [
+            "Cross-check mechanical drawings, physical measurements, and scan from alternative positions",
+            "Ignore the indication",
+            "Increase reject control to 100%",
+            "Report as crack immediately"
+        ],
+        "answer": "Cross-check mechanical drawings, physical measurements, and scan from alternative positions"
+    },
+    {
+        "question": "Equivalent Flat Bottom Hole size (EFH) evaluation is invalid if:",
+        "options": [
+            "Flaw size is larger than transducer beam diameter",
+            "Flaw is in far field",
+            "Material is steel",
+            "Probe is damped"
+        ],
+        "answer": "Flaw size is larger than transducer beam diameter"
+    },
+    {
+        "question": "Under AWS D1.1, what attenuation factor 'c' applies if sound path length in steel is 3.5 inches?",
+        "options": [
+            "5 dB ( (3.5 - 1)*2 = 5 )",
+            "7 dB",
+            "3.5 dB",
+            "2 dB"
+        ],
+        "answer": "5 dB ( (3.5 - 1)*2 = 5 )"
+    },
+    {
+        "question": "In a formal UT report, 'transfer correction value' records:",
+        "options": [
+            "The gain offset added to account for surface roughness/attenuation differences",
+            "The time required to scan part",
+            "The price per meter",
+            "The probe angle error"
+        ],
+        "answer": "The gain offset added to account for surface roughness/attenuation differences"
+    },
+    {
+        "question": "A defect that extends continuously from root to surface in a weld is classified as a:",
+        "options": [
+            "Through-wall flaw",
+            "Lamination",
+            "Pinhole pore",
+            "Inclusion line"
+        ],
+        "answer": "Through-wall flaw"
+    },
+    {
+        "question": "What is the primary benefit of digital archiving of raw UT data files?",
+        "options": [
+            "Allows independent post-test auditing and trend evaluation over time",
+            "Reduces need for certified inspectors",
+            "Eliminates surface cleaning",
+            "Increases pulser power"
+        ],
+        "answer": "Allows independent post-test auditing and trend evaluation over time"
+    },
+    {
+        "question": "Which flaw orientation is most difficult to detect with a single angle probe scanning from one side?",
+        "options": [
+            "Vertical planar flaw perpendicular to entry surface",
+            "Flaw oriented at 90° to beam path",
+            "Spherical gas pore",
+            "Lamination"
+        ],
+        "answer": "Vertical planar flaw perpendicular to entry surface"
+    },
+    {
+        "question": "Evaluation thresholds in codes are designed to:",
+        "options": [
+            "Filter out insignificant acoustic noise and focus on structurally dangerous defects",
+            "Reject 100% of tested components",
+            "Reduce inspector pay",
+            "Shorten calibration time"
+        ],
+        "answer": "Filter out insignificant acoustic noise and focus on structurally dangerous defects"
+    },
+    {
+        "question": "If a flaw length measures 15 mm using 6 dB drop and code allows maximum 10 mm, the flaw is:",
+        "options": [
+            "Rejectable",
+            "Acceptable",
+            "Non-relevant",
+            "Inconclusive"
+        ],
+        "answer": "Rejectable"
+    },
+    {
+        "question": "What parameter must be verified before evaluating echo amplitude against a DAC curve?",
+        "options": [
+            "Primary reference gain and transfer correction settings match calibration state",
+            "Screen brightness",
+            "Probe cable color",
+            "Component serial number font"
+        ],
+        "answer": "Primary reference gain and transfer correction settings match calibration state"
+    },
+    {
+        "question": "In TOFD data presentation, a flaw height is measured by calculating time difference between:",
+        "options": [
+            "Top tip diffracted signal and bottom tip diffracted signal",
+            "Lateral wave and initial pulse",
+            "Backwall echo and lateral wave",
+            "Transmitter pulse and receiver delay"
+        ],
+        "answer": "Top tip diffracted signal and bottom tip diffracted signal"
+    },
+    {
+        "question": "Phased Array Ultrasonic Testing (PAUT) utilizes transducers containing:",
+        "options": [
+            "A single large crystal",
+            "Multiple individual piezoelectric elements controlled by precise electronic time delays (focal laws)",
+            "Two crystals facing opposite directions",
+            "Laser optics"
+        ],
+        "answer": "Multiple individual piezoelectric elements controlled by precise electronic time delays (focal laws)"
+    },
+    {
+        "question": "In PAUT, an S-Scan (Sectorial Scan) presents a visual sweep across:",
+        "options": [
+            "A fan-shaped range of angles (e.g., 45° to 70°) at a fixed probe position",
+            "A straight 0° line only",
+            "A top-down plan view only",
+            "A frequency spectrum plot"
+        ],
+        "answer": "A fan-shaped range of angles (e.g., 45° to 70°) at a fixed probe position"
+    },
+    {
+        "question": "An E-Scan (Electronic Raster Scan) in PAUT performs scanning by:",
+        "options": [
+            "Multiplexing a fixed-angle beam sequentially across groups of array elements without physical probe movement",
+            "Sweeping through sectorial angles",
+            "Rotating probe manually",
+            "Changing frequency continuously"
+        ],
+        "answer": "Multiplexing a fixed-angle beam sequentially across groups of array elements without physical probe movement"
+    },
+    {
+        "question": "Time of Flight Diffraction (TOFD) relies primarily on which acoustic phenomenon to detect and size flaws?",
+        "options": [
+            "Direct specular reflection from flaw face",
+            "Diffracted energy generated at top and bottom tips of a crack",
+            "Surface Rayleigh wave attenuation",
+            "Resonance frequency shifts"
+        ],
+        "answer": "Diffracted energy generated at top and bottom tips of a crack"
+    },
+    {
+        "question": "In a standard TOFD setup, what is the first signal to arrive at the receiver probe after passing directly beneath top surface?",
+        "options": [
+            "Backwall reflection",
+            "Lateral wave",
+            "Upper tip diffracted wave",
+            "Lower tip diffracted wave"
+        ],
+        "answer": "Lateral wave"
+    },
+    {
+        "question": "What is a major limitation of the TOFD technique?",
+        "options": [
+            "Cannot measure flaw depth",
+            "Dead zones exist directly at extreme outer surface (lateral wave zone) and backwall boundary",
+            "Slow inspection speed",
+            "Cannot be used on steel"
+        ],
+        "answer": "Dead zones exist directly at extreme outer surface (lateral wave zone) and backwall boundary"
+    },
+    {
+        "question": "Ultrasonic Guided Wave Testing (GWUT) operates at low frequencies (10 to 100 kHz) to inspect:",
+        "options": [
+            "Long distances of piping (up to 100 m) from a single location for wall loss under insulation",
+            "Micro-electronic chips",
+            "Thin paint coatings",
+            "Weld root caps"
+        ],
+        "answer": "Long distances of piping (up to 100 m) from a single location for wall loss under insulation"
+    },
+    {
+        "question": "Electromagnetic Acoustic Transducers (EMAT) generate ultrasound directly in conductive metals via:",
+        "options": [
+            "Piezoelectric crystal contact",
+            "Lorentz forces and magnetostriction without requiring liquid couplant",
+            "Laser ablation",
+            "Water jet pressure"
+        ],
+        "answer": "Lorentz forces and magnetostriction without requiring liquid couplant"
+    },
+    {
+        "question": "What primary advantage do EMAT probes offer over conventional piezoelectric contact probes?",
+        "options": [
+            "Can perform non-contact testing on hot, cold, or dry surfaces without couplant",
+            "Highest frequency resolution up to 1 GHz",
+            "Zero equipment cost",
+            "Simple 1-channel instruments"
+        ],
+        "answer": "Can perform non-contact testing on hot, cold, or dry surfaces without couplant"
+    },
+    {
+        "question": "Laser Ultrasonics uses laser pulses for:",
+        "options": [
+            "Generating sound thermoelastically at part surface and detecting surface motion via optical interferometry",
+            "Powering flaw detector batteries",
+            "Heating weld joints",
+            "Measuring surface roughness only"
+        ],
+        "answer": "Generating sound thermoelastically at part surface and detecting surface motion via optical interferometry"
+    },
+    {
+        "question": "Synthetic Aperture Focusing Technique (SAFT) improves ultrasonic image quality by:",
+        "options": [
+            "Combining spatial ultrasound data over a wide scan path to synthesize a large virtual aperture and sharpen lateral resolution",
+            "Increasing transducer power",
+            "Filtering out shear waves",
+            "Converting A-scan to C-scan"
+        ],
+        "answer": "Combining spatial ultrasound data over a wide scan path to synthesize a large virtual aperture and sharpen lateral resolution"
+    },
+    {
+        "question": "Scanning Acoustic Microscopy (SAM) operates at ultra-high frequencies (100 MHz to >1 GHz) to inspect:",
+        "options": [
+            "Heavy steel castings",
+            "Micro-electronic packages, semiconductors, and fine material microstructures",
+            "Cross-country pipelines",
+            "Concrete bridges"
+        ],
+        "answer": "Micro-electronic packages, semiconductors, and fine material microstructures"
+    },
+    {
+        "question": "In a TOFD image, the four standard wave signals in order of arrival time are:",
+        "options": [
+            "Lateral wave, Upper tip diffracted, Lower tip diffracted, Backwall reflection",
+            "Backwall reflection, Lateral wave, Upper tip, Lower tip",
+            "Upper tip, Lower tip, Lateral wave, Backwall",
+            "Initial pulse, Backwall, Lateral wave, Tip wave"
+        ],
+        "answer": "Lateral wave, Upper tip diffracted, Lower tip diffracted, Backwall reflection"
+    },
+    {
+        "question": "In PAUT, what is a 'Focal Law'?",
+        "options": [
+            "A set of calculated timing delays applied to individual elements during pulsing and receiving to shape/steer the beam",
+            "A legal code requirement",
+            "Snell's Law formula for wedges",
+            "The depth of near field"
+        ],
+        "answer": "A set of calculated timing delays applied to individual elements during pulsing and receiving to shape/steer the beam"
+    },
+    {
+        "question": "Which advanced technique is best suited for sizing flaw height accurately regardless of echo amplitude?",
+        "options": [
+            "Time of Flight Diffraction (TOFD)",
+            "Conventional 6 dB drop",
+            "Resonance testing",
+            "Manual straight beam pulse-echo"
+        ],
+        "answer": "Time of Flight Diffraction (TOFD)"
+    },
+    {
+        "question": "Guided Wave UT primarily employs which wave propagation modes in pipe walls?",
+        "options": [
+            "Torsional and Longitudinal guided modes",
+            "Pure surface Rayleigh waves only",
+            "High frequency bulk shear waves",
+            "Resonant continuous waves"
+        ],
+        "answer": "Torsional and Longitudinal guided modes"
+    },
+    {
+        "question": "Air-Coupled Ultrasonic Testing is specifically advantageous for inspecting:",
+        "options": [
+            "Water-sensitive aerospace composite structures and foam cores",
+            "Thick forged steel blocks",
+            "Nuclear pressure vessel welds",
+            "Cast iron pipes"
+        ],
+        "answer": "Water-sensitive aerospace composite structures and foam cores"
+    },
+    {
+        "question": "In PAUT, increasing the number of active array elements in an aperture results in:",
+        "options": [
+            "A tighter focal spot and longer near field reach",
+            "Increased beam divergence",
+            "Lower frequency output",
+            "Slower scan speed"
+        ],
+        "answer": "A tighter focal spot and longer near field reach"
+    },
+    {
+        "question": "What scan view in PAUT shows an end-view cross-section looking along the length of a weld?",
+        "options": [
+            "D-Scan / End view",
+            "A-scan",
+            "C-scan",
+            "Strip chart"
+        ],
+        "answer": "D-Scan / End view"
+    },
+    {
+        "question": "In TOFD testing, if a crack originates at the bottom surface and breaks through, what signal is disrupted/lost?",
+        "options": [
+            "Backwall reflection signal",
+            "Lateral wave signal",
+            "Initial pulser sync",
+            "High frequency gain"
+        ],
+        "answer": "Backwall reflection signal"
+    },
+    {
+        "question": "In TOFD testing, if a crack breaks through the top entry surface, what signal is disrupted/lost?",
+        "options": [
+            "Lateral wave signal",
+            "Backwall reflection",
+            "Lower tip diffracted wave",
+            "Amplifier zero offset"
+        ],
+        "answer": "Lateral wave signal"
+    },
+    {
+        "question": "What type of transducer uses magnetostriction to generate ultrasonic waves?",
+        "options": [
+            "EMAT transducer",
+            "PZT piezoceramic probe",
+            "Quartz single element",
+            "Lithium sulfate receiver"
+        ],
+        "answer": "EMAT transducer"
+    },
+    {
+        "question": "The Total Focusing Method (TFM) in advanced phased array processing relies on acquiring data via:",
+        "options": [
+            "Full Matrix Capture (FMC)",
+            "Single pulse manual sweep",
+            "Analog strip chart",
+            "Resonance frequency tuning"
+        ],
+        "answer": "Full Matrix Capture (FMC)"
+    },
+    {
+        "question": "Full Matrix Capture (FMC) is a data acquisition strategy where:",
+        "options": [
+            "Every element in an array transmits individually while all elements receive, capturing every element pair combination",
+            "All elements transmit simultaneously at 100% power",
+            "Signals are recorded on magnetic tape",
+            "Only 1 element receives signals"
+        ],
+        "answer": "Every element in an array transmits individually while all elements receive, capturing every element pair combination"
+    },
+    {
+        "question": "What is the primary key advantage of Total Focusing Method (TFM) over standard PAUT S-scans?",
+        "options": [
+            "Provides synthetic focusing at every pixel point in the target image region, giving uniform high resolution",
+            "Requires no digital signal processor",
+            "Eliminates need for wedge",
+            "Runs on zero battery power"
+        ],
+        "answer": "Provides synthetic focusing at every pixel point in the target image region, giving uniform high resolution"
+    },
+    {
+        "question": "Automated Ultrasonic Testing (AUT) systems utilize mechanical crawlers and encoders primarily to:",
+        "options": [
+            "Ensure continuous 100% position-indexed scan coverage with high repeatability and speed",
+            "Eliminate need for calibration blocks",
+            "Reduce acoustic impedance of steel",
+            "Generate higher sound frequency"
+        ],
+        "answer": "Ensure continuous 100% position-indexed scan coverage with high repeatability and speed"
+    },
+    {
+        "question": "Which special technique is ideal for detecting CUI (Corrosion Under Insulation) without removing pipe cladding?",
+        "options": [
+            "Guided Wave Testing (GWUT)",
+            "Scanning Acoustic Microscopy",
+            "High frequency contact normal beam",
+            "Resonance testing"
+        ],
+        "answer": "Guided Wave Testing (GWUT)"
+    },
+    {
+        "question": "In PAUT probe terminology, what is 'pitch'?",
+        "options": [
+            "Center-to-center distance between two adjacent array elements",
+            "The angle of plastic wedge",
+            "Frequency of transducer",
+            "Width of a single element"
+        ],
+        "answer": "Center-to-center distance between two adjacent array elements"
+    },
+    {
+        "question": "In PAUT probe terminology, what is 'element width'?",
+        "options": [
+            "Physical width of an individual piezoresistive/piezoelectric strip element",
+            "Distance between first and last element",
+            "Height of probe housing",
+            "Wedge thickness"
+        ],
+        "answer": "Physical width of an individual piezoresistive/piezoelectric strip element"
+    },
+    {
+        "question": "The total active span length of a phased array probe (first element edge to last element edge) is the:",
+        "options": [
+            "Active Aperture (A)",
+            "Focal Length",
+            "Near Field length",
+            "Wedge Delay"
+        ],
+        "answer": "Active Aperture (A)"
+    },
+    {
+        "question": "Laser Ultrasonics is particularly suited for which extreme inspection environment?",
+        "options": [
+            "Extremely high-temperature glowing red steel pipes during hot mill extrusion",
+            "Underwater submarine hulls at 100m depth",
+            "Plastic thin films in dark rooms",
+            "Low frequency concrete scans"
+        ],
+        "answer": "Extremely high-temperature glowing red steel pipes during hot mill extrusion"
+    },
+    {
+        "question": "Which wave tip signal in TOFD provides the highest accuracy for calculating crack depth below surface?",
+        "options": [
+            "Upper tip diffracted wave arrival time",
+            "Backwall echo amplitude",
+            "Lateral wave amplitude",
+            "Gain settings"
+        ],
+        "answer": "Upper tip diffracted wave arrival time"
+    },
+    {
+        "question": "What phenomenon creates secondary unwanted beam lobes at sharp angles in Phased Array beams when element pitch is too large?",
+        "options": [
+            "Grating Lobes",
+            "Fresnel peaks",
+            "Rayleigh waves",
+            "Harmonic resonance"
+        ],
+        "answer": "Grating Lobes"
+    },
+    {
+        "question": "To prevent Grating Lobes in PAUT beam steering, element pitch should ideally be kept:",
+        "options": [
+            "Smaller than or equal to half a wavelength (lambda / 2)",
+            "Equal to 10 wavelengths",
+            "Equal to crystal height",
+            "As large as possible"
+        ],
+        "answer": "Smaller than or equal to half a wavelength (lambda / 2)"
+    },
+    {
+        "question": "In TOFD inspection, phase reversal is typically observed between which two signals?",
+        "options": [
+            "Lateral wave signal and Upper tip diffracted signal",
+            "Lateral wave and backwall wave",
+            "Pulser sync and baseline",
+            "Amplifier output and gain"
+        ],
+        "answer": "Lateral wave signal and Upper tip diffracted signal"
+    },
+    {
+        "question": "Why is TOFD amplitude-insensitive compared to conventional UT flaw sizing?",
+        "options": [
+            "Flaw height is calculated strictly from signal time-of-flight differences, not echo peak height",
+            "TOFD uses no amplifier",
+            "TOFD uses 100% gain always",
+            "Diffracted waves have constant amplitude"
+        ],
+        "answer": "Flaw height is calculated strictly from signal time-of-flight differences, not echo peak height"
+    },
+    {
+        "question": "What is the function of a wedge in PAUT testing?",
+        "options": [
+            "Couples array to part and provides angular delay offset for sectorial steering",
+            "Protects operator from electrical shock",
+            "Eliminates need for water",
+            "Generates laser light"
+        ],
+        "answer": "Couples array to part and provides angular delay offset for sectorial steering"
+    },
+    {
+        "question": "In PAUT, dynamic depth focusing (DDF) allows:",
+        "options": [
+            "Refocusing the received beam electronically across multiple depths in a single pulse cycle",
+            "Changing probe frequency during scanning",
+            "Moving the probe automatically",
+            "Varying pulser voltage automatically"
+        ],
+        "answer": "Refocusing the received beam electronically across multiple depths in a single pulse cycle"
+    },
+    {
+        "question": "In TOFD, the lateral wave travels along the surface at the velocity of which wave mode?",
+        "options": [
+            "Longitudinal wave velocity",
+            "Shear wave velocity",
+            "Rayleigh wave velocity",
+            "Lamb wave velocity"
+        ],
+        "answer": "Longitudinal wave velocity"
+    },
+    {
+        "question": "Which NDT technology uses pitch-catch EMAT setup for high-speed boiler tube wall thickness screening?",
+        "options": [
+            "Non-contact EMAT Guided Wave / Thickness Systems",
+            "Manual A-scan normal probe",
+            "Resonance frequency gauge",
+            "Immersion C-scan"
+        ],
+        "answer": "Non-contact EMAT Guided Wave / Thickness Systems"
+    },
+    {
+        "question": "SAFT processing improves lateral spatial resolution primarily by correcting for:",
+        "options": [
+            "Beam spread distortion through coherent summation of overlapping synthetic scan signals",
+            "Attenuation in water",
+            "Gain non-linearity",
+            "PRF timing errors"
+        ],
+        "answer": "Beam spread distortion through coherent summation of overlapping synthetic scan signals"
+    },
+    {
+        "question": "What feature of advanced AUT systems ensures data is captured at precise distance intervals along a weld?",
+        "options": [
+            "Optical or magnetic position Encoders",
+            "Internal clock timer",
+            "Manual stopwatch",
+            "Variable PRF switch"
+        ],
+        "answer": "Optical or magnetic position Encoders"
+    },
+    {
+        "question": "An S-scan image in PAUT displays data in which coordinate system representation?",
+        "options": [
+            "Polar / Sectorial coordinate plot (Angle vs. Sound path depth)",
+            "Linear Cartesian X-Y only",
+            "Frequency spectrum plot",
+            "Time base RF trace only"
+        ],
+        "answer": "Polar / Sectorial coordinate plot (Angle vs. Sound path depth)"
+    },
+    {
+        "question": "When combining PAUT and TOFD on an automated crawler for girth weld inspection, TOFD is primarily relied upon for:",
+        "options": [
+            "Accurate flaw depth/height sizing and mid-wall volumetric detection",
+            "Surface crack detection only",
+            "Crown cap visual inspection",
+            "Measuring couplant temperature"
+        ],
+        "answer": "Accurate flaw depth/height sizing and mid-wall volumetric detection"
+    },
+    {
+        "question": "Acoustic Microscopy (SAM) relies on what component to achieve ultra-tight sound beam focusing?",
+        "options": [
+            "Sapphire acoustic lens with small spherical cavity immersed in water",
+            "Plastic 45° wedge",
+            "Dual ceramic plates",
+            "Air gap transformer"
+        ],
+        "answer": "Sapphire acoustic lens with small spherical cavity immersed in water"
+    },
+    {
+        "question": "Guided waves in pipes reflect back to the sensor when encountering changes in:",
+        "options": [
+            "Cross-sectional wall area (e.g. welds, corrosion metal loss, or pipe fittings)",
+            "Pipe paint color",
+            "External air temperature",
+            "Sunlight exposure"
+        ],
+        "answer": "Cross-sectional wall area (e.g. welds, corrosion metal loss, or pipe fittings)"
+    },
+    {
+        "question": "In PAUT, 'electronic scanning' means:",
+        "options": [
+            "Translating the focal zone multiplexing along the physical array without moving probe body",
+            "Moving probe with a robotic arm",
+            "Increasing screen brightness digitally",
+            "Applying digital reject"
+        ],
+        "answer": "Translating the focal zone multiplexing along the physical array without moving probe body"
+    },
+    {
+        "question": "What type of wave diffracted from crack edges makes TOFD inspection possible?",
+        "options": [
+            "Low-amplitude cylindrical diffracted tip waves",
+            "High-energy planar backwall reflections",
+            "Surface Rayleigh waves",
+            "E-scan shear waves"
+        ],
+        "answer": "Low-amplitude cylindrical diffracted tip waves"
+    },
+    {
+        "question": "High-temperature EMAT inspections can be performed up to material temperatures of:",
+        "options": [
+            "Several hundred degrees Celsius (> 500°C) without damaging transducers",
+            "Maximum 50°C",
+            "0°C only",
+            "10°C"
+        ],
+        "answer": "Several hundred degrees Celsius (> 500°C) without damaging transducers"
+    },
+    {
+        "question": "Which advanced imaging method calculates complete focal laws for every point in a target grid matrix?",
+        "options": [
+            "Total Focusing Method (TFM)",
+            "Standard B-scan",
+            "Resonance display",
+            "Conventional A-scan"
+        ],
+        "answer": "Total Focusing Method (TFM)"
+    }
+]

@@ -1,0 +1,502 @@
+[
+    {
+        "question": "Phased Array Ultrasonic Testing (PAUT) utilizes transducers containing:",
+        "options": [
+            "A single large crystal",
+            "Multiple individual piezoelectric elements controlled by precise electronic time delays (focal laws)",
+            "Two crystals facing opposite directions",
+            "Laser optics"
+        ],
+        "answer": "Multiple individual piezoelectric elements controlled by precise electronic time delays (focal laws)"
+    },
+    {
+        "question": "In PAUT, an S-Scan (Sectorial Scan) presents a visual sweep across:",
+        "options": [
+            "A fan-shaped range of angles (e.g., 45° to 70°) at a fixed probe position",
+            "A straight 0° line only",
+            "A top-down plan view only",
+            "A frequency spectrum plot"
+        ],
+        "answer": "A fan-shaped range of angles (e.g., 45° to 70°) at a fixed probe position"
+    },
+    {
+        "question": "An E-Scan (Electronic Raster Scan) in PAUT performs scanning by:",
+        "options": [
+            "Multiplexing a fixed-angle beam sequentially across groups of array elements without physical probe movement",
+            "Sweeping through sectorial angles",
+            "Rotating probe manually",
+            "Changing frequency continuously"
+        ],
+        "answer": "Multiplexing a fixed-angle beam sequentially across groups of array elements without physical probe movement"
+    },
+    {
+        "question": "Time of Flight Diffraction (TOFD) relies primarily on which acoustic phenomenon to detect and size flaws?",
+        "options": [
+            "Direct specular reflection from flaw face",
+            "Diffracted energy generated at top and bottom tips of a crack",
+            "Surface Rayleigh wave attenuation",
+            "Resonance frequency shifts"
+        ],
+        "answer": "Diffracted energy generated at top and bottom tips of a crack"
+    },
+    {
+        "question": "In a standard TOFD setup, what is the first signal to arrive at the receiver probe after passing directly beneath top surface?",
+        "options": [
+            "Backwall reflection",
+            "Lateral wave",
+            "Upper tip diffracted wave",
+            "Lower tip diffracted wave"
+        ],
+        "answer": "Lateral wave"
+    },
+    {
+        "question": "What is a major limitation of the TOFD technique?",
+        "options": [
+            "Cannot measure flaw depth",
+            "Dead zones exist directly at extreme outer surface (lateral wave zone) and backwall boundary",
+            "Slow inspection speed",
+            "Cannot be used on steel"
+        ],
+        "answer": "Dead zones exist directly at extreme outer surface (lateral wave zone) and backwall boundary"
+    },
+    {
+        "question": "Ultrasonic Guided Wave Testing (GWUT) operates at low frequencies (10 to 100 kHz) to inspect:",
+        "options": [
+            "Long distances of piping (up to 100 m) from a single location for wall loss under insulation",
+            "Micro-electronic chips",
+            "Thin paint coatings",
+            "Weld root caps"
+        ],
+        "answer": "Long distances of piping (up to 100 m) from a single location for wall loss under insulation"
+    },
+    {
+        "question": "Electromagnetic Acoustic Transducers (EMAT) generate ultrasound directly in conductive metals via:",
+        "options": [
+            "Piezoelectric crystal contact",
+            "Lorentz forces and magnetostriction without requiring liquid couplant",
+            "Laser ablation",
+            "Water jet pressure"
+        ],
+        "answer": "Lorentz forces and magnetostriction without requiring liquid couplant"
+    },
+    {
+        "question": "What primary advantage do EMAT probes offer over conventional piezoelectric contact probes?",
+        "options": [
+            "Can perform non-contact testing on hot, cold, or dry surfaces without couplant",
+            "Highest frequency resolution up to 1 GHz",
+            "Zero equipment cost",
+            "Simple 1-channel instruments"
+        ],
+        "answer": "Can perform non-contact testing on hot, cold, or dry surfaces without couplant"
+    },
+    {
+        "question": "Laser Ultrasonics uses laser pulses for:",
+        "options": [
+            "Generating sound thermoelastically at part surface and detecting surface motion via optical interferometry",
+            "Powering flaw detector batteries",
+            "Heating weld joints",
+            "Measuring surface roughness only"
+        ],
+        "answer": "Generating sound thermoelastically at part surface and detecting surface motion via optical interferometry"
+    },
+    {
+        "question": "Synthetic Aperture Focusing Technique (SAFT) improves ultrasonic image quality by:",
+        "options": [
+            "Combining spatial ultrasound data over a wide scan path to synthesize a large virtual aperture and sharpen lateral resolution",
+            "Increasing transducer power",
+            "Filtering out shear waves",
+            "Converting A-scan to C-scan"
+        ],
+        "answer": "Combining spatial ultrasound data over a wide scan path to synthesize a large virtual aperture and sharpen lateral resolution"
+    },
+    {
+        "question": "Scanning Acoustic Microscopy (SAM) operates at ultra-high frequencies (100 MHz to >1 GHz) to inspect:",
+        "options": [
+            "Heavy steel castings",
+            "Micro-electronic packages, semiconductors, and fine material microstructures",
+            "Cross-country pipelines",
+            "Concrete bridges"
+        ],
+        "answer": "Micro-electronic packages, semiconductors, and fine material microstructures"
+    },
+    {
+        "question": "In a TOFD image, the four standard wave signals in order of arrival time are:",
+        "options": [
+            "Lateral wave, Upper tip diffracted, Lower tip diffracted, Backwall reflection",
+            "Backwall reflection, Lateral wave, Upper tip, Lower tip",
+            "Upper tip, Lower tip, Lateral wave, Backwall",
+            "Initial pulse, Backwall, Lateral wave, Tip wave"
+        ],
+        "answer": "Lateral wave, Upper tip diffracted, Lower tip diffracted, Backwall reflection"
+    },
+    {
+        "question": "In PAUT, what is a 'Focal Law'?",
+        "options": [
+            "A set of calculated timing delays applied to individual elements during pulsing and receiving to shape/steer the beam",
+            "A legal code requirement",
+            "Snell's Law formula for wedges",
+            "The depth of near field"
+        ],
+        "answer": "A set of calculated timing delays applied to individual elements during pulsing and receiving to shape/steer the beam"
+    },
+    {
+        "question": "Which advanced technique is best suited for sizing flaw height accurately regardless of echo amplitude?",
+        "options": [
+            "Time of Flight Diffraction (TOFD)",
+            "Conventional 6 dB drop",
+            "Resonance testing",
+            "Manual straight beam pulse-echo"
+        ],
+        "answer": "Time of Flight Diffraction (TOFD)"
+    },
+    {
+        "question": "Guided Wave UT primarily employs which wave propagation modes in pipe walls?",
+        "options": [
+            "Torsional and Longitudinal guided modes",
+            "Pure surface Rayleigh waves only",
+            "High frequency bulk shear waves",
+            "Resonant continuous waves"
+        ],
+        "answer": "Torsional and Longitudinal guided modes"
+    },
+    {
+        "question": "Air-Coupled Ultrasonic Testing is specifically advantageous for inspecting:",
+        "options": [
+            "Water-sensitive aerospace composite structures and foam cores",
+            "Thick forged steel blocks",
+            "Nuclear pressure vessel welds",
+            "Cast iron pipes"
+        ],
+        "answer": "Water-sensitive aerospace composite structures and foam cores"
+    },
+    {
+        "question": "In PAUT, increasing the number of active array elements in an aperture results in:",
+        "options": [
+            "A tighter focal spot and longer near field reach",
+            "Increased beam divergence",
+            "Lower frequency output",
+            "Slower scan speed"
+        ],
+        "answer": "A tighter focal spot and longer near field reach"
+    },
+    {
+        "question": "What scan view in PAUT shows an end-view cross-section looking along the length of a weld?",
+        "options": [
+            "D-Scan / End view",
+            "A-scan",
+            "C-scan",
+            "Strip chart"
+        ],
+        "answer": "D-Scan / End view"
+    },
+    {
+        "question": "In TOFD testing, if a crack originates at the bottom surface and breaks through, what signal is disrupted/lost?",
+        "options": [
+            "Backwall reflection signal",
+            "Lateral wave signal",
+            "Initial pulser sync",
+            "High frequency gain"
+        ],
+        "answer": "Backwall reflection signal"
+    },
+    {
+        "question": "In TOFD testing, if a crack breaks through the top entry surface, what signal is disrupted/lost?",
+        "options": [
+            "Lateral wave signal",
+            "Backwall reflection",
+            "Lower tip diffracted wave",
+            "Amplifier zero offset"
+        ],
+        "answer": "Lateral wave signal"
+    },
+    {
+        "question": "What type of transducer uses magnetostriction to generate ultrasonic waves?",
+        "options": [
+            "EMAT transducer",
+            "PZT piezoceramic probe",
+            "Quartz single element",
+            "Lithium sulfate receiver"
+        ],
+        "answer": "EMAT transducer"
+    },
+    {
+        "question": "The Total Focusing Method (TFM) in advanced phased array processing relies on acquiring data via:",
+        "options": [
+            "Full Matrix Capture (FMC)",
+            "Single pulse manual sweep",
+            "Analog strip chart",
+            "Resonance frequency tuning"
+        ],
+        "answer": "Full Matrix Capture (FMC)"
+    },
+    {
+        "question": "Full Matrix Capture (FMC) is a data acquisition strategy where:",
+        "options": [
+            "Every element in an array transmits individually while all elements receive, capturing every element pair combination",
+            "All elements transmit simultaneously at 100% power",
+            "Signals are recorded on magnetic tape",
+            "Only 1 element receives signals"
+        ],
+        "answer": "Every element in an array transmits individually while all elements receive, capturing every element pair combination"
+    },
+    {
+        "question": "What is the primary key advantage of Total Focusing Method (TFM) over standard PAUT S-scans?",
+        "options": [
+            "Provides synthetic focusing at every pixel point in the target image region, giving uniform high resolution",
+            "Requires no digital signal processor",
+            "Eliminates need for wedge",
+            "Runs on zero battery power"
+        ],
+        "answer": "Provides synthetic focusing at every pixel point in the target image region, giving uniform high resolution"
+    },
+    {
+        "question": "Automated Ultrasonic Testing (AUT) systems utilize mechanical crawlers and encoders primarily to:",
+        "options": [
+            "Ensure continuous 100% position-indexed scan coverage with high repeatability and speed",
+            "Eliminate need for calibration blocks",
+            "Reduce acoustic impedance of steel",
+            "Generate higher sound frequency"
+        ],
+        "answer": "Ensure continuous 100% position-indexed scan coverage with high repeatability and speed"
+    },
+    {
+        "question": "Which special technique is ideal for detecting CUI (Corrosion Under Insulation) without removing pipe cladding?",
+        "options": [
+            "Guided Wave Testing (GWUT)",
+            "Scanning Acoustic Microscopy",
+            "High frequency contact normal beam",
+            "Resonance testing"
+        ],
+        "answer": "Guided Wave Testing (GWUT)"
+    },
+    {
+        "question": "In PAUT probe terminology, what is 'pitch'?",
+        "options": [
+            "Center-to-center distance between two adjacent array elements",
+            "The angle of plastic wedge",
+            "Frequency of transducer",
+            "Width of a single element"
+        ],
+        "answer": "Center-to-center distance between two adjacent array elements"
+    },
+    {
+        "question": "In PAUT probe terminology, what is 'element width'?",
+        "options": [
+            "Physical width of an individual piezoresistive/piezoelectric strip element",
+            "Distance between first and last element",
+            "Height of probe housing",
+            "Wedge thickness"
+        ],
+        "answer": "Physical width of an individual piezoresistive/piezoelectric strip element"
+    },
+    {
+        "question": "The total active span length of a phased array probe (first element edge to last element edge) is the:",
+        "options": [
+            "Active Aperture (A)",
+            "Focal Length",
+            "Near Field length",
+            "Wedge Delay"
+        ],
+        "answer": "Active Aperture (A)"
+    },
+    {
+        "question": "Laser Ultrasonics is particularly suited for which extreme inspection environment?",
+        "options": [
+            "Extremely high-temperature glowing red steel pipes during hot mill extrusion",
+            "Underwater submarine hulls at 100m depth",
+            "Plastic thin films in dark rooms",
+            "Low frequency concrete scans"
+        ],
+        "answer": "Extremely high-temperature glowing red steel pipes during hot mill extrusion"
+    },
+    {
+        "question": "Which wave tip signal in TOFD provides the highest accuracy for calculating crack depth below surface?",
+        "options": [
+            "Upper tip diffracted wave arrival time",
+            "Backwall echo amplitude",
+            "Lateral wave amplitude",
+            "Gain settings"
+        ],
+        "answer": "Upper tip diffracted wave arrival time"
+    },
+    {
+        "question": "What phenomenon creates secondary unwanted beam lobes at sharp angles in Phased Array beams when element pitch is too large?",
+        "options": [
+            "Grating Lobes",
+            "Fresnel peaks",
+            "Rayleigh waves",
+            "Harmonic resonance"
+        ],
+        "answer": "Grating Lobes"
+    },
+    {
+        "question": "To prevent Grating Lobes in PAUT beam steering, element pitch should ideally be kept:",
+        "options": [
+            "Smaller than or equal to half a wavelength (lambda / 2)",
+            "Equal to 10 wavelengths",
+            "Equal to crystal height",
+            "As large as possible"
+        ],
+        "answer": "Smaller than or equal to half a wavelength (lambda / 2)"
+    },
+    {
+        "question": "In TOFD inspection, phase reversal is typically observed between which two signals?",
+        "options": [
+            "Lateral wave signal and Upper tip diffracted signal",
+            "Lateral wave and backwall wave",
+            "Pulser sync and baseline",
+            "Amplifier output and gain"
+        ],
+        "answer": "Lateral wave signal and Upper tip diffracted signal"
+    },
+    {
+        "question": "Why is TOFD amplitude-insensitive compared to conventional UT flaw sizing?",
+        "options": [
+            "Flaw height is calculated strictly from signal time-of-flight differences, not echo peak height",
+            "TOFD uses no amplifier",
+            "TOFD uses 100% gain always",
+            "Diffracted waves have constant amplitude"
+        ],
+        "answer": "Flaw height is calculated strictly from signal time-of-flight differences, not echo peak height"
+    },
+    {
+        "question": "What is the function of a wedge in PAUT testing?",
+        "options": [
+            "Couples array to part and provides angular delay offset for sectorial steering",
+            "Protects operator from electrical shock",
+            "Eliminates need for water",
+            "Generates laser light"
+        ],
+        "answer": "Couples array to part and provides angular delay offset for sectorial steering"
+    },
+    {
+        "question": "In PAUT, dynamic depth focusing (DDF) allows:",
+        "options": [
+            "Refocusing the received beam electronically across multiple depths in a single pulse cycle",
+            "Changing probe frequency during scanning",
+            "Moving the probe automatically",
+            "Varying pulser voltage automatically"
+        ],
+        "answer": "Refocusing the received beam electronically across multiple depths in a single pulse cycle"
+    },
+    {
+        "question": "In TOFD, the lateral wave travels along the surface at the velocity of which wave mode?",
+        "options": [
+            "Longitudinal wave velocity",
+            "Shear wave velocity",
+            "Rayleigh wave velocity",
+            "Lamb wave velocity"
+        ],
+        "answer": "Longitudinal wave velocity"
+    },
+    {
+        "question": "Which NDT technology uses pitch-catch EMAT setup for high-speed boiler tube wall thickness screening?",
+        "options": [
+            "Non-contact EMAT Guided Wave / Thickness Systems",
+            "Manual A-scan normal probe",
+            "Resonance frequency gauge",
+            "Immersion C-scan"
+        ],
+        "answer": "Non-contact EMAT Guided Wave / Thickness Systems"
+    },
+    {
+        "question": "SAFT processing improves lateral spatial resolution primarily by correcting for:",
+        "options": [
+            "Beam spread distortion through coherent summation of overlapping synthetic scan signals",
+            "Attenuation in water",
+            "Gain non-linearity",
+            "PRF timing errors"
+        ],
+        "answer": "Beam spread distortion through coherent summation of overlapping synthetic scan signals"
+    },
+    {
+        "question": "What feature of advanced AUT systems ensures data is captured at precise distance intervals along a weld?",
+        "options": [
+            "Optical or magnetic position Encoders",
+            "Internal clock timer",
+            "Manual stopwatch",
+            "Variable PRF switch"
+        ],
+        "answer": "Optical or magnetic position Encoders"
+    },
+    {
+        "question": "An S-scan image in PAUT displays data in which coordinate system representation?",
+        "options": [
+            "Polar / Sectorial coordinate plot (Angle vs. Sound path depth)",
+            "Linear Cartesian X-Y only",
+            "Frequency spectrum plot",
+            "Time base RF trace only"
+        ],
+        "answer": "Polar / Sectorial coordinate plot (Angle vs. Sound path depth)"
+    },
+    {
+        "question": "When combining PAUT and TOFD on an automated crawler for girth weld inspection, TOFD is primarily relied upon for:",
+        "options": [
+            "Accurate flaw depth/height sizing and mid-wall volumetric detection",
+            "Surface crack detection only",
+            "Crown cap visual inspection",
+            "Measuring couplant temperature"
+        ],
+        "answer": "Accurate flaw depth/height sizing and mid-wall volumetric detection"
+    },
+    {
+        "question": "Acoustic Microscopy (SAM) relies on what component to achieve ultra-tight sound beam focusing?",
+        "options": [
+            "Sapphire acoustic lens with small spherical cavity immersed in water",
+            "Plastic 45° wedge",
+            "Dual ceramic plates",
+            "Air gap transformer"
+        ],
+        "answer": "Sapphire acoustic lens with small spherical cavity immersed in water"
+    },
+    {
+        "question": "Guided waves in pipes reflect back to the sensor when encountering changes in:",
+        "options": [
+            "Cross-sectional wall area (e.g. welds, corrosion metal loss, or pipe fittings)",
+            "Pipe paint color",
+            "External air temperature",
+            "Sunlight exposure"
+        ],
+        "answer": "Cross-sectional wall area (e.g. welds, corrosion metal loss, or pipe fittings)"
+    },
+    {
+        "question": "In PAUT, 'electronic scanning' means:",
+        "options": [
+            "Translating the focal zone multiplexing along the physical array without moving probe body",
+            "Moving probe with a robotic arm",
+            "Increasing screen brightness digitally",
+            "Applying digital reject"
+        ],
+        "answer": "Translating the focal zone multiplexing along the physical array without moving probe body"
+    },
+    {
+        "question": "What type of wave diffracted from crack edges makes TOFD inspection possible?",
+        "options": [
+            "Low-amplitude cylindrical diffracted tip waves",
+            "High-energy planar backwall reflections",
+            "Surface Rayleigh waves",
+            "E-scan shear waves"
+        ],
+        "answer": "Low-amplitude cylindrical diffracted tip waves"
+    },
+    {
+        "question": "High-temperature EMAT inspections can be performed up to material temperatures of:",
+        "options": [
+            "Several hundred degrees Celsius (> 500°C) without damaging transducers",
+            "Maximum 50°C",
+            "0°C only",
+            "10°C"
+        ],
+        "answer": "Several hundred degrees Celsius (> 500°C) without damaging transducers"
+    },
+    {
+        "question": "Which advanced imaging method calculates complete focal laws for every point in a target grid matrix?",
+        "options": [
+            "Total Focusing Method (TFM)",
+            "Standard B-scan",
+            "Resonance display",
+            "Conventional A-scan"
+        ],
+        "answer": "Total Focusing Method (TFM)"
+    }
+]

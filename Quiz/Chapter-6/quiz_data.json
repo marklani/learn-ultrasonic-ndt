@@ -1,0 +1,502 @@
+[
+    {
+        "question": "What primary microstructural condition makes ultrasonic inspection of coarse castings difficult?",
+        "options": [
+            "High magnetic permeability",
+            "Coarse grain size and dendritic structures causing severe sound scattering and attenuation",
+            "Smooth surface finish",
+            "High thermal conductivity"
+        ],
+        "answer": "Coarse grain size and dendritic structures causing severe sound scattering and attenuation"
+    },
+    {
+        "question": "To minimize grain scattering when inspecting heavy steel castings, one should select:",
+        "options": [
+            "High frequency angle probes (10-15 MHz)",
+            "Lower frequency longitudinal wave probes (0.5 - 2.25 MHz)",
+            "Surface wave probes",
+            "Focused shear wave probes"
+        ],
+        "answer": "Lower frequency longitudinal wave probes (0.5 - 2.25 MHz)"
+    },
+    {
+        "question": "Before carrying out an angle beam examination of a plate weld, the adjacent base material scan zone MUST be evaluated using:",
+        "options": [
+            "A normal beam probe to detect laminations that would block/divert the angle beam",
+            "A 70° angle probe at double gain",
+            "Surface Rayleigh wave probe",
+            "TOFD setup"
+        ],
+        "answer": "A normal beam probe to detect laminations that would block/divert the angle beam"
+    },
+    {
+        "question": "In angle beam weld testing, Skip Distance (S) on a flat plate of thickness 't' with refracted angle 'beta' is calculated as:",
+        "options": [
+            "S = 2 * t * tan(beta)",
+            "S = t * cos(beta)",
+            "S = 2 * t * sin(beta)",
+            "S = t / tan(beta)"
+        ],
+        "answer": "S = 2 * t * tan(beta)"
+    },
+    {
+        "question": "The sound path length to the bottom reflection point (half-skip) in plate thickness 't' with angle 'beta' is:",
+        "options": [
+            "W = t / cos(beta)",
+            "W = t * sin(beta)",
+            "W = 2 * t * tan(beta)",
+            "W = t / sin(beta)"
+        ],
+        "answer": "W = t / cos(beta)"
+    },
+    {
+        "question": "What is the primary manufacturing discontinuity found in rolled steel plates?",
+        "options": [
+            "Centerline bursts",
+            "Laminations parallel to plate surface",
+            "Hot tears",
+            "Cold shuts"
+        ],
+        "answer": "Laminations parallel to plate surface"
+    },
+    {
+        "question": "Forging processes generally improve ultrasonic testability of materials because they:",
+        "options": [
+            "Break down and refine coarse cast grain structures",
+            "Increase part thickness",
+            "Create smooth oxide coatings",
+            "Eliminate acoustic impedance"
+        ],
+        "answer": "Break down and refine coarse cast grain structures"
+    },
+    {
+        "question": "Internal forging ruptures caused by excessive working temperatures or stress are called:",
+        "options": [
+            "Forging bursts",
+            "Laminations",
+            "Chaplets",
+            "Incomplete penetration"
+        ],
+        "answer": "Forging bursts"
+    },
+    {
+        "question": "Hairline internal cracks in forgings caused by trapped hydrogen gas during cooling are known as:",
+        "options": [
+            "Flakes / Hydrogen hairline cracks",
+            "Laps",
+            "Seams",
+            "Cold shuts"
+        ],
+        "answer": "Flakes / Hydrogen hairline cracks"
+    },
+    {
+        "question": "Which probe motion is used during weld inspection to detect flaws oriented slightly off-axis from beam line?",
+        "options": [
+            "Traversing movement",
+            "Swiveling / Oscillating movement (+/- 15 degrees)",
+            "Longitudinal positioning",
+            "Fixed stationary position"
+        ],
+        "answer": "Swiveling / Oscillating movement (+/- 15 degrees)"
+    },
+    {
+        "question": "When inspecting fiber-reinforced composite laminates (CFRP/GFRP), the primary target defects are:",
+        "options": [
+            "Laminations",
+            "Delaminations and disbonds between layers",
+            "Cold shuts",
+            "Hydrogen flakes"
+        ],
+        "answer": "Delaminations and disbonds between layers"
+    },
+    {
+        "question": "Why is concrete testing performed using extremely low ultrasonic frequencies (20 kHz to 500 kHz)?",
+        "options": [
+            "Concrete has high velocity",
+            "Heterogeneous structure with aggregate particles causes severe high-frequency scattering",
+            "To prevent concrete cracking",
+            "Low frequency increases near field length"
+        ],
+        "answer": "Heterogeneous structure with aggregate particles causes severe high-frequency scattering"
+    },
+    {
+        "question": "On a 20 mm thick steel plate using a 60° angle probe, what is the full skip distance (S)? (tan 60° = 1.732)",
+        "options": [
+            "34.6 mm",
+            "69.3 mm",
+            "40.0 mm",
+            "120.0 mm"
+        ],
+        "answer": "69.3 mm"
+    },
+    {
+        "question": "In weld inspection, scanning from half-skip distance allows coverage of:",
+        "options": [
+            "Lower portion of weld / root region directly",
+            "Top crown area directly",
+            "Base metal 200 mm away",
+            "Probe wedge face"
+        ],
+        "answer": "Lower portion of weld / root region directly"
+    },
+    {
+        "question": "Scanning at full-skip distance inspects the upper region of the weld joint using sound that has:",
+        "options": [
+            "Reflected off the bottom surface of the plate",
+            "Traveled straight through without reflection",
+            "Converted into a Rayleigh surface wave",
+            "Passed through the root notch"
+        ],
+        "answer": "Reflected off the bottom surface of the plate"
+    },
+    {
+        "question": "What weld discontinuity appears at the root caused by failure of weld metal to fuse root faces completely?",
+        "options": [
+            "Incomplete root penetration / Lack of penetration",
+            "Slag inclusion",
+            "Transverse crown crack",
+            "Porosity cluster"
+        ],
+        "answer": "Incomplete root penetration / Lack of penetration"
+    },
+    {
+        "question": "What type of defect is planar, vertical, and located along the fusion line between weld metal and base metal?",
+        "options": [
+            "Lack of side-wall fusion",
+            "Spherical gas pore",
+            "Elongated slag line",
+            "Root concavity"
+        ],
+        "answer": "Lack of side-wall fusion"
+    },
+    {
+        "question": "When inspecting cylindrical forgings (shafts) from the outer circumference, which probe setup detects longitudinal internal defects?",
+        "options": [
+            "Normal beam radial scan or angle beam circumferential scan",
+            "Through-transmission pitch-catch",
+            "Surface Rayleigh wave probe",
+            "Flat plate step wedge probe"
+        ],
+        "answer": "Normal beam radial scan or angle beam circumferential scan"
+    },
+    {
+        "question": "In rolled bar stock, seams are surface defects originating from:",
+        "options": [
+            "Elongated surface blowholes or cracks during rolling",
+            "Hydrogen embrittlement",
+            "Shrinkage pipe at center",
+            "Excessive quenching"
+        ],
+        "answer": "Elongated surface blowholes or cracks during rolling"
+    },
+    {
+        "question": "Dual-element (TR) probes are preferred for casting thickness measurement because:",
+        "options": [
+            "They penetrate 10 meters easily",
+            "They eliminate near-surface delay and handle rough front surfaces effectively",
+            "They generate shear waves",
+            "They do not require couplant"
+        ],
+        "answer": "They eliminate near-surface delay and handle rough front surfaces effectively"
+    },
+    {
+        "question": "An intrinsic difficulty when ultrasonically inspecting austenitic stainless steel welds is:",
+        "options": [
+            "High magnetic permeability",
+            "Coarse anisotropic columnar grain structures causing beam deflection, splitting, and high noise",
+            "Low sound velocity compared to air",
+            "Lack of surface smoothness"
+        ],
+        "answer": "Coarse anisotropic columnar grain structures causing beam deflection, splitting, and high noise"
+    },
+    {
+        "question": "To inspect austenitic stainless steel welds effectively, which probe type is often specified?",
+        "options": [
+            "High frequency shear wave probes",
+            "Transmit-Receive Longitudinal (TRL) angle beam probes",
+            "Standard 70° shear wave probes",
+            "Un-damped 10 MHz normal probes"
+        ],
+        "answer": "Transmit-Receive Longitudinal (TRL) angle beam probes"
+    },
+    {
+        "question": "The purpose of raster scanning during manual weld inspection is to:",
+        "options": [
+            "Cover 100% of the target weld volume and heat-affected zone (HAZ)",
+            "Calibrate instrument time base",
+            "Measure surface roughness",
+            "Determine probe frequency"
+        ],
+        "answer": "Cover 100% of the target weld volume and heat-affected zone (HAZ)"
+    },
+    {
+        "question": "What type of weld discontinuity produces a broad, multi-peaked, irregular echo signal that remains relatively stable during probe swiveling?",
+        "options": [
+            "Gas pore",
+            "Slag inclusion",
+            "Crack tip",
+            "Lamination"
+        ],
+        "answer": "Slag inclusion"
+    },
+    {
+        "question": "Which weld defect produces a sharp, high-amplitude, highly directional reflection signal?",
+        "options": [
+            "Planar defect (e.g., Crack or Lack of Fusion)",
+            "Cluster porosity",
+            "Entrapped tungsten inclusion",
+            "Root concavity"
+        ],
+        "answer": "Planar defect (e.g., Crack or Lack of Fusion)"
+    },
+    {
+        "question": "In composite inspection, Air-Coupled Ultrasonics is selected primarily to:",
+        "options": [
+            "Avoid liquid moisture contamination or damage to sensitive composite materials",
+            "Achieve 100 MHz frequencies",
+            "Inspect 1-meter thick steel sections",
+            "Eliminate electronic gates"
+        ],
+        "answer": "Avoid liquid moisture contamination or damage to sensitive composite materials"
+    },
+    {
+        "question": "Which casting flaw appears as a highly porous sponge-like area caused by restricted liquid metal feed during freezing?",
+        "options": [
+            "Micro-shrinkage / Sponginess",
+            "Cold shut",
+            "Lamination",
+            "Lap"
+        ],
+        "answer": "Micro-shrinkage / Sponginess"
+    },
+    {
+        "question": "When inspecting thin plate welds (t < 6 mm), why are high frequency (4-5 MHz) probes with 70° angles used?",
+        "options": [
+            "To shorten skip distance and improve spatial separation of root/cap echoes",
+            "To increase near field length beyond 1 meter",
+            "To reduce longitudinal wave velocity",
+            "To bypass shear wave mode conversion"
+        ],
+        "answer": "To shorten skip distance and improve spatial separation of root/cap echoes"
+    },
+    {
+        "question": "A lamination in a base metal plate located directly in the path of a weld angle beam will cause:",
+        "options": [
+            "The angle beam to reflect away prematurely, creating an uninspected shadow zone in the weld",
+            "An increase in weld root echo height",
+            "Improved signal resolution",
+            "Mode conversion to radio waves"
+        ],
+        "answer": "The angle beam to reflect away prematurely, creating an uninspected shadow zone in the weld"
+    },
+    {
+        "question": "What parameter is calculated by multiplying part thickness 't' by 2 * tan(beta)?",
+        "options": [
+            "Full Skip Distance",
+            "Half Skip Distance",
+            "Sound Path Length",
+            "Probe Index Offset"
+        ],
+        "answer": "Full Skip Distance"
+    },
+    {
+        "question": "When testing a pipe weld from the outside circumference, beam convergence/divergence effects are caused by:",
+        "options": [
+            "Curvature of the pipe wall geometry",
+            "High wall thickness",
+            "Low frequency settings",
+            "Couplant color"
+        ],
+        "answer": "Curvature of the pipe wall geometry"
+    },
+    {
+        "question": "Root concavity in a pipe weld appears as a signal at what sound path distance?",
+        "options": [
+            "Half-skip sound path corresponding to weld root location",
+            "Full-skip top crown path",
+            "Initial pulse zero mark",
+            "Double full skip distance"
+        ],
+        "answer": "Half-skip sound path corresponding to weld root location"
+    },
+    {
+        "question": "What is a major defect found in seamless pipes originating from piercing mandrels during manufacture?",
+        "options": [
+            "Internal wall eccentricity and score marks / laps",
+            "Hot tears",
+            "Cold shuts",
+            "Chaplets"
+        ],
+        "answer": "Internal wall eccentricity and score marks / laps"
+    },
+    {
+        "question": "In forged shafts, transverse cracks are best detected by scanning:",
+        "options": [
+            "Axially along shaft end faces or using angle probes longitudinally along surface",
+            "Circumferentially around diameter",
+            "With immersion C-scan only",
+            "Using 20 kHz low frequency probes"
+        ],
+        "answer": "Axially along shaft end faces or using angle probes longitudinally along surface"
+    },
+    {
+        "question": "Immersion C-scan of composite aerospace components typically monitors:",
+        "options": [
+            "Gated echo attenuation or reflection amplitude to map delaminations",
+            "Surface optical reflection",
+            "Magnetic field distortion",
+            "Electrical resistance"
+        ],
+        "answer": "Gated echo attenuation or reflection amplitude to map delaminations"
+    },
+    {
+        "question": "In nozzles and branch connections, weld inspection is complex because:",
+        "options": [
+            "The intersection profile geometry varies continuously along the scan path",
+            "Nozzles are made of cast iron",
+            "Ultrasonic waves cannot propagate in nozzles",
+            "Sound velocity doubles at intersections"
+        ],
+        "answer": "The intersection profile geometry varies continuously along the scan path"
+    },
+    {
+        "question": "What type of wave mode is typically used for inspecting thin sheet plates using pitch-catch Lamb wave methods?",
+        "options": [
+            "Plate / Lamb waves",
+            "Pure longitudinal waves",
+            "Bulk shear waves only",
+            "Surface Rayleigh waves only"
+        ],
+        "answer": "Plate / Lamb waves"
+    },
+    {
+        "question": "When testing a weld using a 45° angle probe on 25 mm plate, what is the half-skip sound path to the bottom surface?",
+        "options": [
+            "35.3 mm (25 / cos 45°)",
+            "50.0 mm",
+            "25.0 mm",
+            "70.7 mm"
+        ],
+        "answer": "35.3 mm (25 / cos 45°)"
+    },
+    {
+        "question": "Excessive weld reinforcement (crown high cap) can cause:",
+        "options": [
+            "Spurious geometric reflections at the full-skip position",
+            "Loss of pulser voltage",
+            "Increased shear wave velocity",
+            "Damping of probe crystal"
+        ],
+        "answer": "Spurious geometric reflections at the full-skip position"
+    },
+    {
+        "question": "A smooth, isolated spherical reflector in a weld produces an echo that:",
+        "options": [
+            "Is smooth, single-peaked, and drops rapidly when probe is rotated away",
+            "Has multiple jagged peaks",
+            "Extends across full screen length",
+            "Is non-directional"
+        ],
+        "answer": "Is smooth, single-peaked, and drops rapidly when probe is rotated away"
+    },
+    {
+        "question": "Tungsten inclusions in GTAW welds produce ultrasound signals that are:",
+        "options": [
+            "Weak or small specular echoes due to spherical shape and acoustic property differences",
+            "Extremely high amplitude multi-peak echoes",
+            "Identical to laminations",
+            "Absorbed completely"
+        ],
+        "answer": "Weak or small specular echoes due to spherical shape and acoustic property differences"
+    },
+    {
+        "question": "What scanning pattern combines transverse movement, swiveling, and longitudinal movement along a weld?",
+        "options": [
+            "Raster Scanning",
+            "Static spot checking",
+            "Linear A-scan sweep",
+            "Resonance sweep"
+        ],
+        "answer": "Raster Scanning"
+    },
+    {
+        "question": "Forging flashes that are trimmed off can leave surface defects called:",
+        "options": [
+            "Flash line cracks / trimming cracks",
+            "Cold shuts",
+            "Blowholes",
+            "Chaplets"
+        ],
+        "answer": "Flash line cracks / trimming cracks"
+    },
+    {
+        "question": "What ultrasonic technique is often combined with PAUT for comprehensive volumetric pipeline weld inspection?",
+        "options": [
+            "Time of Flight Diffraction (TOFD)",
+            "Resonance testing",
+            "Eddy current array",
+            "Visual borescopes"
+        ],
+        "answer": "Time of Flight Diffraction (TOFD)"
+    },
+    {
+        "question": "When scanning a double-V butt weld, lack of interpass fusion appears:",
+        "options": [
+            "At intermediate depth locations corresponding to weld layer passes",
+            "Only at top crown surface",
+            "At 10 times plate thickness",
+            "Outside heat affected zone"
+        ],
+        "answer": "At intermediate depth locations corresponding to weld layer passes"
+    },
+    {
+        "question": "The Heat Affected Zone (HAZ) of a weld extends into:",
+        "options": [
+            "Base metal adjacent to fusion line altered by welding heat",
+            "Center of weld crown",
+            "Root gap only",
+            "Internal probe wedge"
+        ],
+        "answer": "Base metal adjacent to fusion line altered by welding heat"
+    },
+    {
+        "question": "For inspecting thick-walled pressure vessel welds (> 50 mm), why are multi-angle scans (45°, 60°, 70°) performed?",
+        "options": [
+            "To ensure orientation coverage for weld bevel angles and varying flaw orientations",
+            "To check screen horizontal linearity",
+            "To adjust instrument battery voltage",
+            "To alter sound velocity"
+        ],
+        "answer": "To ensure orientation coverage for weld bevel angles and varying flaw orientations"
+    },
+    {
+        "question": "In adhesive bond testing, a disbond between metal skin and honeycomb core causes:",
+        "options": [
+            "Total reflection of sound energy at skin-air boundary (high amplitude echo)",
+            "Total absorption of sound into core",
+            "Increase in shear wave speed",
+            "Zero reflection"
+        ],
+        "answer": "Total reflection of sound energy at skin-air boundary (high amplitude echo)"
+    },
+    {
+        "question": "In rolled steel plates, laminations are most oriented:",
+        "options": [
+            "Parallel to plate rolling surfaces",
+            "Perpendicular to plate surfaces",
+            "At 45 degrees to rolling direction",
+            "Randomly distributed in 3D"
+        ],
+        "answer": "Parallel to plate rolling surfaces"
+    },
+    {
+        "question": "Before inspecting a forging, surface preparation is necessary to:",
+        "options": [
+            "Remove loose scale, rust, and dirt to ensure good acoustic coupling",
+            "Increase material magnetic properties",
+            "Cool the forging to 0°C",
+            "Increase grain size"
+        ],
+        "answer": "Remove loose scale, rust, and dirt to ensure good acoustic coupling"
+    }
+]

@@ -1,0 +1,502 @@
+[
+    {
+        "question": "What is the primary purpose of calibrating an ultrasonic testing system?",
+        "options": [
+            "To repair damaged probe transducers",
+            "To establish predictable time-base range, sensitivity, and evaluate flaws accurately",
+            "To increase pulser output voltage",
+            "To eliminate the need for couplant"
+        ],
+        "answer": "To establish predictable time-base range, sensitivity, and evaluate flaws accurately"
+    },
+    {
+        "question": "The IIW Block No. 1 (V1 Block) features a curved sector radius of:",
+        "options": [
+            "25 mm",
+            "50 mm",
+            "100 mm",
+            "200 mm"
+        ],
+        "answer": "100 mm"
+    },
+    {
+        "question": "What probe characteristic is verified by positioning an angle beam probe on the IIW V1 block's 100 mm radius quadrant and peaking signal?",
+        "options": [
+            "Amplifier gain linearity",
+            "Probe Index Point (Beam exit point)",
+            "Dead zone depth",
+            "Refracted angle in plastic"
+        ],
+        "answer": "Probe Index Point (Beam exit point)"
+    },
+    {
+        "question": "The miniature V2 calibration block features concentric radii of:",
+        "options": [
+            "10 mm and 50 mm",
+            "25 mm and 50 mm",
+            "50 mm and 100 mm",
+            "75 mm and 150 mm"
+        ],
+        "answer": "25 mm and 50 mm"
+    },
+    {
+        "question": "Which reference block contains side-drilled holes (SDH) at specific depth sections matching production thicknesses?",
+        "options": [
+            "IIW V1 Block",
+            "V2 Block",
+            "ASME Reference Block",
+            "ASTM Area-Amplitude block"
+        ],
+        "answer": "ASME Reference Block"
+    },
+    {
+        "question": "ASTM Area-Amplitude reference block sets contain blocks with:",
+        "options": [
+            "Constant FBH diameter at varying depths",
+            "Varying FBH diameters at a constant metal path depth",
+            "Side-drilled holes at 45 degree angles",
+            "Concentric radii steps"
+        ],
+        "answer": "Varying FBH diameters at a constant metal path depth"
+    },
+    {
+        "question": "ASTM Distance-Amplitude reference block sets contain blocks with:",
+        "options": [
+            "Same FBH diameter at varying metal path distances",
+            "Different FBH diameters at same depth",
+            "Step thickness wedges only",
+            "Plastic inserts"
+        ],
+        "answer": "Same FBH diameter at varying metal path distances"
+    },
+    {
+        "question": "How is the actual refracted angle of an angle probe verified on an IIW V1 block?",
+        "options": [
+            "By scanning the 1.5 mm SDH or 50 mm hole scale mark and reading degree scale at peak echo",
+            "By measuring crystal diameter",
+            "By measuring wedge thickness",
+            "By placing probe on 100 mm radius"
+        ],
+        "answer": "By scanning the 1.5 mm SDH or 50 mm hole scale mark and reading degree scale at peak echo"
+    },
+    {
+        "question": "Distance Amplitude Correction (DAC) compensates for signal drop-off caused by:",
+        "options": [
+            "Pulser frequency shifts",
+            "Beam divergence and material attenuation over distance",
+            "Horizontal screen non-linearity",
+            "Couplant temperature change"
+        ],
+        "answer": "Beam divergence and material attenuation over distance"
+    },
+    {
+        "question": "A DAC curve is constructed on screen by drawing a line connecting peak echo points from:",
+        "options": [
+            "A series of identical reference reflectors (e.g., SDHs) at varying depths",
+            "Varying diameter holes at the same depth",
+            "Backwall echoes of stepped plate",
+            "Multiple surface cracks"
+        ],
+        "answer": "A series of identical reference reflectors (e.g., SDHs) at varying depths"
+    },
+    {
+        "question": "What does DGS (or AVG in German) stand for in ultrasonic testing?",
+        "options": [
+            "Distance-Gain-Size (Distance-Amplitude-Size)",
+            "Direct-Gated-Signal",
+            "Dual-Grid-System",
+            "Digital-Gain-Standard"
+        ],
+        "answer": "Distance-Gain-Size (Distance-Amplitude-Size)"
+    },
+    {
+        "question": "The DGS/AVG diagram compares flaw echo amplitude to equivalent reflector sizes based on:",
+        "options": [
+            "Side-drilled hole (SDH) diameters",
+            "Flat-Bottom Hole (FBH) disk reflectors mathematically",
+            "Surface crack notch depth",
+            "Plate thickness ratios"
+        ],
+        "answer": "Flat-Bottom Hole (FBH) disk reflectors mathematically"
+    },
+    {
+        "question": "To perform range calibration for a normal beam probe using a 25 mm step block to 100 mm range, screen echoes should appear at:",
+        "options": [
+            "25, 50, 75, and 100 mm",
+            "10, 20, 30, and 40 mm",
+            "50 and 100 mm only",
+            "100 mm only"
+        ],
+        "answer": "25, 50, 75, and 100 mm"
+    },
+    {
+        "question": "Transfer correction factor compensates for differences in surface roughness, curvature, and attenuation between:",
+        "options": [
+            "Calibration reference block and actual test object",
+            "Pulser and receiver circuits",
+            "IIW V1 block and V2 block",
+            "Plastic wedge and crystal"
+        ],
+        "answer": "Calibration reference block and actual test object"
+    },
+    {
+        "question": "How is transfer correction typically measured in field testing?",
+        "options": [
+            "By comparing backwall or pitch-catch echo amplitudes between calibration block and test component",
+            "By measuring probe weight",
+            "By altering probe angle",
+            "By increasing PRF"
+        ],
+        "answer": "By comparing backwall or pitch-catch echo amplitudes between calibration block and test component"
+    },
+    {
+        "question": "Verification of Horizontal Linearity requires checking that multiple backwall reflections on a parallel block are:",
+        "options": [
+            "Equidistant along horizontal baseline within tolerance",
+            "Increasing in amplitude by 6 dB each step",
+            "Decreasing in height by 50%",
+            "Filtered completely"
+        ],
+        "answer": "Equidistant along horizontal baseline within tolerance"
+    },
+    {
+        "question": "Screen Height Linearity is verified by showing that a 2:1 amplitude change produces an exact change of:",
+        "options": [
+            "3 dB",
+            "6 dB",
+            "12 dB",
+            "20 dB"
+        ],
+        "answer": "6 dB"
+    },
+    {
+        "question": "When calibrating time base range with an angle beam probe on an IIW V1 block (100 mm radius and 25 mm notch cut), signals appear at sound paths of:",
+        "options": [
+            "100 mm and 225 mm (100 + 125)",
+            "50 mm and 100 mm",
+            "25 mm and 50 mm",
+            "100 mm and 200 mm"
+        ],
+        "answer": "100 mm and 225 mm (100 + 125)"
+    },
+    {
+        "question": "What reference reflector geometry is used in ASME calibration blocks for weld inspection?",
+        "options": [
+            "Flat-bottom holes (FBH)",
+            "Side-drilled holes (SDH)",
+            "V-notches",
+            "Concentric step grooves"
+        ],
+        "answer": "Side-drilled holes (SDH)"
+    },
+    {
+        "question": "Why is a Side-Drilled Hole (SDH) considered an excellent calibration reflector for angle beam inspection at varying depths?",
+        "options": [
+            "It reflects sound equally regardless of incident beam approach angle",
+            "It acts as a flat specular mirror",
+            "It eliminates beam divergence",
+            "It produces zero mode conversion"
+        ],
+        "answer": "It reflects sound equally regardless of incident beam approach angle"
+    },
+    {
+        "question": "The diameter of FBHs in ASTM reference blocks is traditionally designated in increments of:",
+        "options": [
+            "1/16 inch",
+            "1/32 inch",
+            "1/64 inch",
+            "1 millimeter"
+        ],
+        "answer": "1/64 inch"
+    },
+    {
+        "question": "A No. 5 ASTM block has a Flat-Bottom Hole diameter of:",
+        "options": [
+            "5/16 inch",
+            "5/32 inch",
+            "5/64 inch",
+            "5 mm"
+        ],
+        "answer": "5/64 inch"
+    },
+    {
+        "question": "What physical parameter must be matched between calibration block and test piece for accurate velocity calibration?",
+        "options": [
+            "Acoustic velocity / material composition",
+            "Surface paint color",
+            "Length and width",
+            "Manufacturer name"
+        ],
+        "answer": "Acoustic velocity / material composition"
+    },
+    {
+        "question": "Couplant selection influences calibration stability. Couplant viscosity should be higher when inspecting:",
+        "options": [
+            "Smooth polished surfaces",
+            "Rough or vertical/overhead surfaces",
+            "Submerged parts in water",
+            "Thin foil sheets"
+        ],
+        "answer": "Rough or vertical/overhead surfaces"
+    },
+    {
+        "question": "What happens to the DAC curve on screen if scanning gain is increased by +6 dB?",
+        "options": [
+            "DAC curve shifts upward uniformly across all depths (or TCG curve scales)",
+            "DAC curve flattens into horizontal line",
+            "DAC curve drops to zero baseline",
+            "DAC curve disappears"
+        ],
+        "answer": "DAC curve shifts upward uniformly across all depths (or TCG curve scales)"
+    },
+    {
+        "question": "In a TCG (Time Corrected Gain) system, how are echoes from identical reflectors at different depths displayed?",
+        "options": [
+            "At decreasing heights over distance",
+            "At equal screen heights across all depths",
+            "At exponentially increasing heights",
+            "As RF waves"
+        ],
+        "answer": "At equal screen heights across all depths"
+    },
+    {
+        "question": "The plastic insert in an IIW V1 block is used primarily to:",
+        "options": [
+            "Check shear wave velocity",
+            "Check probe angle and dead zone / internal probe noise",
+            "Calibrate normal beam range",
+            "Measure crystal thickness"
+        ],
+        "answer": "Check probe angle and dead zone / internal probe noise"
+    },
+    {
+        "question": "What is the key advantage of the DGS diagram method over multi-hole DAC calibration blocks?",
+        "options": [
+            "Requires no liquid couplant",
+            "Reduces need for multiple calibration blocks with different hole sizes/depths",
+            "Works without ultrasonic equipment",
+            "Eliminates attenuation in steel"
+        ],
+        "answer": "Reduces need for multiple calibration blocks with different hole sizes/depths"
+    },
+    {
+        "question": "When calibrating delay (zero offset) on an angle probe, what time delay component is being canceled out?",
+        "options": [
+            "Sound travel time within plastic wedge",
+            "Sound path inside steel test part",
+            "Amplifier electronic warm-up time",
+            "PRF interval"
+        ],
+        "answer": "Sound travel time within plastic wedge"
+    },
+    {
+        "question": "Amplifier Linearity verification checks whether:",
+        "options": [
+            "Gain control dB changes accurately reflect signal amplitude output changes",
+            "Sweep line is horizontal",
+            "Frequency remains constant",
+            "Probe index point stays fixed"
+        ],
+        "answer": "Gain control dB changes accurately reflect signal amplitude output changes"
+    },
+    {
+        "question": "If a reference hole gives 80% FSH at 40 dB gain, what screen height will it give if gain is reduced to 34 dB?",
+        "options": [
+            "20% FSH",
+            "40% FSH",
+            "60% FSH",
+            "10% FSH"
+        ],
+        "answer": "40% FSH"
+    },
+    {
+        "question": "Side-drilled hole reflections in an ASME block are affected by depth due to:",
+        "options": [
+            "Beam divergence and beam attenuation (1/sqrt(r) to 1/r^1.5 relationship)",
+            "Linear surface friction",
+            "Probe weight",
+            "Frequency shifting"
+        ],
+        "answer": "Beam divergence and material attenuation (1/sqrt(r) to 1/r^1.5 relationship)"
+    },
+    {
+        "question": "Which parameter must be re-calibrated if the probe wedge face suffers significant mechanical wear?",
+        "options": [
+            "Probe index point, delay offset, and refracted angle",
+            "Pulser PRF",
+            "Frequency setting only",
+            "Vertical linearity"
+        ],
+        "answer": "Probe index point, delay offset, and refracted angle"
+    },
+    {
+        "question": "In IIW V1 block, the 1.5 mm diameter SDH is positioned at a depth of:",
+        "options": [
+            "15 mm",
+            "25 mm",
+            "15 mm from surface (50 mm block center)",
+            "100 mm"
+        ],
+        "answer": "15 mm from surface (50 mm block center)"
+    },
+    {
+        "question": "Area-Amplitude blocks verify which ultrasonic system characteristic?",
+        "options": [
+            "Amplifier vertical amplitude linearity relative to reflector cross-section area",
+            "Horizontal sweep speed",
+            "Angle wedge delay",
+            "Rayleigh wave velocity"
+        ],
+        "answer": "Amplifier vertical amplitude linearity relative to reflector cross-section area"
+    },
+    {
+        "question": "What is the equivalent flat bottom hole (EFH) size in DGS analysis?",
+        "options": [
+            "The diameter of a theoretical disk reflector at same depth giving identical echo height",
+            "The width of a surface crack",
+            "The diameter of the transducer crystal",
+            "The side-drilled hole length"
+        ],
+        "answer": "The diameter of a theoretical disk reflector at same depth giving identical echo height"
+    },
+    {
+        "question": "Calibration for inspection sensitivity determines:",
+        "options": [
+            "Minimum detectable flaw reflector size at a given gain setting",
+            "Maximum scanning speed of probe",
+            "Battery life of instrument",
+            "Display screen refresh rate"
+        ],
+        "answer": "Minimum detectable flaw reflector size at a given gain setting"
+    },
+    {
+        "question": "To perform sound path range calibration on a V2 block using an angle probe, the probe is aimed at:",
+        "options": [
+            "25 mm and 50 mm concentric radii faces",
+            "The 1.5 mm hole",
+            "The flat step",
+            "The plastic insert"
+        ],
+        "answer": "25 mm and 50 mm concentric radii faces"
+    },
+    {
+        "question": "Why must calibration be performed at the same temperature environment as actual field inspection?",
+        "options": [
+            "Temperature changes alter sound velocity in wedge and test material",
+            "Display screen dims at cold temperatures",
+            "Batteries fail at high temperatures",
+            "Couplant changes color"
+        ],
+        "answer": "Temperature changes alter sound velocity in wedge and test material"
+    },
+    {
+        "question": "When constructing a 3-point DAC curve on an ASME block, reflections are taken from SDHs at:",
+        "options": [
+            "1/4 T, 1/2 T, and 3/4 T depths",
+            "0 T, 1 T, and 2 T depths",
+            "Surface notch only",
+            "Backwall at 5T"
+        ],
+        "answer": "1/4 T, 1/2 T, and 3/4 T depths"
+    },
+    {
+        "question": "If a probe's index mark shifts by 2 mm due to wear, flaw location calculations will contain:",
+        "options": [
+            "A systematic positional measurement error",
+            "No error",
+            "A 20 dB gain drop",
+            "A change in frequency"
+        ],
+        "answer": "A systematic positional measurement error"
+    },
+    {
+        "question": "What reflector type is used to check dead zone on an IIW V1 block?",
+        "options": [
+            "Milled steps near the surface / plastic disk insert",
+            "100 mm radius curve",
+            "Bottom backwall at 200 mm",
+            "50 mm hole"
+        ],
+        "answer": "Milled steps near the surface / plastic disk insert"
+    },
+    {
+        "question": "A Distance-Amplitude Correction curve accounts for reflector depth, while an Evaluation Level (e.g. DAC -6 dB) sets the:",
+        "options": [
+            "Threshold for recording/evaluating discontinuities",
+            "Sweep delay interval",
+            "Probe frequency limit",
+            "Pulser damping value"
+        ],
+        "answer": "Threshold for recording/evaluating discontinuities"
+    },
+    {
+        "question": "Which block is most convenient for field verification of angle beam index and angle due to light weight?",
+        "options": [
+            "IIW V1 Block",
+            "V2 Block (Miniature)",
+            "ASME Heavy Section Block",
+            "ASTM 8-block set"
+        ],
+        "answer": "V2 Block (Miniature)"
+    },
+    {
+        "question": "The reference gain setting established during calibration is called:",
+        "options": [
+            "Primary Reference Gain (Primary Sensitivity)",
+            "Scanning Gain",
+            "Reject Gain",
+            "Damping Gain"
+        ],
+        "answer": "Primary Reference Gain (Primary Sensitivity)"
+    },
+    {
+        "question": "Scanning Gain is typically set to Primary Reference Gain plus an additional:",
+        "options": [
+            "0 dB",
+            "+6 dB to +14 dB",
+            "+30 dB",
+            "+60 dB"
+        ],
+        "answer": "+6 dB to +14 dB"
+    },
+    {
+        "question": "Why is side-drilled hole reflection amplitude less orientation-sensitive than flat-bottom hole reflection?",
+        "options": [
+            "SDH presents a cylindrical curved surface that reflects sound back along incoming ray paths",
+            "SDH is larger in area",
+            "SDH acts as a point source",
+            "SDH absorbs sound energy"
+        ],
+        "answer": "SDH presents a cylindrical curved surface that reflects sound back along incoming ray paths"
+    },
+    {
+        "question": "What is the purpose of checking system resolution using calibration blocks?",
+        "options": [
+            "Ensure close-spaced reflectors at near/far ranges can be distinguished",
+            "Verify battery life",
+            "Measure couplant density",
+            "Determine wedge sound velocity"
+        ],
+        "answer": "Ensure close-spaced reflectors at near/far ranges can be distinguished"
+    },
+    {
+        "question": "In DGS charts, sound path distance is non-dimensionalized by dividing by:",
+        "options": [
+            "Near field length (N)",
+            "Transducer crystal diameter",
+            "Wavelength",
+            "Wedge delay"
+        ],
+        "answer": "Near field length (N)"
+    },
+    {
+        "question": "When inspecting curved pipe surfaces, calibration blocks should ideally have:",
+        "options": [
+            "Flat surfaces only",
+            "Matching surface curvature to ensure equivalent couplant contact area",
+            "Double the thickness of pipe",
+            "Zero attenuation"
+        ],
+        "answer": "Matching surface curvature to ensure equivalent couplant contact area"
+    }
+]

@@ -1,0 +1,502 @@
+[
+    {
+        "question": "Which sub-unit of an ultrasonic flaw detector triggers electrical pulses to drive the transducer periodically?",
+        "options": [
+            "Pulser / Transmitter",
+            "Receiver / Amplifier",
+            "Synchronizer / Clock",
+            "Sweep Generator"
+        ],
+        "answer": "Pulser / Transmitter"
+    },
+    {
+        "question": "The function of the Synchronizer (Timer) in an UT flaw detector is to:",
+        "options": [
+            "Amplify weak echo signals",
+            "Coordinate timing pulses between pulser and sweep generator",
+            "Convert RF signals to video",
+            "Control gain in dB"
+        ],
+        "answer": "Coordinate timing pulses between pulser and sweep generator"
+    },
+    {
+        "question": "What circuit generates the linear ramp voltage responsible for moving the CRT beam horizontally across the screen?",
+        "options": [
+            "Amplifier circuit",
+            "Sweep Generator (Time Base Generator)",
+            "Attenuator network",
+            "Rectifier circuit"
+        ],
+        "answer": "Sweep Generator (Time Base Generator)"
+    },
+    {
+        "question": "An A-Scan display presents test data as:",
+        "options": [
+            "Cross-sectional profile view of part",
+            "1D plot of time-of-flight on horizontal axis vs. echo amplitude on vertical axis",
+            "2D top-down plan view",
+            "3D volumetric rendered image"
+        ],
+        "answer": "1D plot of time-of-flight on horizontal axis vs. echo amplitude on vertical axis"
+    },
+    {
+        "question": "A B-Scan display shows:",
+        "options": [
+            "Echo amplitude vs. time",
+            "Cross-sectional profile showing defect depth vs. probe position along scan line",
+            "Top-down plan view of scanned area",
+            "Frequency spectrum of echo"
+        ],
+        "answer": "Cross-sectional profile showing defect depth vs. probe position along scan line"
+    },
+    {
+        "question": "A C-Scan presentation provides:",
+        "options": [
+            "A 2D top-view / plan map of flaw locations gated at specific depth thresholds",
+            "Signal amplitude vs horizontal scale",
+            "Cross-sectional depth profile along single line",
+            "Polar plot of beam directivity"
+        ],
+        "answer": "A 2D top-view / plan map of flaw locations gated at specific depth thresholds"
+    },
+    {
+        "question": "An echo height increases from 20% FSH to 80% FSH. What is the gain change in decibels?",
+        "options": [
+            "6 dB",
+            "12 dB",
+            "20 dB",
+            "40 dB"
+        ],
+        "answer": "12 dB"
+    },
+    {
+        "question": "If signal amplitude is reduced by 20 dB, the peak height decreases by a factor of:",
+        "options": [
+            "2",
+            "4",
+            "10",
+            "100"
+        ],
+        "answer": "10"
+    },
+    {
+        "question": "Vertical Linearity of a flaw detector refers to the proportional relationship between:",
+        "options": [
+            "Distance on screen and actual sound path",
+            "Input echo acoustic pressure and displayed vertical signal height",
+            "Gain control step size and frequency",
+            "Pulse voltage and pulse repetition rate"
+        ],
+        "answer": "Input echo acoustic pressure and displayed vertical signal height"
+    },
+    {
+        "question": "Horizontal Linearity refers to proportionality between:",
+        "options": [
+            "Displayed vertical signal height and input voltage",
+            "Sound travel time/distance and horizontal baseline echo displacement",
+            "Amplifier bandwidth and gain",
+            "Pulse duration and probe dampening"
+        ],
+        "answer": "Sound travel time/distance and horizontal baseline echo displacement"
+    },
+    {
+        "question": "Vertical linearity of an UT instrument is typically evaluated over what screen height range?",
+        "options": [
+            "0% to 50% FSH",
+            "20% to 80% (or 90%) FSH",
+            "50% to 100% FSH",
+            "10% to 30% FSH"
+        ],
+        "answer": "20% to 80% (or 90%) FSH"
+    },
+    {
+        "question": "Resolving power (resolution) of an UT flaw detector is its ability to:",
+        "options": [
+            "Detect extremely small single isolated porosity",
+            "Separate and display individual echoes from two closely spaced reflectors",
+            "Maintain constant gain across temperature changes",
+            "Generate high voltage pulses"
+        ],
+        "answer": "Separate and display individual echoes from two closely spaced reflectors"
+    },
+    {
+        "question": "In an A-scan display, the vertical axis represents:",
+        "options": [
+            "Sound velocity",
+            "Distance / Time",
+            "Signal Amplitude (%)",
+            "Probe position"
+        ],
+        "answer": "Signal Amplitude (%)"
+    },
+    {
+        "question": "In an A-scan display, the horizontal axis represents:",
+        "options": [
+            "Signal Amplitude",
+            "Sound travel time / distance",
+            "Frequency in MHz",
+            "Gain in dB"
+        ],
+        "answer": "Sound travel time / distance"
+    },
+    {
+        "question": "What display mode shows high-frequency alternating radio-frequency wave oscillations without rectification?",
+        "options": [
+            "Video mode",
+            "RF (Radio Frequency) display mode",
+            "Full-wave rectified mode",
+            "Reject mode"
+        ],
+        "answer": "RF (Radio Frequency) display mode"
+    },
+    {
+        "question": "Rectification in flaw detectors converts AC/RF echo signals into single-polarity signals. What are standard rectification modes?",
+        "options": [
+            "Linear and Logarithmic",
+            "Positive Half-Wave, Negative Half-Wave, and Full-Wave",
+            "Analog and Digital",
+            "Fresnel and Fraunhofer"
+        ],
+        "answer": "Positive Half-Wave, Negative Half-Wave, and Full-Wave"
+    },
+    {
+        "question": "The Reject (or Suppression) control in a flaw detector is used to:",
+        "options": [
+            "Increase amplifier gain",
+            "Eliminate low-amplitude grass baseline noise",
+            "Calibrate horizontal range",
+            "Shift initial pulse position"
+        ],
+        "answer": "Eliminate low-amplitude grass baseline noise"
+    },
+    {
+        "question": "A major danger of using excessive Reject / Suppression control during inspection is that it may:",
+        "options": [
+            "Distort time base calibration",
+            "Mask or suppress real small flaw signals along with noise and non-linearize amplifier response",
+            "Burn out piezoelectric element",
+            "Overheat instrument display"
+        ],
+        "answer": "Mask or suppress real small flaw signals along with noise and non-linearize amplifier response"
+    },
+    {
+        "question": "What instrument feature allows the user to monitor a specific time/depth window on the A-scan baseline for signal thresholds?",
+        "options": [
+            "Gain attenuator",
+            "Electronic Gate (Flaw Gate)",
+            "Delay line",
+            "Damping switch"
+        ],
+        "answer": "Electronic Gate (Flaw Gate)"
+    },
+    {
+        "question": "The Pulse Repetition Frequency (PRF) is defined as the:",
+        "options": [
+            "Frequency of piezoelectric crystal vibration",
+            "Number of electrical excitation pulses generated per second",
+            "Amplifier frequency bandwidth",
+            "Sweep speed of horizontal line"
+        ],
+        "answer": "Number of electrical excitation pulses generated per second"
+    },
+    {
+        "question": "If PRF is set too high during testing of long test parts, what phenomenon can occur?",
+        "options": [
+            "Excessive crystal heating",
+            "Phantom / Wrap-around echoes from previous pulses appearing in next sweep",
+            "Loss of vertical linearity",
+            "Reduction in sound velocity"
+        ],
+        "answer": "Phantom / Wrap-around echoes from previous pulses appearing in next sweep"
+    },
+    {
+        "question": "An attenuator gain change from 40 dB to 46 dB increases signal amplitude by a ratio of:",
+        "options": [
+            "1.5:1",
+            "2:1",
+            "4:1",
+            "10:1"
+        ],
+        "answer": "2:1"
+    },
+    {
+        "question": "What is the primary function of the Receiver Amplifier in an UT flaw detector?",
+        "options": [
+            "Convert DC voltage to AC",
+            "Amplify microvolt piezoelectric echo signals to displayable voltage levels",
+            "Filter out high sound velocities",
+            "Control scan head motion"
+        ],
+        "answer": "Amplify microvolt piezoelectric echo signals to displayable voltage levels"
+    },
+    {
+        "question": "Digital ultrasonic flaw detectors store A-scans using an A/D converter. The parameter determining digitalization precision of signal amplitude is:",
+        "options": [
+            "Sampling rate and bit depth (resolution)",
+            "PRF rate",
+            "Screen backlight intensity",
+            "Coaxial cable length"
+        ],
+        "answer": "Sampling rate and bit depth (resolution)"
+    },
+    {
+        "question": "Damping control on a pulser unit adjusts:",
+        "options": [
+            "Gain amplification factor",
+            "Electrical resistance across piezoelectric element to control pulse ring-down",
+            "Sweep generator speed",
+            "Gate alarm volume"
+        ],
+        "answer": "Electrical resistance across piezoelectric element to control pulse ring-down"
+    },
+    {
+        "question": "Which display format requires automated scanning and position encoding in two dimensions (X and Y)?",
+        "options": [
+            "A-scan",
+            "B-scan",
+            "C-scan",
+            "RF-scan"
+        ],
+        "answer": "C-scan"
+    },
+    {
+        "question": "Pulse Shift / Zero Offset control on an instrument screen adjusts:",
+        "options": [
+            "Overall amplifier gain",
+            "Horizontal position of initial pulse to compensate for wedge/protective face transit time",
+            "Display screen brightness",
+            "Trigger voltage threshold"
+        ],
+        "answer": "Horizontal position of initial pulse to compensate for wedge/protective face transit time"
+    },
+    {
+        "question": "If signal A is 80% FSH and signal B is 8% FSH, what is the gain difference between them?",
+        "options": [
+            "6 dB",
+            "12 dB",
+            "20 dB",
+            "40 dB"
+        ],
+        "answer": "20 dB"
+    },
+    {
+        "question": "The dynamic range of an amplifier defines its ability to handle:",
+        "options": [
+            "Maximum and minimum signal amplitudes without distortion or saturation",
+            "Highest and lowest sound velocities",
+            "Variable probe frequencies simultaneously",
+            "Extreme temperature variations"
+        ],
+        "answer": "Maximum and minimum signal amplitudes without distortion or saturation"
+    },
+    {
+        "question": "A B-scan presentation displays flaw information along which axes?",
+        "options": [
+            "Depth (time-of-flight) vs. linear probe scanning position",
+            "X-coordinate vs. Y-coordinate position",
+            "Amplitude vs. time",
+            "Frequency vs. gain"
+        ],
+        "answer": "Depth (time-of-flight) vs. linear probe scanning position"
+    },
+    {
+        "question": "A gain change of +6 dB corresponds to multiplying amplitude by:",
+        "options": [
+            "1.41",
+            "2.0",
+            "4.0",
+            "10.0"
+        ],
+        "answer": "2.0"
+    },
+    {
+        "question": "A gain change of -40 dB corresponds to reducing amplitude by a factor of:",
+        "options": [
+            "10",
+            "20",
+            "50",
+            "100"
+        ],
+        "answer": "100"
+    },
+    {
+        "question": "Which component of an ultrasonic instrument controls the width and voltage amplitude of excitation pulse delivered to probe?",
+        "options": [
+            "Pulser",
+            "Receiver",
+            "Synchronizer",
+            "Display screen"
+        ],
+        "answer": "Pulser"
+    },
+    {
+        "question": "What type of data recording produces a full cross-sectional tomographic image of a weld along the scan path?",
+        "options": [
+            "A-scan",
+            "B-scan",
+            "Strip chart amplitude recording",
+            "Manual logbook entry"
+        ],
+        "answer": "B-scan"
+    },
+    {
+        "question": "The time base delay control allows the operator to:",
+        "options": [
+            "Expand a specific depth section of interest across the full screen width",
+            "Increase pulser voltage",
+            "Suppress background electronic noise",
+            "Filter high frequencies"
+        ],
+        "answer": "Expand a specific depth section of interest across the full screen width"
+    },
+    {
+        "question": "What is the result of setting amplifier bandwidth too narrow for a broadband probe?",
+        "options": [
+            "Pulse length increases, reducing axial resolution",
+            "Signal amplitude doubles",
+            "Near field length quadruples",
+            "Beam angle increases"
+        ],
+        "answer": "Pulse length increases, reducing axial resolution"
+    },
+    {
+        "question": "In digital UT instruments, Nyquist theorem dictates that sampling frequency must be at least:",
+        "options": [
+            "Equal to highest signal frequency",
+            "Twice the highest signal frequency component",
+            "Ten times signal frequency",
+            "Equal to PRF"
+        ],
+        "answer": "Twice the highest signal frequency component"
+    },
+    {
+        "question": "What type of gate triggers an alarm when a signal rises ABOVE a pre-set threshold?",
+        "options": [
+            "Positive threshold gate",
+            "Negative (drop-out) gate",
+            "Interface gate",
+            "Tracking delay gate"
+        ],
+        "answer": "Positive threshold gate"
+    },
+    {
+        "question": "Drop-out gating is most commonly utilized in which test setup?",
+        "options": [
+            "Pulse-Echo flaw evaluation",
+            "Through-Transmission automated testing",
+            "Manual thickness measurement",
+            "Angle beam range calibration"
+        ],
+        "answer": "Through-Transmission automated testing"
+    },
+    {
+        "question": "What calibration ensures that screen height reading directly reflects signal amplitude ratio?",
+        "options": [
+            "Vertical Linearity check",
+            "Horizontal Linearity check",
+            "Velocity calibration",
+            "Angle verification"
+        ],
+        "answer": "Vertical Linearity check"
+    },
+    {
+        "question": "What cable type is standard for connecting ultrasonic transducers to flaw detectors?",
+        "options": [
+            "Twisted pair cable",
+            "Coaxial cable (e.g., RG-58, BNC/Lemo)",
+            "Ribbon cable",
+            "Fiber optic cable"
+        ],
+        "answer": "Coaxial cable (e.g., RG-58, BNC/Lemo)"
+    },
+    {
+        "question": "A gain control calibrated in 0.5 dB steps allows precise measurement of:",
+        "options": [
+            "Sound path distance",
+            "Relative echo amplitude ratio",
+            "Wedge delay time",
+            "Refracted angle"
+        ],
+        "answer": "Relative echo amplitude ratio"
+    },
+    {
+        "question": "Which display format is standard for industrial manual ultrasonic flaw inspection units?",
+        "options": [
+            "A-scan",
+            "B-scan",
+            "C-scan",
+            "D-scan"
+        ],
+        "answer": "A-scan"
+    },
+    {
+        "question": "What parameter is adjusted by the 'Range' or 'Scale' control on a flaw detector?",
+        "options": [
+            "Instrument amplifier gain",
+            "Full-scale sound path depth displayed on horizontal axis",
+            "Pulser firing voltage",
+            "Gate threshold height"
+        ],
+        "answer": "Full-scale sound path depth displayed on horizontal axis"
+    },
+    {
+        "question": "To increase axial depth resolution, how should pulser energy and damping be adjusted?",
+        "options": [
+            "Low energy, high damping",
+            "High energy, low damping",
+            "Low energy, low damping",
+            "High energy, zero damping"
+        ],
+        "answer": "Low energy, high damping"
+    },
+    {
+        "question": "What does an encoder provide when attached to an ultrasonic scanning probe?",
+        "options": [
+            "Amplification of echo signals",
+            "Precise probe spatial position coordinates mapped to signals",
+            "Automatic gain correction",
+            "Wedge angle tracking"
+        ],
+        "answer": "Precise probe spatial position coordinates mapped to signals"
+    },
+    {
+        "question": "Which display parameter shows signal phase polarity (positive/negative half-cycle wave swings)?",
+        "options": [
+            "Full-wave rectified A-scan",
+            "Unrectified RF A-scan",
+            "B-scan depth map",
+            "C-scan amplitude plot"
+        ],
+        "answer": "Unrectified RF A-scan"
+    },
+    {
+        "question": "A screen signal measures 100% FSH. If gain is reduced by 6 dB, the signal height becomes:",
+        "options": [
+            "25% FSH",
+            "50% FSH",
+            "70.7% FSH",
+            "80% FSH"
+        ],
+        "answer": "50% FSH"
+    },
+    {
+        "question": "A signal measures 10% FSH. To increase its height to 80% FSH, the required gain increase is:",
+        "options": [
+            "6 dB",
+            "12 dB",
+            "18 dB",
+            "24 dB"
+        ],
+        "answer": "18 dB"
+    },
+    {
+        "question": "What equipment feature automatically compensates for signal attenuation over depth/time?",
+        "options": [
+            "Reject control",
+            "Time Corrected Gain (TCG) / Distance Amplitude Correction (DAC)",
+            "Pulse repetition rate",
+            "Zero offset shift"
+        ],
+        "answer": "Time Corrected Gain (TCG) / Distance Amplitude Correction (DAC)"
+    }
+]

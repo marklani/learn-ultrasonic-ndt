@@ -1,0 +1,502 @@
+[
+    {
+        "question": "Which of the following NDT methods is primarily limited to detecting surface-breaking defects in non-porous materials?",
+        "options": [
+            "Ultrasonic Testing (UT)",
+            "Radiographic Testing (RT)",
+            "Liquid Penetrant Testing (PT)",
+            "Eddy Current Testing (ET)"
+        ],
+        "answer": "Liquid Penetrant Testing (PT)"
+    },
+    {
+        "question": "What is the approximate maximum surface-depth penetration for Eddy Current Testing (ET) in conductive materials?",
+        "options": [
+            "1 mm",
+            "8 mm",
+            "25 mm",
+            "50 mm"
+        ],
+        "answer": "8 mm"
+    },
+    {
+        "question": "Which radioisotope is commonly used as a gamma-ray source in Radiographic Testing?",
+        "options": [
+            "Cobalt-60 (Co-60)",
+            "Carbon-14 (C-14)",
+            "Uranium-235 (U-235)",
+            "Cesium-137 (Cs-137)"
+        ],
+        "answer": "Cobalt-60 (Co-60)"
+    },
+    {
+        "question": "Which crystal structure is characteristic of ferrite (alpha-iron) at room temperature?",
+        "options": [
+            "Face-Centered Cubic (FCC)",
+            "Body-Centered Cubic (BCC)",
+            "Hexagonal Close-Packed (HCP)",
+            "Orthorhombic"
+        ],
+        "answer": "Body-Centered Cubic (BCC)"
+    },
+    {
+        "question": "Austenite (gamma-iron) possesses which type of crystal lattice structure?",
+        "options": [
+            "Body-Centered Cubic (BCC)",
+            "Hexagonal Close-Packed (HCP)",
+            "Face-Centered Cubic (FCC)",
+            "Tetragonal"
+        ],
+        "answer": "Face-Centered Cubic (FCC)"
+    },
+    {
+        "question": "At what temperature does the eutectoid transformation occur in the Iron-Carbon phase diagram to form pearlite?",
+        "options": [
+            "500°C",
+            "723°C",
+            "910°C",
+            "1400°C"
+        ],
+        "answer": "723°C"
+    },
+    {
+        "question": "What is the hardest phase formed when austenite is rapidly quenched?",
+        "options": [
+            "Ferrite",
+            "Pearlite",
+            "Bainite",
+            "Martensite"
+        ],
+        "answer": "Martensite"
+    },
+    {
+        "question": "Which casting discontinuity is caused by the failure of two converging streams of molten metal to fuse together completely?",
+        "options": [
+            "Hot tear",
+            "Cold shut",
+            "Blowhole",
+            "Pipe"
+        ],
+        "answer": "Cold shut"
+    },
+    {
+        "question": "What is a ragged, branching thermal contraction crack formed during the solidifying stage of a casting called?",
+        "options": [
+            "Hot tear",
+            "Cold shut",
+            "Lamination",
+            "Seam"
+        ],
+        "answer": "Hot tear"
+    },
+    {
+        "question": "Which weld position designation represents an inclined fixed pipe at 45 degrees?",
+        "options": [
+            "1G",
+            "2G",
+            "5G",
+            "6G"
+        ],
+        "answer": "6G"
+    },
+    {
+        "question": "Which defect is characteristic of flat-rolled products caused by elongated gas voids or pipe inclusions?",
+        "options": [
+            "Lamination",
+            "Cold shut",
+            "Hot tear",
+            "Burst"
+        ],
+        "answer": "Lamination"
+    },
+    {
+        "question": "An NDT Level 2 certified individual is authorized to perform which of the following tasks?",
+        "options": [
+            "Select NDT techniques and translate codes into practical instructions",
+            "Assume total technical responsibility for an inspection facility",
+            "Only setup equipment and record results under direct supervision",
+            "Design new piezoelectric transducers"
+        ],
+        "answer": "Select NDT techniques and translate codes into practical instructions"
+    },
+    {
+        "question": "Hooke's Law applies to a material's behavior within which region?",
+        "options": [
+            "Plastic limit",
+            "Proportional / Elastic limit",
+            "Ultimate tensile strength",
+            "Fracture point"
+        ],
+        "answer": "Proportional / Elastic limit"
+    },
+    {
+        "question": "Notch toughness measures a material's resistance to:",
+        "options": [
+            "Slow creep deformation",
+            "Rupture under sudden impact loads near a stress raiser",
+            "Surface penetration and scratching",
+            "Cyclic fatigue loading"
+        ],
+        "answer": "Rupture under sudden impact loads near a stress raiser"
+    },
+    {
+        "question": "Which processing method involves blending powders, compacting them, and heating them below the melting point?",
+        "options": [
+            "Investment casting",
+            "Powder Metallurgy",
+            "Centrifugal casting",
+            "Die forging"
+        ],
+        "answer": "Powder Metallurgy"
+    },
+    {
+        "question": "Which in-service degradation mechanism is caused by repeated cyclic loading at stress concentration points?",
+        "options": [
+            "Creep",
+            "Fatigue cracking",
+            "Hydrogen embrittlement",
+            "Sponginess"
+        ],
+        "answer": "Fatigue cracking"
+    },
+    {
+        "question": "What is Cementite in the Iron-Carbon system?",
+        "options": [
+            "A soft solution of carbon in BCC iron",
+            "An intermetallic compound with formula Fe3C",
+            "A lamellar mixture of ferrite and austenite",
+            "A high-temperature FCC phase"
+        ],
+        "answer": "An intermetallic compound with formula Fe3C"
+    },
+    {
+        "question": "Which of the following is a main advantage of Ultrasonic Testing (UT) over Visual Testing (VT)?",
+        "options": [
+            "Does not require electrical power",
+            "Capable of deep internal volumetric flaw detection",
+            "Inspections are limited to surface cracks",
+            "Requires no liquid couplant"
+        ],
+        "answer": "Capable of deep internal volumetric flaw detection"
+    },
+    {
+        "question": "A material's capacity to undergo permanent plastic deformation under compressive stress is termed:",
+        "options": [
+            "Ductility",
+            "Malleability",
+            "Brittleness",
+            "Elasticity"
+        ],
+        "answer": "Malleability"
+    },
+    {
+        "question": "Which plate welding position is designated as 3G?",
+        "options": [
+            "Flat",
+            "Horizontal",
+            "Vertical",
+            "Overhead"
+        ],
+        "answer": "Vertical"
+    },
+    {
+        "question": "Which of the following is classified as an in-service defect rather than a manufacturing defect?",
+        "options": [
+            "Incomplete penetration",
+            "Stress Corrosion Cracking (SCC)",
+            "Shrinkage void",
+            "Lamination"
+        ],
+        "answer": "Stress Corrosion Cracking (SCC)"
+    },
+    {
+        "question": "Pearlite is a composite structure consisting of alternating layers of:",
+        "options": [
+            "Ferrite and Martensite",
+            "Austenite and Bainite",
+            "Ferrite and Cementite",
+            "Cementite and Martensite"
+        ],
+        "answer": "Ferrite and Cementite"
+    },
+    {
+        "question": "What is the primary role of an NDT Level 1 individual?",
+        "options": [
+            "Interpret codes and approve inspection procedures",
+            "Set up equipment, perform tests, and record results per written instructions",
+            "Select testing techniques for complex geometries",
+            "Evaluate test results independently against standards"
+        ],
+        "answer": "Set up equipment, perform tests, and record results per written instructions"
+    },
+    {
+        "question": "Which NDT method relies on magnetic flux leakage to attract fine ferromagnetic particles?",
+        "options": [
+            "Magnetic Particle Testing (MT)",
+            "Liquid Penetrant Testing (PT)",
+            "Eddy Current Testing (ET)",
+            "Radiographic Testing (RT)"
+        ],
+        "answer": "Magnetic Particle Testing (MT)"
+    },
+    {
+        "question": "What happens to the Modulus of Elasticity of a metal as temperature increases?",
+        "options": [
+            "Increases",
+            "Decreases",
+            "Remains unchanged",
+            "Fluctuates randomly"
+        ],
+        "answer": "Decreases"
+    },
+    {
+        "question": "Which of the following metals exhibits a Hexagonal Close-Packed (HCP) structure?",
+        "options": [
+            "Gold",
+            "Magnesium",
+            "Gamma-iron",
+            "Aluminum"
+        ],
+        "answer": "Magnesium"
+    },
+    {
+        "question": "High-frequency sound waves typically used in standard industrial Ultrasonic Testing range between:",
+        "options": [
+            "10 to 100 Hz",
+            "1 to 10 kHz",
+            "0.5 to 20 MHz",
+            "100 to 500 MHz"
+        ],
+        "answer": "0.5 to 20 MHz"
+    },
+    {
+        "question": "A defect formed during forging when overlapping metal is pressed into the surface without fusing is a:",
+        "options": [
+            "Lap",
+            "Pipe",
+            "Hot tear",
+            "Cold shut"
+        ],
+        "answer": "Lap"
+    },
+    {
+        "question": "Which of the following is an advantage of Liquid Penetrant Testing?",
+        "options": [
+            "Can inspect sub-surface volumetric flaws",
+            "Applicable to non-magnetic and non-metallic non-porous materials",
+            "Requires no surface cleaning",
+            "Measures material thickness accurately"
+        ],
+        "answer": "Applicable to non-magnetic and non-metallic non-porous materials"
+    },
+    {
+        "question": "What is the maximum carbon solubility in ferrite (alpha-iron)?",
+        "options": [
+            "0.025%",
+            "2.0%",
+            "4.3%",
+            "6.67%"
+        ],
+        "answer": "0.025%"
+    },
+    {
+        "question": "Which material property is measured using Rockwell, Brinell, or Vickers tests?",
+        "options": [
+            "Notch toughness",
+            "Ductility",
+            "Hardness",
+            "Elastic modulus"
+        ],
+        "answer": "Hardness"
+    },
+    {
+        "question": "In the context of NDT, what does quality assurance primarily ensure?",
+        "options": [
+            "100% rejection of all raw materials",
+            "Conformance to specifications and structural reliability",
+            "Minimum inspection cost regardless of safety",
+            "Elimination of all destructive testing methods"
+        ],
+        "answer": "Conformance to specifications and structural reliability"
+    },
+    {
+        "question": "Which pipe welding position represents a fixed horizontal pipe (5G)?",
+        "options": [
+            "Pipe is rotated while welding at top",
+            "Pipe is fixed vertically",
+            "Pipe axis is horizontal and fixed; weld is vertical",
+            "Pipe axis is inclined at 45°"
+        ],
+        "answer": "Pipe axis is horizontal and fixed; weld is vertical"
+    },
+    {
+        "question": "What type of casting uses a high-speed rotating mold to feed liquid metal against mold walls?",
+        "options": [
+            "Sand casting",
+            "Centrifugal casting",
+            "Investment casting",
+            "Die casting"
+        ],
+        "answer": "Centrifugal casting"
+    },
+    {
+        "question": "Brittle materials are characterized by:",
+        "options": [
+            "High percentage elongation before failure",
+            "Fracture with little or no plastic deformation",
+            "High impact resistance",
+            "High malleability"
+        ],
+        "answer": "Fracture with little or no plastic deformation"
+    },
+    {
+        "question": "An NDT Level 3 certified individual is responsible for:",
+        "options": [
+            "Only setting up test equipment",
+            "Directing NDT operations, approving procedures, and interpreting codes",
+            "Performing basic calibrations only",
+            "Manufacturing test blocks"
+        ],
+        "answer": "Directing NDT operations, approving procedures, and interpreting codes"
+    },
+    {
+        "question": "The primary cause of Hydrogen Embrittlement in high-strength steels is:",
+        "options": [
+            "Cyclic mechanical fatigue",
+            "Absorption of atomic hydrogen into the crystal lattice",
+            "High-temperature oxidation",
+            "Rapid quenching in oil"
+        ],
+        "answer": "Absorption of atomic hydrogen into the crystal lattice"
+    },
+    {
+        "question": "Which of the following joint types is a Butt joint?",
+        "options": [
+            "Two plates aligned edge-to-edge in the same plane",
+            "Two overlapping plates",
+            "Two plates at right angles forming a T",
+            "Two plates forming a corner"
+        ],
+        "answer": "Two plates aligned edge-to-edge in the same plane"
+    },
+    {
+        "question": "Which NDT method uses differential absorption of penetrating radiation to form an image on film or detector?",
+        "options": [
+            "Ultrasonic Testing",
+            "Radiographic Testing",
+            "Eddy Current Testing",
+            "Visual Testing"
+        ],
+        "answer": "Radiographic Testing"
+    },
+    {
+        "question": "Shrinkage cavity located in the central upper portion of an ingot during cooling is called:",
+        "options": [
+            "Pipe",
+            "Seam",
+            "Lamination",
+            "Flash crack"
+        ],
+        "answer": "Pipe"
+    },
+    {
+        "question": "What is the effect of refining grain size on the notch toughness of a metal?",
+        "options": [
+            "Decreases toughness",
+            "Increases toughness",
+            "Has no impact on toughness",
+            "Causes immediate embrittlement"
+        ],
+        "answer": "Increases toughness"
+    },
+    {
+        "question": "In Radiographic Testing, Cobalt-60 is preferred over Iridium-192 for inspecting:",
+        "options": [
+            "Thin aluminum sheets",
+            "Thicker steel sections",
+            "Plastic composites",
+            "Small diameter thin tubes"
+        ],
+        "answer": "Thicker steel sections"
+    },
+    {
+        "question": "What phase structure exists in iron between 910°C and 1400°C?",
+        "options": [
+            "Alpha-ferrite",
+            "Gamma-austenite",
+            "Delta-ferrite",
+            "Cementite"
+        ],
+        "answer": "Gamma-austenite"
+    },
+    {
+        "question": "Which NDT method requires visual access to the inspection area using tools like borescopes and magnifiers?",
+        "options": [
+            "Visual Testing (VT)",
+            "Ultrasonic Testing (UT)",
+            "Magnetic Particle Testing (MT)",
+            "Eddy Current Testing (ET)"
+        ],
+        "answer": "Visual Testing (VT)"
+    },
+    {
+        "question": "A mechanical test that calculates percentage elongation measures which property?",
+        "options": [
+            "Hardness",
+            "Ductility",
+            "Compressive strength",
+            "Fatigue limit"
+        ],
+        "answer": "Ductility"
+    },
+    {
+        "question": "Center bursts are internal ruptures formed during which manufacturing operation?",
+        "options": [
+            "Extrusion or drawing",
+            "Sand casting",
+            "Arc welding",
+            "Investment casting"
+        ],
+        "answer": "Extrusion or drawing"
+    },
+    {
+        "question": "What type of defect is a chaplet in a casting associated with?",
+        "options": [
+            "Failure of internal core supports to melt completely into matrix",
+            "Gas entrapment due to wet sand",
+            "Excessive thermal contraction at corner joints",
+            "Rapid surface oxidation"
+        ],
+        "answer": "Failure of internal core supports to melt completely into matrix"
+    },
+    {
+        "question": "The ultimate tensile strength (UTS) of a material is calculated by:",
+        "options": [
+            "Maximum Load / Original Cross-Sectional Area",
+            "Yield Load / Final Cross-Sectional Area",
+            "Maximum Load / Final Area",
+            "Elongated Length / Original Length"
+        ],
+        "answer": "Maximum Load / Original Cross-Sectional Area"
+    },
+    {
+        "question": "Which metal lattice structure work-hardens most rapidly during cold working?",
+        "options": [
+            "BCC",
+            "FCC",
+            "HCP",
+            "Simple Cubic"
+        ],
+        "answer": "HCP"
+    },
+    {
+        "question": "Creep rupture occurs under which combination of operating conditions?",
+        "options": [
+            "Cyclic high-frequency load at low temperature",
+            "Static stress at elevated temperatures over long duration",
+            "Impact load at sub-zero temperatures",
+            "Rapid pressure fluctuations at ambient temperature"
+        ],
+        "answer": "Static stress at elevated temperatures over long duration"
+    }
+]

@@ -1,0 +1,502 @@
+[
+    {
+        "question": "Ultrasonic waves are defined as mechanical vibrations with frequencies greater than:",
+        "options": [
+            "20 Hz",
+            "2,000 Hz",
+            "20,000 Hz (20 kHz)",
+            "2,000,000 Hz (2 MHz)"
+        ],
+        "answer": "20,000 Hz (20 kHz)"
+    },
+    {
+        "question": "Which equation correctly expresses the relationship between sound velocity (c), frequency (f), and wavelength (lambda)?",
+        "options": [
+            "lambda = c * f",
+            "lambda = c / f",
+            "c = f / lambda",
+            "f = c * lambda"
+        ],
+        "answer": "lambda = c / f"
+    },
+    {
+        "question": "What is the formula for acoustic impedance (Z)?",
+        "options": [
+            "Z = density * velocity",
+            "Z = velocity / density",
+            "Z = pressure / frequency",
+            "Z = density * wavelength"
+        ],
+        "answer": "Z = density * velocity"
+    },
+    {
+        "question": "In longitudinal waves, the motion of medium particles relative to wave propagation is:",
+        "options": [
+            "Perpendicular",
+            "Parallel",
+            "Elliptical",
+            "Complex wave symmetry"
+        ],
+        "answer": "Parallel"
+    },
+    {
+        "question": "Transverse (shear) waves can propagate through:",
+        "options": [
+            "Solids, liquids, and gases",
+            "Solids and liquids only",
+            "Solids only",
+            "Gases and liquids only"
+        ],
+        "answer": "Solids only"
+    },
+    {
+        "question": "In a given solid material, how does shear wave velocity (c_S) compare to longitudinal wave velocity (c_L)?",
+        "options": [
+            "c_S is twice c_L",
+            "c_S is approximately equal to c_L",
+            "c_S is approximately 0.5 times c_L",
+            "c_S is 0.1 times c_L"
+        ],
+        "answer": "c_S is approximately 0.5 times c_L"
+    },
+    {
+        "question": "Surface (Rayleigh) waves propagate with particle motion that is:",
+        "options": [
+            "Purely longitudinal",
+            "Elliptical near the surface",
+            "Purely transverse perpendicular to surface",
+            "Complex plate symmetrical"
+        ],
+        "answer": "Elliptical near the surface"
+    },
+    {
+        "question": "What is the approximate penetration depth of Rayleigh surface waves into a material?",
+        "options": [
+            "1 wavelength (1 lambda)",
+            "5 wavelengths",
+            "Half the part thickness",
+            "8 mm"
+        ],
+        "answer": "1 wavelength (1 lambda)"
+    },
+    {
+        "question": "What happens when sound encounters a boundary between two media with identical acoustic impedances (Z1 = Z2)?",
+        "options": [
+            "100% of sound energy reflects",
+            "Sound is fully transmitted with 0 reflection",
+            "Sound mode converts to shear wave",
+            "Sound frequency doubles"
+        ],
+        "answer": "Sound is fully transmitted with 0 reflection"
+    },
+    {
+        "question": "The acoustic pressure reflection coefficient (R) at normal incidence is given by:",
+        "options": [
+            "R = (Z2 - Z1) / (Z2 + Z1)",
+            "R = (Z2 + Z1) / (Z2 - Z1)",
+            "R = 2 * Z2 / (Z2 + Z1)",
+            "R = Z1 / Z2"
+        ],
+        "answer": "R = (Z2 - Z1) / (Z2 + Z1)"
+    },
+    {
+        "question": "What occurs at a boundary between steel and air for an incident sound beam?",
+        "options": [
+            "Total transmission into air",
+            "Near 100% reflection back into steel",
+            "Total absorption of energy",
+            "Mode conversion to radio waves"
+        ],
+        "answer": "Near 100% reflection back into steel"
+    },
+    {
+        "question": "Snell's Law for oblique incidence relates angles and velocities as:",
+        "options": [
+            "sin(alpha1)/c1 = sin(alpha2)/c2",
+            "sin(alpha1)*c1 = sin(alpha2)*c2",
+            "cos(alpha1)/c1 = cos(alpha2)/c2",
+            "alpha1 / c1 = alpha2 / c2"
+        ],
+        "answer": "sin(alpha1)/c1 = sin(alpha2)/c2"
+    },
+    {
+        "question": "The 1st Critical Angle is defined as the incident angle at which:",
+        "options": [
+            "Refracted shear wave angle reaches 90°",
+            "Refracted longitudinal wave angle reaches 90°",
+            "Reflected longitudinal wave angle reaches 0°",
+            "Surface wave speed becomes zero"
+        ],
+        "answer": "Refracted longitudinal wave angle reaches 90°"
+    },
+    {
+        "question": "To produce a pure shear wave inspection beam in steel, the incident angle must be:",
+        "options": [
+            "Below 1st critical angle",
+            "Between 1st critical angle and 2nd critical angle",
+            "Above 2nd critical angle",
+            "Exactly 0 degrees"
+        ],
+        "answer": "Between 1st critical angle and 2nd critical angle"
+    },
+    {
+        "question": "What happens if the incident angle exceeds the 2nd Critical Angle?",
+        "options": [
+            "Pure longitudinal wave is formed",
+            "Pure shear wave is formed",
+            "Rayleigh surface wave is generated",
+            "No sound enters the medium"
+        ],
+        "answer": "Rayleigh surface wave is generated"
+    },
+    {
+        "question": "The phenomenon where a piezoelectric material generates electric charge when mechanically stressed is the:",
+        "options": [
+            "Converse Piezoelectric Effect",
+            "Direct Piezoelectric Effect",
+            "Magnetostrictive Effect",
+            "Seebeck Effect"
+        ],
+        "answer": "Direct Piezoelectric Effect"
+    },
+    {
+        "question": "Which transducer material is widely considered the most efficient for standard general-purpose UT probes?",
+        "options": [
+            "Quartz",
+            "Lead Zirconate Titanate (PZT)",
+            "Lithium Sulfate",
+            "Barium Titanate"
+        ],
+        "answer": "Lead Zirconate Titanate (PZT)"
+    },
+    {
+        "question": "Which piezoelectric material is known as an exceptional receiving crystal?",
+        "options": [
+            "Quartz",
+            "Lead Zirconate Titanate (PZT)",
+            "Lithium Sulfate",
+            "Barium Titanate"
+        ],
+        "answer": "Lithium Sulfate"
+    },
+    {
+        "question": "The length of the Near Field (Fresnel Zone, N) for a flat circular transducer is given by:",
+        "options": [
+            "N = D^2 / (4 * lambda)",
+            "N = D * lambda / 4",
+            "N = 4 * D^2 / lambda",
+            "N = D^2 * f * c"
+        ],
+        "answer": "N = D^2 / (4 * lambda)"
+    },
+    {
+        "question": "Within the Near Field (Fresnel Zone) of a transducer, acoustic pressure along the central axis:",
+        "options": [
+            "Decays smoothly and predictably",
+            "Fluctuates rapidly between maxima and minima",
+            "Is constantly zero",
+            "Increases linearly with distance"
+        ],
+        "answer": "Fluctuates rapidly between maxima and minima"
+    },
+    {
+        "question": "Beam divergence half-angle (gamma) in the Far Field is calculated using which relationship?",
+        "options": [
+            "sin(gamma) = k * lambda / D",
+            "cos(gamma) = k * D / lambda",
+            "tan(gamma) = k * D * f",
+            "sin(gamma) = D / (4 * lambda)"
+        ],
+        "answer": "sin(gamma) = k * lambda / D"
+    },
+    {
+        "question": "Acoustic attenuation in a material is the combined effect of:",
+        "options": [
+            "Reflection and refraction",
+            "Absorption and scattering",
+            "Divergence and resonance",
+            "Diffraction and mode conversion"
+        ],
+        "answer": "Absorption and scattering"
+    },
+    {
+        "question": "Scattering of sound in metallic alloys increases sharply when:",
+        "options": [
+            "Grain size approaches the sound wavelength",
+            "Frequency is reduced to zero",
+            "Part thickness increases",
+            "Acoustic impedance matches air"
+        ],
+        "answer": "Grain size approaches the sound wavelength"
+    },
+    {
+        "question": "The speed of sound propagation in a material depends on:",
+        "options": [
+            "Frequency and amplitude of the transducer",
+            "Density and elastic moduli of the material",
+            "Surface roughness and couplant viscosity",
+            "Transducer diameter"
+        ],
+        "answer": "Density and elastic moduli of the material"
+    },
+    {
+        "question": "If sound frequency increases while velocity remains constant, what happens to wavelength?",
+        "options": [
+            "Increases",
+            "Decreases",
+            "Remains unchanged",
+            "Doubles"
+        ],
+        "answer": "Decreases"
+    },
+    {
+        "question": "In Lamb waves (plate waves), propagation modes are classified into:",
+        "options": [
+            "Longitudinal and Shear",
+            "Symmetrical and Asymmetrical",
+            "Rayleigh and Fresnel",
+            "Direct and Indirect"
+        ],
+        "answer": "Symmetrical and Asymmetrical"
+    },
+    {
+        "question": "What is the unit of Acoustic Impedance (Z)?",
+        "options": [
+            "Decibels (dB)",
+            "Rayl [kg/(m^2*s)]",
+            "Hertz (Hz)",
+            "Joules (J)"
+        ],
+        "answer": "Rayl [kg/(m^2*s)]"
+    },
+    {
+        "question": "The transmission sound pressure coefficient (T) at normal incidence is:",
+        "options": [
+            "T = 2 * Z2 / (Z2 + Z1)",
+            "T = (Z2 - Z1) / (Z2 + Z1)",
+            "T = Z1 / (Z1 + Z2)",
+            "T = Z2 / Z1"
+        ],
+        "answer": "T = 2 * Z2 / (Z2 + Z1)"
+    },
+    {
+        "question": "Mode conversion occurs when an incident wave hits an interface at:",
+        "options": [
+            "Normal incidence (0°)",
+            "An oblique angle",
+            "The focal point",
+            "Near field length"
+        ],
+        "answer": "An oblique angle"
+    },
+    {
+        "question": "What velocity value is used to calculate Near Field length for an angle beam wedge?",
+        "options": [
+            "Velocity of steel",
+            "Velocity of the wedge material (perspex)",
+            "Velocity of water",
+            "Velocity of air"
+        ],
+        "answer": "Velocity of the wedge material (perspex)"
+    },
+    {
+        "question": "Converse Piezoelectric Effect is utilized when a transducer is:",
+        "options": [
+            "Receiving echo signals",
+            "Transmitting ultrasonic pulses",
+            "Measuring material attenuation",
+            "Damping crystal vibrations"
+        ],
+        "answer": "Transmitting ultrasonic pulses"
+    },
+    {
+        "question": "If a 24 mm diameter, 2 MHz transducer is used in steel (c_L = 5900 m/s), what is the approximate wavelength?",
+        "options": [
+            "1.5 mm",
+            "2.95 mm",
+            "5.9 mm",
+            "11.8 mm"
+        ],
+        "answer": "2.95 mm"
+    },
+    {
+        "question": "For a circular transducer, the beam divergence constant (k) to the edge of the beam (zero pressure) is:",
+        "options": [
+            "0.51",
+            "1.08",
+            "1.22",
+            "0.707"
+        ],
+        "answer": "1.22"
+    },
+    {
+        "question": "Sound intensity (I) is proportional to:",
+        "options": [
+            "Acoustic pressure squared (p^2)",
+            "Frequency squared",
+            "Wavelength",
+            "Near field distance"
+        ],
+        "answer": "Acoustic pressure squared (p^2)"
+    },
+    {
+        "question": "The region beyond the Near Field is known as the:",
+        "options": [
+            "Fresnel Zone",
+            "Fraunhofer Zone",
+            "Dead Zone",
+            "Focal Zone"
+        ],
+        "answer": "Fraunhofer Zone"
+    },
+    {
+        "question": "Rayleigh wave velocity is approximately equal to:",
+        "options": [
+            "0.5 * c_S",
+            "0.9 * c_S",
+            "1.5 * c_S",
+            "2.0 * c_L"
+        ],
+        "answer": "0.9 * c_S"
+    },
+    {
+        "question": "Absorption converts ultrasonic acoustic energy primarily into:",
+        "options": [
+            "Electrical current",
+            "Light",
+            "Heat",
+            "Magnetic flux"
+        ],
+        "answer": "Heat"
+    },
+    {
+        "question": "Plate / Lamb waves propagate effectively when plate thickness is approximately:",
+        "options": [
+            "Equal to or on the order of the wavelength",
+            "100 times the wavelength",
+            "Equal to the transducer diameter",
+            "Greater than the near field length"
+        ],
+        "answer": "Equal to or on the order of the wavelength"
+    },
+    {
+        "question": "What is the pressure reflection coefficient R if Z1 = Z2?",
+        "options": [
+            "1.0",
+            "-1.0",
+            "0",
+            "0.5"
+        ],
+        "answer": "0"
+    },
+    {
+        "question": "Natural quartz crystals possess which primary advantage over synthetic piezoceramics?",
+        "options": [
+            "Highest piezoelectric voltage constant",
+            "Exceptional mechanical and chemical durability",
+            "Extremely low cost",
+            "High acoustic impedance matching"
+        ],
+        "answer": "Exceptional mechanical and chemical durability"
+    },
+    {
+        "question": "If transducer diameter D is doubled, the Near Field length N will:",
+        "options": [
+            "Double",
+            "Quadruple",
+            "Halve",
+            "Decrease by 4"
+        ],
+        "answer": "Quadruple"
+    },
+    {
+        "question": "What happens to beam divergence in the far field if transducer frequency is increased?",
+        "options": [
+            "Beam divergence increases",
+            "Beam divergence decreases (narrower beam)",
+            "Beam divergence remains identical",
+            "Beam converges to zero"
+        ],
+        "answer": "Beam divergence decreases (narrower beam)"
+    },
+    {
+        "question": "The 2nd Critical Angle is defined as the incident angle where the refracted wave angle reaches 90° for:",
+        "options": [
+            "Longitudinal wave",
+            "Shear wave",
+            "Rayleigh wave",
+            "Lamb wave"
+        ],
+        "answer": "Shear wave"
+    },
+    {
+        "question": "Which mode of sound vibration cannot exist inside water?",
+        "options": [
+            "Longitudinal wave",
+            "Compressional wave",
+            "Shear wave",
+            "Acoustic pressure wave"
+        ],
+        "answer": "Shear wave"
+    },
+    {
+        "question": "The total energy balance equation at a boundary interface for sound intensity coefficients is:",
+        "options": [
+            "R_I + T_I = 1",
+            "R_I - T_I = 1",
+            "R_I * T_I = 1",
+            "R_I + T_I = 0"
+        ],
+        "answer": "R_I + T_I = 1"
+    },
+    {
+        "question": "Composite piezoceramics offer which key structural advantage?",
+        "options": [
+            "High acoustic impedance",
+            "Broad bandwidth and lower acoustic impedance match to liquids/polymers",
+            "Extremely high Curie temperature",
+            "Zero attenuation"
+        ],
+        "answer": "Broad bandwidth and lower acoustic impedance match to liquids/polymers"
+    },
+    {
+        "question": "In Snell's Law, if sound travels from a low-velocity medium to a high-velocity medium, the refracted angle will be:",
+        "options": [
+            "Smaller than incident angle",
+            "Larger than incident angle",
+            "Equal to incident angle",
+            "Always 90°"
+        ],
+        "answer": "Larger than incident angle"
+    },
+    {
+        "question": "The decibel loss due to attenuation is directly proportional to:",
+        "options": [
+            "Distance traveled in medium",
+            "Transducer crystal diameter",
+            "Voltage applied to pulser",
+            "Sweep timing generator angle"
+        ],
+        "answer": "Distance traveled in medium"
+    },
+    {
+        "question": "Which of the following describes particle motion in a Transverse wave?",
+        "options": [
+            "Parallel to wave propagation",
+            "Perpendicular to wave propagation",
+            "Elliptical motion",
+            "Spiral motion"
+        ],
+        "answer": "Perpendicular to wave propagation"
+    },
+    {
+        "question": "If sound pressure ratio between two echoes is 10:1, what is the amplitude difference in decibels?",
+        "options": [
+            "6 dB",
+            "12 dB",
+            "20 dB",
+            "40 dB"
+        ],
+        "answer": "20 dB"
+    }
+]
